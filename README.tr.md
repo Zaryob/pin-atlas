@@ -8,7 +8,7 @@ Yeni profil eklemek için [kart ve MCU doğrulama adımlarını](docs/ADDING-BOA
 
 Üretici belgelerinden ve kimliği belirlenmiş kart referanslarından derlenen, İngilizce ve Türkçe bir pin rehberi. Fiziksel pin konumlarını, alternatif işlevleri ve bağlantı planlarını aynı çalışma alanında gösterir. Arayüz, şematik çizimler ve uygulama kodu bu proje için hazırlanmıştır. Konsol teması kişisel sitemle ortaktır.
 
-Katalogda 107 kart, başlık ve yonga profili var. 177 hash kilitli kaynak, 6.946 fiziksel pin kaydını ve 31.756 işlev atamasını kapsıyor. Katalog genelindeki doğrulama tarihi 5 Kasım 2026. Sonradan eklenen veya yeniden denetlenen profiller kendi doğrulama tarihlerini taşır.
+Katalogda 112 kart, başlık ve yonga profili var. 181 hash kilitli kaynak, 7.090 fiziksel pin kaydını ve 32.595 işlev atamasını kapsıyor. Bir belge daha, Nordic’in yalnızca HTML yayımlanan nRF52840 DK kılavuzu, kilitsiz kayıtlıdır. Katalog genelindeki doğrulama tarihi 5 Kasım 2026. Sonradan eklenen veya yeniden denetlenen profiller kendi doğrulama tarihlerini taşır.
 
 ## Pin düzenleri
 
@@ -135,7 +135,7 @@ GitHub Actions, önbelleğe alınmış bir kaynak klasörüyle `python3 scripts/
 
 - **Belgeden ayrıştırılmış.** Üretici betik, kilitli kopyadan PDF tablolarını, XML, KiCad veya kaynak dosyalarını okur. STM32, Raspberry Pi, Espressif, Arduino çekirdeği, Jetson, BeagleBone Black ve micro:bit verisinin çoğu böyledir.
 - **Elle kaydedilmiş tablolar.** Adafruit Feather RP2040 ve Teensy 4.1 üretici betikleri, atıf yapılan pin şemasından elle girilmiş tablolar içerir ve kilitli belgeyi açmaz. Teensy'de PWM, ADC ve port verisi, kilitli bir belge olmayan Teensy çekirdek kaynak koduyla çapraz denetlendi.
-- **Görsel okuma.** Bazı temas konumları ve etiketleri çizim veya fotoğraftan aktarıldı. Eski gözlemler `sources/manual-observations.json` dosyasında, yeni profillerin okumaları ise kaynak çıkarıcılarında kayıtlıdır. [Üretilmiş doğrulama kaydında](public/data/verification.json) 107 profilin 68’i görsel kanıta başvurur. 6.946 pin kaydının 700’ünde (%10,1) fiziksel temas kanıtı görsel okumadan gelir.
+- **Görsel okuma.** Bazı temas konumları ve etiketleri çizim veya fotoğraftan aktarıldı. Eski gözlemler `sources/manual-observations.json` dosyasında, yeni profillerin okumaları ise kaynak çıkarıcılarında kayıtlıdır. [Üretilmiş doğrulama kaydında](public/data/verification.json) 112 profilin 73’ü görsel kanıta başvurur. 7.090 pin kaydının 700’ünde (%9,9) fiziksel temas kanıtı görsel okumadan gelir.
 
 Aynı kayıt RP2350 Release 8'deki IOVDD tutarsızlığını da açıklar. Tam yöntem için [doğrulama kaydına](docs/VERIFICATION.tr.md) bakın.
 

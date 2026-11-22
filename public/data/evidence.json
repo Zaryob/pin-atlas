@@ -1783,6 +1783,26 @@
       "revision": "PCA10056 Hardware v1.3.0+",
       "url": "https://docs.nordicsemi.com/bundle/ug_nrf52840_dk/page/UG/dk/intro.html",
       "unlocked": "docs.nordicsemi.com publishes this guide as HTML for its latest revision only and answers scripted downloads with HTTP 403, so no stable copy can be hashed."
+    },
+    {
+      "id": "nrf52840-dk-dts",
+      "title": "nRF Connect SDK Zephyr tree · boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts",
+      "file": "nrf52840-dk.dts",
+      "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts",
+      "viewUrl": "https://github.com/nrfconnect/sdk-zephyr/blob/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts",
+      "publisher": "Nordic Semiconductor",
+      "revision": "2d22884f52a01236d404fb2e6910d3683f680af6",
+      "sha256": "3fea9d8202f5136380c8cb8270606cd6a4d4a839c1904934b07c535e1fdd43af"
+    },
+    {
+      "id": "nrf52840-dk-pinctrl",
+      "title": "nRF Connect SDK Zephyr tree · boards/nordic/nrf52840dk/nrf52840dk_nrf52840-pinctrl.dtsi",
+      "file": "nrf52840-dk-pinctrl.dtsi",
+      "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840-pinctrl.dtsi",
+      "viewUrl": "https://github.com/nrfconnect/sdk-zephyr/blob/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840-pinctrl.dtsi",
+      "publisher": "Nordic Semiconductor",
+      "revision": "2d22884f52a01236d404fb2e6910d3683f680af6",
+      "sha256": "8a06b68a9523f5073aaf38a408a4b83204f4d4f8f22bb7a099ceec37c2731af9"
     }
   ],
   "references": {
@@ -4890,6 +4910,22 @@
       "locator": "Figure 2-2 · ESP32-C6 Pin Layout (QFN32, Top View)",
       "method": "visual-diagram"
     },
+    "esp32c6-qfn40-drawing": {
+      "document": "esp32c6-datasheet",
+      "title": "ESP32C6 series datasheet",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf#page=14",
+      "page": 14,
+      "locator": "Figure 2-1 · ESP32-C6 Pin Layout (QFN40, Top View)",
+      "method": "visual-diagram"
+    },
+    "esp32c6-qfn40-pinout": {
+      "document": "esp32c6-datasheet",
+      "title": "ESP32C6 series datasheet",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf#page=16",
+      "page": 16,
+      "locator": "Tables 2-1, 2-4, 2-7 and 2-9 · QFN40 pin overview, IO MUX, LP IO MUX and analog functions",
+      "method": "pdf-table"
+    },
     "esp32c6-qfn32-pinout": {
       "document": "esp32c6-datasheet",
       "title": "ESP32C6 series datasheet",
@@ -4939,12 +4975,20 @@
       "method": "visual-diagram"
     },
     "nrf52840-dk-headers": {
-      "document": "nrf52840-dk-ug",
-      "title": "Nordic nRF52840 DK Hardware User Guide",
-      "url": "https://docs.nordicsemi.com/bundle/ug_nrf52840_dk/page/UG/dk/intro.html",
+      "document": "nrf52840-dk-dts",
+      "title": "nRF Connect SDK Zephyr tree · boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts",
       "page": null,
-      "locator": "Arduino Uno Rev3 compatible headers P3, P4, P5, P6",
-      "method": "source-table"
+      "locator": "arduino_header gpio-map, arduino_adc io-channel-map and gpio-line-names · header label to nRF52840 port",
+      "method": "source-code"
+    },
+    "nrf52840-dk-buses": {
+      "document": "nrf52840-dk-pinctrl",
+      "title": "nRF Connect SDK Zephyr tree · boards/nordic/nrf52840dk/nrf52840dk_nrf52840-pinctrl.dtsi",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840-pinctrl.dtsi",
+      "page": null,
+      "locator": "uart1_default, i2c0_default and spi3_default · Arduino serial, I2C and SPI pins",
+      "method": "source-code"
     },
     "arduino-uno-r3-package-schematic": {
       "document": "arduino-uno-r3-schematic",

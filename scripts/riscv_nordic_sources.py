@@ -1,17 +1,21 @@
-"""Build the WCH CH32V003, ESP32-C6 QFN-32 and Nordic nRF52840 DK profiles.
+"""Build the WCH CH32V003, ESP32-C6 QFN-32 and QFN-40, and Nordic nRF52840 DK profiles.
 
 The tables below are hand-recorded from the cited documents. Where a locked copy
 exists the builder opens it and checks the table against it:
 
 - CH32V003F4P6: every pin number, name and function is looked up in Table 2-1
   of the locked datasheet (TSSOP20 column).
-- ESP32-C6 QFN-32: every pin number, name and IO MUX, LP and analog function is
-  looked up in Tables 2-2, 2-5, 2-7 and 2-9 of the locked datasheet. The
-  GPIO-matrix signals offered on every GPIO are a fixed list, not checked.
+- ESP32-C6 QFN-32 and QFN-40: every pin number, name and IO MUX, LP and analog
+  function is looked up in the locked datasheet (Tables 2-2 and 2-5 for QFN-32,
+  2-1 and 2-4 for QFN-40, 2-7 and 2-9 for both). The GPIO-matrix signals
+  offered on every GPIO are a fixed list, not checked.
 - CH32V003-EVT: the board description is checked on the locked page; the header
   order is read from its drawing by eye.
-- nRF52840 DK: nothing is checked. Nordic publishes the guide as HTML only, so
-  the manifest records the document without a locked copy.
+- nRF52840 DK: every header label's nRF52840 port, analog input and Arduino
+  serial, SPI and I2C role is looked up in the locked board description files
+  from Nordic's Zephyr tree. The contact order along the headers is the
+  Arduino Uno Rev3 layout shown in Nordic's guide, which is published as HTML
+  only and recorded without a locked copy.
 """
 import copy
 import re
@@ -104,6 +108,22 @@ ESP32_C6_QFN32 = [
     (32, 'VDDA2', 'POWER', []),
 ]
 
+# The QFN-40 package drops GPIO14 and adds GPIO10, GPIO11 and the flash interface GPIO24-GPIO30.
+_C6_NATIVE = {name: native for _number, name, kind, native in ESP32_C6_QFN32 if kind == 'GPIO'}
+_C6_NATIVE.update({
+    'GPIO10': [], 'GPIO11': [],
+    # SPI0/1 pads for the off-package flash, and the flash supply; not general-purpose SPI.
+    'GPIO24': [('SPICS0', 'SYSTEM')], 'GPIO25': [('SPIQ', 'SYSTEM')], 'GPIO26': [('SPIWP', 'SYSTEM')], 'GPIO27': [('VDD_SPI', 'SYSTEM')],
+    'GPIO28': [('SPIHD', 'SYSTEM')], 'GPIO29': [('SPICLK', 'SYSTEM')], 'GPIO30': [('SPID', 'SYSTEM')],
+})
+_C6_QFN40_ORDER = (
+    ['ANT', 'VDDA3P3', 'VDDA3P3', 'CHIP_PU', 'VDDPST1']
+    + [f'GPIO{n}' for n in (*range(0, 14), *range(24, 31), 15)]
+    + ['VDDPST2'] + [f'GPIO{n}' for n in range(16, 24)] + ['VDDA1', 'XTAL_N', 'XTAL_P', 'VDDA2'])
+_C6_KINDS = {name: kind for _number, name, kind, _native in ESP32_C6_QFN32}
+ESP32_C6_QFN40 = [(number, name, _C6_KINDS.get(name, 'GPIO'), _C6_NATIVE.get(name, []))
+                  for number, name in enumerate(_C6_QFN40_ORDER, 1)]
+
 NRF52840_DK_HEADERS = [
     # Connector, connector pin, label, type, nRF52840 port, functions as (name, group), diagram x, y, side.
     ('PWR', 1, 'NC', 'SYSTEM', None, [], 300, 220, 'left'),
@@ -120,19 +140,19 @@ NRF52840_DK_HEADERS = [
     ('ANALOG', 4, 'A3', 'GPIO', 'P0.29', [('AIN5', 'ADC'), ('PWM', 'PWM'), ('P0.29', 'GPIO')], 300, 558, 'left'),
     ('ANALOG', 5, 'A4', 'GPIO', 'P0.30', [('AIN6', 'ADC'), ('PWM', 'PWM'), ('P0.30', 'GPIO')], 300, 584, 'left'),
     ('ANALOG', 6, 'A5', 'GPIO', 'P0.31', [('AIN7', 'ADC'), ('PWM', 'PWM'), ('P0.31', 'GPIO')], 300, 610, 'left'),
-    ('DIGITAL', 1, 'D0', 'GPIO', 'P0.13', [('RX', 'UART'), ('PWM', 'PWM'), ('P0.13', 'GPIO')], 600, 612, 'right'),
-    ('DIGITAL', 2, 'D1', 'GPIO', 'P0.14', [('TX', 'UART'), ('PWM', 'PWM'), ('P0.14', 'GPIO')], 600, 586, 'right'),
-    ('DIGITAL', 3, 'D2', 'GPIO', 'P0.25', [('PWM', 'PWM'), ('P0.25', 'GPIO')], 600, 560, 'right'),
-    ('DIGITAL', 4, 'D3', 'GPIO', 'P0.09', [('NFC1', 'SYSTEM'), ('PWM', 'PWM'), ('P0.09', 'GPIO')], 600, 534, 'right'),
-    ('DIGITAL', 5, 'D4', 'GPIO', 'P0.10', [('NFC2', 'SYSTEM'), ('PWM', 'PWM'), ('P0.10', 'GPIO')], 600, 508, 'right'),
+    ('DIGITAL', 1, 'D0', 'GPIO', 'P1.01', [('RX', 'UART'), ('PWM', 'PWM'), ('P1.01', 'GPIO')], 600, 612, 'right'),
+    ('DIGITAL', 2, 'D1', 'GPIO', 'P1.02', [('TX', 'UART'), ('PWM', 'PWM'), ('P1.02', 'GPIO')], 600, 586, 'right'),
+    ('DIGITAL', 3, 'D2', 'GPIO', 'P1.03', [('PWM', 'PWM'), ('P1.03', 'GPIO')], 600, 560, 'right'),
+    ('DIGITAL', 4, 'D3', 'GPIO', 'P1.04', [('PWM', 'PWM'), ('P1.04', 'GPIO')], 600, 534, 'right'),
+    ('DIGITAL', 5, 'D4', 'GPIO', 'P1.05', [('PWM', 'PWM'), ('P1.05', 'GPIO')], 600, 508, 'right'),
     ('DIGITAL', 6, 'D5', 'GPIO', 'P1.06', [('PWM', 'PWM'), ('P1.06', 'GPIO')], 600, 482, 'right'),
     ('DIGITAL', 7, 'D6', 'GPIO', 'P1.07', [('PWM', 'PWM'), ('P1.07', 'GPIO')], 600, 456, 'right'),
-    ('DIGITAL', 8, 'D7', 'GPIO', 'P1.02', [('PWM', 'PWM'), ('P1.02', 'GPIO')], 600, 430, 'right'),
-    ('DIGITAL', 9, 'D8', 'GPIO', 'P1.08', [('PWM', 'PWM'), ('P1.08', 'GPIO')], 600, 384, 'right'),
-    ('DIGITAL', 10, 'D9', 'GPIO', 'P1.09', [('PWM', 'PWM'), ('P1.09', 'GPIO')], 600, 358, 'right'),
-    ('DIGITAL', 11, 'D10', 'GPIO', 'P1.10', [('CS', 'SPI'), ('PWM', 'PWM'), ('P1.10', 'GPIO')], 600, 332, 'right'),
-    ('DIGITAL', 12, 'D11', 'GPIO', 'P1.12', [('MOSI', 'SPI'), ('PWM', 'PWM'), ('P1.12', 'GPIO')], 600, 306, 'right'),
-    ('DIGITAL', 13, 'D12', 'GPIO', 'P1.13', [('MISO', 'SPI'), ('PWM', 'PWM'), ('P1.13', 'GPIO')], 600, 280, 'right'),
+    ('DIGITAL', 8, 'D7', 'GPIO', 'P1.08', [('PWM', 'PWM'), ('P1.08', 'GPIO')], 600, 430, 'right'),
+    ('DIGITAL', 9, 'D8', 'GPIO', 'P1.10', [('PWM', 'PWM'), ('P1.10', 'GPIO')], 600, 384, 'right'),
+    ('DIGITAL', 10, 'D9', 'GPIO', 'P1.11', [('PWM', 'PWM'), ('P1.11', 'GPIO')], 600, 358, 'right'),
+    ('DIGITAL', 11, 'D10', 'GPIO', 'P1.12', [('CS', 'SPI'), ('PWM', 'PWM'), ('P1.12', 'GPIO')], 600, 332, 'right'),
+    ('DIGITAL', 12, 'D11', 'GPIO', 'P1.13', [('MOSI', 'SPI'), ('PWM', 'PWM'), ('P1.13', 'GPIO')], 600, 306, 'right'),
+    ('DIGITAL', 13, 'D12', 'GPIO', 'P1.14', [('MISO', 'SPI'), ('PWM', 'PWM'), ('P1.14', 'GPIO')], 600, 280, 'right'),
     ('DIGITAL', 14, 'D13', 'GPIO', 'P1.15', [('SCK', 'SPI'), ('PWM', 'PWM'), ('P1.15', 'GPIO')], 600, 254, 'right'),
     ('DIGITAL', 15, 'GND', 'GND', None, [], 600, 228, 'right'),
     ('DIGITAL', 16, 'AREF', 'SYSTEM', None, [], 600, 202, 'right'),
@@ -176,30 +196,76 @@ def _check_ch32v003(pdf_path):
 
 
 def _check_esp32_c6(pdf_path):
-    """Find each recorded pin and IO MUX, LP and analog function in the datasheet's QFN32 tables."""
+    """Find each recorded pin and IO MUX, LP and analog function in the datasheet's QFN32 and QFN40 tables."""
     with pdfplumber.open(pdf_path) as pdf:
         text = lambda index: (pdf.pages[index].extract_text() or '').replace(' ', '')
-        assert 'QFN32,TopView' in text(14), 'ESP32-C6 datasheet: QFN32 figure moved'
-        assert 'Table2-2.QFN32PinOverview' in text(16), 'ESP32-C6 datasheet: Table 2-2 moved'
-        assert 'Table2-5.QFN32IOMUXPinFunctions' in text(20), 'ESP32-C6 datasheet: Table 2-5 moved'
+        assert 'QFN40,TopView' in text(13) and 'QFN32,TopView' in text(14), 'ESP32-C6 datasheet: pin layout figure moved'
+        assert 'Table2-1.QFN40PinOverview' in text(15) and 'Table2-2.QFN32PinOverview' in text(16), 'ESP32-C6 datasheet: pin overview moved'
+        assert 'Table2-4.QFN40IOMUXPinFunctions' in text(19) and 'Table2-5.QFN32IOMUXPinFunctions' in text(20), 'ESP32-C6 datasheet: IO MUX table moved'
         assert 'Table2-7.LPIOMUXFunctions' in text(21) and 'Table2-9.AnalogFunctions' in text(22), 'ESP32-C6 datasheet: LP or analog table moved'
         table = lambda index, position: [_cells(row) for row in pdf.pages[index].extract_tables()[position]]
-        # Table 2-2 starts below the end of the QFN40 table and continues on the next page.
-        overview = {int(row[0]): row for row in table(16, 1) + table(17, 0) if row[0].isdigit()}
-        io_mux = {int(row[0]): row for row in table(20, 0) if row[0].isdigit()}
-        low_power = {int(row[0]): row for row in table(21, 1) if row[0].isdigit()}
-        # Table 2-9 lists the QFN40 number first and the QFN32 number second.
-        analog = {int(row[1]): row for row in table(22, 1) if row[1].isdigit()}
-    assert sorted(overview) == list(range(1, 34)) and overview[33][1] == 'GND', sorted(overview)
-    assert len(io_mux) == 22, sorted(io_mux)
-    for number, name, kind, native in ESP32_C6_QFN32:
-        if kind != 'GPIO':
-            assert overview[number][1] == name and number not in io_mux, f'ESP32-C6 QFN32 pin {number}: recorded {name}, datasheet {overview[number][1]}'
+        numbered = lambda rows, column=0: {int(row[column]): row for row in rows if row[column].isdigit()}
+        # Table 2-1 ends, and Table 2-2 starts, on the same page; both continue from the page before or onto the next.
+        # The LP pins carry the same numbers in both packages. Table 2-9 lists the QFN40 number first, the QFN32 number second.
+        low_power = numbered(table(21, 1))
+        packages = {
+            'QFN32': (ESP32_C6_QFN32, numbered(table(16, 1) + table(17, 0)), numbered(table(20, 0)), numbered(table(22, 1), 1), 22),
+            'QFN40': (ESP32_C6_QFN40, numbered(table(15, 0) + table(16, 0)), numbered(table(19, 0)), numbered(table(22, 1), 0), 30),
+        }
+    for package, (recorded, overview, io_mux, analog, gpio_count) in packages.items():
+        pins = len(recorded)
+        assert sorted(overview) == list(range(1, pins + 2)) and overview[pins + 1][1] == 'GND', (package, sorted(overview))
+        assert len(io_mux) == gpio_count, (package, sorted(io_mux))
+        for number, name, kind, native in recorded:
+            if kind != 'GPIO':
+                assert overview[number][1] == name and number not in io_mux, f'ESP32-C6 {package} pin {number}: recorded {name}, datasheet {overview[number][1]}'
+                continue
+            assert io_mux[number][1] == name, f'ESP32-C6 {package} pin {number}: recorded {name}, datasheet {io_mux[number][1]}'
+            row = '/'.join(overview[number][1:2] + io_mux[number][2:] + low_power.get(number, [])[1:] + analog.get(number, [])[2:])
+            for function, _group in native:
+                assert re.search(re.escape(function) + r'(?![A-Za-z0-9])', row), f'ESP32-C6 {package} pin {number} {name}: {function} is not in the datasheet tables'
+
+
+def _check_nrf52840_dk(board_file, pinctrl_file):
+    """Find each recorded header port, analog input and Arduino bus role in Nordic's board description."""
+    board, pinctrl = board_file.read_text(encoding='utf-8'), pinctrl_file.read_text(encoding='utf-8')
+    port = lambda bank, line: f'P{bank}.{int(line):02d}'
+    header = {label: port(bank, line) for label, bank, line in re.findall(r'<ARDUINO_HEADER_R3_(\w+) 0 &gpio(\d) (\d+) 0>', board)}
+    assert len(header) == 22, sorted(header)
+    header['SDA'], header['SCL'] = header.pop('D14'), header.pop('D15')
+    analog = {f'A{index}': f'AIN{channel}' for index, channel in re.findall(r'<(\d) &adc (\d)>', board)}
+    names = lambda bank: re.findall(r'"([^"]*)"', re.search(rf'&gpio{bank} \{{.*?gpio-line-names = (.*?);', board, re.S).group(1))
+    header['RESET'] = port(0, names(0).index('RESET'))
+    for label, expected in header.items():
+        if label != 'RESET':
+            bank, line = int(expected[1]), int(expected[3:])
+            assert names(bank)[line] == label, f'nRF52840 DK {label}: gpio-line-names says {names(bank)[line]} at {expected}'
+
+    def psels(node):
+        block = re.search(rf'\b{node}: {node} \{{(.*?)\n\t\}};', pinctrl, re.S).group(1)
+        return {signal.split('_')[-1]: port(bank, line) for signal, bank, line in re.findall(r'NRF_PSEL\((\w+), (\d), (\d+)\)', block)}
+
+    roles = {}
+    for alias, node in (('arduino_serial', 'uart1'), ('arduino_i2c', 'i2c0'), ('arduino_spi', 'spi3')):
+        block = re.search(rf'{alias}: &{node} \{{(.*?)\n\}};', board, re.S).group(1)
+        assert f'pinctrl-0 = <&{node}_default>;' in block, alias
+        roles.update({signal: where for signal, where in psels(f'{node}_default').items()})
+        if alias == 'arduino_spi':
+            # The header index counts A0-A5 first, so D10 is 16.
+            assert 'cs-gpios = <&arduino_header 16 ' in block, 'nRF52840 DK: Arduino SPI chip select moved'
+            roles['CS'] = header['D10']
+    recorded = 0
+    for _connector, _pin, label, _kind, where, functions, _x, _y, _side in NRF52840_DK_HEADERS:
+        if not where:
             continue
-        assert io_mux[number][1] == name, f'ESP32-C6 QFN32 pin {number}: recorded {name}, datasheet {io_mux[number][1]}'
-        row = '/'.join(overview[number][1:2] + io_mux[number][2:] + low_power.get(number, [])[1:] + analog.get(number, [])[2:])
-        for function, _group in native:
-            assert re.search(re.escape(function) + r'(?![A-Za-z0-9])', row), f'ESP32-C6 QFN32 pin {number} {name}: {function} is not in the datasheet tables'
+        recorded += 1
+        assert header[label] == where, f'nRF52840 DK {label}: recorded {where}, board description {header[label]}'
+        for function, group in functions:
+            if group == 'ADC':
+                assert analog[label] == function, f'nRF52840 DK {label}: recorded {function}, board description {analog[label]}'
+            elif group in {'UART', 'SPI', 'I2C'}:
+                assert roles[function] == where, f'nRF52840 DK {label}: {function} is on {roles[function]} in the board description'
+    assert recorded == len(header), (recorded, sorted(header))
 
 
 def build_riscv_nordic(cache, docs, ref, verified_on):
@@ -208,38 +274,45 @@ def build_riscv_nordic(cache, docs, ref, verified_on):
     evt_guide = docs['ch32v00x-eval-ref']
     c6_sheet = docs['esp32c6-datasheet']
     nordic_guide = docs['nrf52840-dk-ug']
-    assert 'unlocked' in nordic_guide, 'nRF52840 DK guide gained a locked copy: check NRF52840_DK_HEADERS against it'
 
     _check_ch32v003(cache / ch32_sheet['file'])
     _check_esp32_c6(cache / c6_sheet['file'])
+    _check_nrf52840_dk(cache / docs['nrf52840-dk-dts']['file'], cache / docs['nrf52840-dk-pinctrl']['file'])
     with pdfplumber.open(cache / evt_guide['file']) as pdf:
         assert 'Master control MCU: CH32V003F4P6' in (pdf.pages[1].extract_text() or ''), 'CH32V00x evaluation board reference: board description moved'
 
     c6_drawing = ref('esp32c6-qfn32-drawing', 'esp32c6-datasheet', 15, 'Figure 2-2 · ESP32-C6 Pin Layout (QFN32, Top View)', 'visual-diagram')
+    c6_40_drawing = ref('esp32c6-qfn40-drawing', 'esp32c6-datasheet', 14, 'Figure 2-1 · ESP32-C6 Pin Layout (QFN40, Top View)', 'visual-diagram')
+    c6_40_table = ref('esp32c6-qfn40-pinout', 'esp32c6-datasheet', 16, 'Tables 2-1, 2-4, 2-7 and 2-9 · QFN40 pin overview, IO MUX, LP IO MUX and analog functions', 'pdf-table')
     c6_table = ref('esp32c6-qfn32-pinout', 'esp32c6-datasheet', 17, 'Tables 2-2, 2-5, 2-7 and 2-9 · QFN32 pin overview, IO MUX, LP IO MUX and analog functions', 'pdf-table')
     ch32_drawing = ref('ch32v003-tssop20-drawing', 'ch32v003-datasheet', 12, '2.1 Pinouts · CH32V003F4P6 TSSOP-20 pin layout', 'visual-diagram')
     ch32_table = ref('ch32v003-pin-table', 'ch32v003-datasheet', 13, 'Table 2-1 · Pin definitions and alternate functions, TSSOP20 column', 'pdf-table')
     evt_board = ref('ch32v003-evt-board', 'ch32v00x-eval-ref', 2, 'Motherboard CH32V003EVT resource overview', 'pdf-text')
     evt_headers = ref('ch32v003-evt-headers', 'ch32v00x-eval-ref', 2, 'MCU I/O port pinout headers', 'visual-diagram')
     dk_layout = ref('nrf52840-dk-layout', 'nrf52840-dk-ug', None, 'Development kit pin layout and connector mapping', 'visual-diagram')
-    dk_headers = ref('nrf52840-dk-headers', 'nrf52840-dk-ug', None, 'Arduino Uno Rev3 compatible headers P3, P4, P5, P6', 'source-table')
+    dk_headers = ref('nrf52840-dk-headers', 'nrf52840-dk-dts', None, 'arduino_header gpio-map, arduino_adc io-channel-map and gpio-line-names · header label to nRF52840 port', 'source-code')
+    dk_buses = ref('nrf52840-dk-buses', 'nrf52840-dk-pinctrl', None, 'uart1_default, i2c0_default and spi3_default · Arduino serial, I2C and SPI pins', 'source-code')
 
-    c6_pins = []
-    for number, name, kind, native in ESP32_C6_QFN32:
-        pin = {'number': number, 'name': name, 'type': kind, 'functions': [], 'evidence': [c6_drawing, c6_table]}
-        if kind == 'GPIO':
-            # Any GPIO can carry the matrix-routed signals and raise an interrupt.
-            entries = native + [(f'{signal} (matrix)', group, signal) for signal, group in ESP32_C6_MATRIX] + [('GPIO interrupt', 'IRQ', name)]
-            pin['functions'] = _functions(entries, c6_table)
-            pin['noteKey'] = 'espGpioNote'
-        c6_pins.append(pin)
-    c6 = {
-        'id': 'esp32-c6-qfn32', 'name': 'ESP32-C6 · QFN-32', 'shortName': 'ESP32-C6', 'mcu': 'ESP32-C6', 'family': 'Espressif',
-        'processor': 'RISC-V', 'clock': '160 MHz', 'subtitle': 'QFN-32 · bare MCU · 160 MHz', 'layout': 'qfn', 'packageName': 'QFN-32',
-        'packagePins': 32, 'gpioCount': 22, 'uniqueGPIOCount': 22, 'voltage': '3.0–3.6 V VDD',
-        'source': c6_sheet['url'] + '#page=17', 'datasheet': c6_sheet['url'], 'verifiedOn': verified_on,
-        'scopeKey': 'esp32c6PackageScope', 'pins': c6_pins,
-    }
+    def c6_package(pinout, table, drawing, package_pins, gpio_count, page, scope):
+        records = []
+        for number, name, kind, native in table:
+            pin = {'number': number, 'name': name, 'type': kind, 'functions': [], 'evidence': [drawing, pinout]}
+            if kind == 'GPIO':
+                # Any GPIO can carry the matrix-routed signals and raise an interrupt.
+                entries = native + [(f'{signal} (matrix)', group, signal) for signal, group in ESP32_C6_MATRIX] + [('GPIO interrupt', 'IRQ', name)]
+                pin['functions'] = _functions(entries, pinout)
+                pin['noteKey'] = 'espGpioNote'
+            records.append(pin)
+        return {
+            'id': f'esp32-c6-qfn{package_pins}', 'name': f'ESP32-C6 · QFN-{package_pins}', 'shortName': 'ESP32-C6', 'mcu': 'ESP32-C6',
+            'family': 'Espressif', 'processor': 'RISC-V', 'clock': '160 MHz', 'subtitle': f'QFN-{package_pins} · bare MCU · 160 MHz',
+            'layout': 'qfn', 'packageName': f'QFN-{package_pins}', 'packagePins': package_pins, 'gpioCount': gpio_count,
+            'uniqueGPIOCount': gpio_count, 'voltage': '3.0–3.6 V VDD', 'source': c6_sheet['url'] + f'#page={page}',
+            'datasheet': c6_sheet['url'], 'verifiedOn': verified_on, 'scopeKey': scope, 'pins': records,
+        }
+
+    c6 = c6_package(c6_table, ESP32_C6_QFN32, c6_drawing, 32, 22, 17, 'esp32c6PackageScope')
+    c6_40 = c6_package(c6_40_table, ESP32_C6_QFN40, c6_40_drawing, 40, 30, 16, 'esp32c6Qfn40PackageScope')
 
     ch32_pins = [{'number': number, 'name': name, 'type': kind, 'functions': _functions(functions, ch32_table),
                   'evidence': [ch32_drawing, ch32_table]} for number, name, kind, functions in CH32V003_TSSOP20]
@@ -275,6 +348,10 @@ def build_riscv_nordic(cache, docs, ref, verified_on):
         pin = {'number': number, 'physicalLabel': f'{connector}.{connector_pin}', 'connector': connector, 'connectorPin': connector_pin,
                'name': name, 'type': kind, 'functions': _functions(functions, dk_headers), 'evidence': [dk_layout, dk_headers],
                'position': {'x': x, 'y': y, 'side': side}}
+        for function in pin['functions']:
+            if function['group'] in {'UART', 'SPI', 'I2C'}:
+                function['evidence'] = dk_buses
+                pin['evidence'] = [dk_layout, dk_headers, dk_buses]
         if port:
             pin.update(net=port, mcuPort=port)
         dk_pins.append(pin)
@@ -287,22 +364,25 @@ def build_riscv_nordic(cache, docs, ref, verified_on):
         'scopeKey': 'nrf52840DkScope', 'source': nordic_guide['url'],
         'datasheet': 'https://docs.nordicsemi.com/bundle/ps_nrf52840/page/intro_front.html', 'verifiedOn': verified_on, 'pins': dk_pins,
     }
-    for board in (c6, ch32, evt, dk):
+    for board in (c6, c6_40, ch32, evt, dk):
         assert len(board['pins']) == board['packagePins'], board['id']
         assert sum(pin['type'] == 'GPIO' for pin in board['pins']) == board['gpioCount'], board['id']
-    return [c6, ch32, evt, dk]
+    return [c6, c6_40, ch32, evt, dk]
 
 
 def link_esp32_c6_boards(boards):
-    """Point the ESP32-C6 boards at the QFN-32 pads that carry the same GPIO."""
+    """Point each ESP32-C6 board at the package pads that carry the same GPIO."""
     by_id = {board['id']: board for board in boards}
-    pads = {pin['name']: pin['number'] for pin in by_id['esp32-c6-qfn32']['pins'] if pin['type'] == 'GPIO'}
+    pads = lambda package: {pin['name']: pin['number'] for pin in by_id[package]['pins'] if pin['type'] == 'GPIO'}
+    # The DevKitC-1 carries an ESP32-C6-WROOM-1 module, built around the QFN-40 chip.
+    qfn40 = pads('esp32-c6-qfn40')
     for pin in by_id['esp32-c6-devkitc-1']['pins']:
-        # GPIO10 and GPIO11 exist on the module's chip but not in the QFN-32 package.
-        if pin['type'] == 'GPIO' and pin['name'] in pads:
-            pin['mcuPin'] = pads[pin['name']]
-    by_id['esp32-c6-devkitc-1']['mcuProfile'] = 'esp32-c6-qfn32'
+        if pin['type'] == 'GPIO':
+            pin['mcuPin'] = qfn40[pin['name']]
+    by_id['esp32-c6-devkitc-1']['mcuProfile'] = 'esp32-c6-qfn40'
+    # The XIAO carries the ESP32-C6FH4, the QFN-32 chip with in-package flash.
+    qfn32 = pads('esp32-c6-qfn32')
     for pin in by_id['xiao-esp32c6']['pins']:
         if pin['type'] == 'GPIO':
-            pin.update(mcuPin=pads[pin['net']], mcuPort=pin['net'])
+            pin.update(mcuPin=qfn32[pin['net']], mcuPort=pin['net'])
     by_id['xiao-esp32c6']['mcuProfile'] = 'esp32-c6-qfn32'

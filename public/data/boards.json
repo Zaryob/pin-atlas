@@ -101390,7 +101390,8 @@
           "side": "left"
         },
         "inputOnly": false,
-        "noteKey": "espGpioNote"
+        "noteKey": "espGpioNote",
+        "mcuPin": 16
       },
       {
         "number": 11,
@@ -101482,7 +101483,8 @@
           "side": "left"
         },
         "inputOnly": false,
-        "noteKey": "espGpioNote"
+        "noteKey": "espGpioNote",
+        "mcuPin": 17
       },
       {
         "number": 12,
@@ -101887,7 +101889,7 @@
         "inputOnly": false,
         "noteKey": "espGpioNote",
         "boardCircuitKey": "espUartBridgeNote",
-        "mcuPin": 21
+        "mcuPin": 29
       },
       {
         "number": 19,
@@ -101993,7 +101995,7 @@
         "inputOnly": false,
         "noteKey": "espGpioNote",
         "boardCircuitKey": "espUartBridgeNote",
-        "mcuPin": 22
+        "mcuPin": 30
       },
       {
         "number": 20,
@@ -102088,7 +102090,7 @@
         "inputOnly": false,
         "noteKey": "espGpioNote",
         "strapping": true,
-        "mcuPin": 19
+        "mcuPin": 27
       },
       {
         "number": 21,
@@ -102187,7 +102189,7 @@
         },
         "inputOnly": false,
         "noteKey": "espGpioNote",
-        "mcuPin": 28
+        "mcuPin": 36
       },
       {
         "number": 22,
@@ -102286,7 +102288,7 @@
         },
         "inputOnly": false,
         "noteKey": "espGpioNote",
-        "mcuPin": 27
+        "mcuPin": 35
       },
       {
         "number": 23,
@@ -102391,7 +102393,7 @@
         },
         "inputOnly": false,
         "noteKey": "espGpioNote",
-        "mcuPin": 26
+        "mcuPin": 34
       },
       {
         "number": 24,
@@ -102496,7 +102498,7 @@
         },
         "inputOnly": false,
         "noteKey": "espGpioNote",
-        "mcuPin": 25
+        "mcuPin": 33
       },
       {
         "number": 25,
@@ -102601,7 +102603,7 @@
         },
         "inputOnly": false,
         "noteKey": "espGpioNote",
-        "mcuPin": 24
+        "mcuPin": 32
       },
       {
         "number": 26,
@@ -102706,7 +102708,7 @@
         },
         "inputOnly": false,
         "noteKey": "espGpioNote",
-        "mcuPin": 23
+        "mcuPin": 31
       },
       {
         "number": 27,
@@ -102921,7 +102923,7 @@
         "inputOnly": false,
         "noteKey": "espGpioNote",
         "boardCircuitKey": "espUsbNote",
-        "mcuPin": 17
+        "mcuPin": 19
       },
       {
         "number": 30,
@@ -103021,7 +103023,7 @@
         "inputOnly": false,
         "noteKey": "espGpioNote",
         "boardCircuitKey": "espUsbNote",
-        "mcuPin": 16
+        "mcuPin": 18
       },
       {
         "number": 31,
@@ -103068,7 +103070,7 @@
       }
     ],
     "reservedGPIOCount": 2,
-    "mcuProfile": "esp32-c6-qfn32"
+    "mcuProfile": "esp32-c6-qfn40"
   },
   {
     "id": "nodemcu-v2",
@@ -382624,6 +382626,2582 @@
     ]
   },
   {
+    "id": "esp32-c6-qfn40",
+    "name": "ESP32-C6 · QFN-40",
+    "shortName": "ESP32-C6",
+    "mcu": "ESP32-C6",
+    "family": "Espressif",
+    "processor": "RISC-V",
+    "clock": "160 MHz",
+    "subtitle": "QFN-40 · bare MCU · 160 MHz",
+    "layout": "qfn",
+    "packageName": "QFN-40",
+    "packagePins": 40,
+    "gpioCount": 30,
+    "uniqueGPIOCount": 30,
+    "voltage": "3.0–3.6 V VDD",
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf#page=16",
+    "datasheet": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf",
+    "verifiedOn": "2026-11-05",
+    "scopeKey": "esp32c6Qfn40PackageScope",
+    "pins": [
+      {
+        "number": 1,
+        "name": "ANT",
+        "type": "SYSTEM",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      },
+      {
+        "number": 2,
+        "name": "VDDA3P3",
+        "type": "POWER",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      },
+      {
+        "number": 3,
+        "name": "VDDA3P3",
+        "type": "POWER",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      },
+      {
+        "number": 4,
+        "name": "CHIP_PU",
+        "type": "SYSTEM",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      },
+      {
+        "number": 5,
+        "name": "VDDPST1",
+        "type": "POWER",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      },
+      {
+        "number": 6,
+        "name": "GPIO0",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "XTAL_32K_P",
+            "signal": "XTAL_32K_P",
+            "group": "CLOCK",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LP_UART_DTRN",
+            "signal": "LP_UART_DTRN",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "ADC1_CH0",
+            "signal": "ADC1_CH0",
+            "group": "ADC",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO0",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 7,
+        "name": "GPIO1",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "XTAL_32K_N",
+            "signal": "XTAL_32K_N",
+            "group": "CLOCK",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LP_UART_DSRN",
+            "signal": "LP_UART_DSRN",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "ADC1_CH1",
+            "signal": "ADC1_CH1",
+            "group": "ADC",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO1",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 8,
+        "name": "GPIO2",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "LP_UART_RTSN",
+            "signal": "LP_UART_RTSN",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "ADC1_CH2",
+            "signal": "ADC1_CH2",
+            "group": "ADC",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPIQ",
+            "signal": "FSPIQ",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO2",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 9,
+        "name": "GPIO3",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "LP_UART_CTSN",
+            "signal": "LP_UART_CTSN",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "ADC1_CH3",
+            "signal": "ADC1_CH3",
+            "group": "ADC",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO3",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 10,
+        "name": "GPIO4",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "MTMS",
+            "signal": "MTMS",
+            "group": "JTAG",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LP_UART_RXD",
+            "signal": "LP_UART_RXD",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "ADC1_CH4",
+            "signal": "ADC1_CH4",
+            "group": "ADC",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPIHD",
+            "signal": "FSPIHD",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO4",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 11,
+        "name": "GPIO5",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "MTDI",
+            "signal": "MTDI",
+            "group": "JTAG",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LP_UART_TXD",
+            "signal": "LP_UART_TXD",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "ADC1_CH5",
+            "signal": "ADC1_CH5",
+            "group": "ADC",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPIWP",
+            "signal": "FSPIWP",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO5",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 12,
+        "name": "GPIO6",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "MTCK",
+            "signal": "MTCK",
+            "group": "JTAG",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LP_I2C_SDA",
+            "signal": "LP_I2C_SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "ADC1_CH6",
+            "signal": "ADC1_CH6",
+            "group": "ADC",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPICLK",
+            "signal": "FSPICLK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO6",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 13,
+        "name": "GPIO7",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "MTDO",
+            "signal": "MTDO",
+            "group": "JTAG",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LP_I2C_SCL",
+            "signal": "LP_I2C_SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPID",
+            "signal": "FSPID",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO7",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 14,
+        "name": "GPIO8",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO8",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 15,
+        "name": "GPIO9",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO9",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 16,
+        "name": "GPIO10",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO10",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 17,
+        "name": "GPIO11",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO11",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 18,
+        "name": "GPIO12",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "USB_D-",
+            "signal": "USB_D-",
+            "group": "USB",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO12",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 19,
+        "name": "GPIO13",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "USB_D+",
+            "signal": "USB_D+",
+            "group": "USB",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO13",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 20,
+        "name": "GPIO24",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SPICS0",
+            "signal": "SPICS0",
+            "group": "SYSTEM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO24",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 21,
+        "name": "GPIO25",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SPIQ",
+            "signal": "SPIQ",
+            "group": "SYSTEM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO25",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 22,
+        "name": "GPIO26",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SPIWP",
+            "signal": "SPIWP",
+            "group": "SYSTEM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO26",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 23,
+        "name": "GPIO27",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "VDD_SPI",
+            "signal": "VDD_SPI",
+            "group": "SYSTEM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO27",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 24,
+        "name": "GPIO28",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SPIHD",
+            "signal": "SPIHD",
+            "group": "SYSTEM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO28",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 25,
+        "name": "GPIO29",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SPICLK",
+            "signal": "SPICLK",
+            "group": "SYSTEM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO29",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 26,
+        "name": "GPIO30",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SPID",
+            "signal": "SPID",
+            "group": "SYSTEM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO30",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 27,
+        "name": "GPIO15",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO15",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 28,
+        "name": "VDDPST2",
+        "type": "POWER",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      },
+      {
+        "number": 29,
+        "name": "GPIO16",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "U0TXD",
+            "signal": "U0TXD",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPICS0",
+            "signal": "FSPICS0",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO16",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 30,
+        "name": "GPIO17",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "U0RXD",
+            "signal": "U0RXD",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPICS1",
+            "signal": "FSPICS1",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO17",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 31,
+        "name": "GPIO18",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SDIO_CMD",
+            "signal": "SDIO_CMD",
+            "group": "SDIO",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPICS2",
+            "signal": "FSPICS2",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO18",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 32,
+        "name": "GPIO19",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SDIO_CLK",
+            "signal": "SDIO_CLK",
+            "group": "SDIO",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPICS3",
+            "signal": "FSPICS3",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO19",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 33,
+        "name": "GPIO20",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SDIO_DATA0",
+            "signal": "SDIO_DATA0",
+            "group": "SDIO",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPICS4",
+            "signal": "FSPICS4",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO20",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 34,
+        "name": "GPIO21",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SDIO_DATA1",
+            "signal": "SDIO_DATA1",
+            "group": "SDIO",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "FSPICS5",
+            "signal": "FSPICS5",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO21",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 35,
+        "name": "GPIO22",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SDIO_DATA2",
+            "signal": "SDIO_DATA2",
+            "group": "SDIO",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO22",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 36,
+        "name": "GPIO23",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "SDIO_DATA3",
+            "signal": "SDIO_DATA3",
+            "group": "SDIO",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 RX (matrix)",
+            "signal": "UART1 RX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MISO (matrix)",
+            "signal": "SPI2 MISO",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "UART1 TX (matrix)",
+            "signal": "UART1 TX",
+            "group": "UART",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 MOSI (matrix)",
+            "signal": "SPI2 MOSI",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 SCK (matrix)",
+            "signal": "SPI2 SCK",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "SPI2 CS (matrix)",
+            "signal": "SPI2 CS",
+            "group": "SPI",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SDA (matrix)",
+            "signal": "I2C0 SDA",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "I2C0 SCL (matrix)",
+            "signal": "I2C0 SCL",
+            "group": "I2C",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "LEDC PWM (matrix)",
+            "signal": "LEDC PWM",
+            "group": "PWM",
+            "evidence": "esp32c6-qfn40-pinout"
+          },
+          {
+            "name": "GPIO interrupt",
+            "signal": "GPIO23",
+            "group": "IRQ",
+            "evidence": "esp32c6-qfn40-pinout"
+          }
+        ],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ],
+        "noteKey": "espGpioNote"
+      },
+      {
+        "number": 37,
+        "name": "VDDA1",
+        "type": "POWER",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      },
+      {
+        "number": 38,
+        "name": "XTAL_N",
+        "type": "SYSTEM",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      },
+      {
+        "number": 39,
+        "name": "XTAL_P",
+        "type": "SYSTEM",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      },
+      {
+        "number": 40,
+        "name": "VDDA2",
+        "type": "POWER",
+        "functions": [],
+        "evidence": [
+          "esp32c6-qfn40-drawing",
+          "esp32c6-qfn40-pinout"
+        ]
+      }
+    ]
+  },
+  {
     "id": "ch32v003f4p6-tssop20",
     "name": "CH32V003F4P6 · TSSOP-20",
     "shortName": "CH32V003F4P6",
@@ -384749,7 +387327,7 @@
             "name": "RX",
             "signal": "RX",
             "group": "UART",
-            "evidence": "nrf52840-dk-headers"
+            "evidence": "nrf52840-dk-buses"
           },
           {
             "name": "PWM",
@@ -384758,23 +387336,24 @@
             "evidence": "nrf52840-dk-headers"
           },
           {
-            "name": "P0.13",
-            "signal": "P0.13",
+            "name": "P1.01",
+            "signal": "P1.01",
             "group": "GPIO",
             "evidence": "nrf52840-dk-headers"
           }
         ],
         "evidence": [
           "nrf52840-dk-layout",
-          "nrf52840-dk-headers"
+          "nrf52840-dk-headers",
+          "nrf52840-dk-buses"
         ],
         "position": {
           "x": 600,
           "y": 612,
           "side": "right"
         },
-        "net": "P0.13",
-        "mcuPort": "P0.13"
+        "net": "P1.01",
+        "mcuPort": "P1.01"
       },
       {
         "number": 16,
@@ -384788,7 +387367,7 @@
             "name": "TX",
             "signal": "TX",
             "group": "UART",
-            "evidence": "nrf52840-dk-headers"
+            "evidence": "nrf52840-dk-buses"
           },
           {
             "name": "PWM",
@@ -384797,23 +387376,24 @@
             "evidence": "nrf52840-dk-headers"
           },
           {
-            "name": "P0.14",
-            "signal": "P0.14",
+            "name": "P1.02",
+            "signal": "P1.02",
             "group": "GPIO",
             "evidence": "nrf52840-dk-headers"
           }
         ],
         "evidence": [
           "nrf52840-dk-layout",
-          "nrf52840-dk-headers"
+          "nrf52840-dk-headers",
+          "nrf52840-dk-buses"
         ],
         "position": {
           "x": 600,
           "y": 586,
           "side": "right"
         },
-        "net": "P0.14",
-        "mcuPort": "P0.14"
+        "net": "P1.02",
+        "mcuPort": "P1.02"
       },
       {
         "number": 17,
@@ -384830,8 +387410,8 @@
             "evidence": "nrf52840-dk-headers"
           },
           {
-            "name": "P0.25",
-            "signal": "P0.25",
+            "name": "P1.03",
+            "signal": "P1.03",
             "group": "GPIO",
             "evidence": "nrf52840-dk-headers"
           }
@@ -384845,8 +387425,8 @@
           "y": 560,
           "side": "right"
         },
-        "net": "P0.25",
-        "mcuPort": "P0.25"
+        "net": "P1.03",
+        "mcuPort": "P1.03"
       },
       {
         "number": 18,
@@ -384857,20 +387437,14 @@
         "type": "GPIO",
         "functions": [
           {
-            "name": "NFC1",
-            "signal": "NFC1",
-            "group": "SYSTEM",
-            "evidence": "nrf52840-dk-headers"
-          },
-          {
             "name": "PWM",
             "signal": "PWM",
             "group": "PWM",
             "evidence": "nrf52840-dk-headers"
           },
           {
-            "name": "P0.09",
-            "signal": "P0.09",
+            "name": "P1.04",
+            "signal": "P1.04",
             "group": "GPIO",
             "evidence": "nrf52840-dk-headers"
           }
@@ -384884,8 +387458,8 @@
           "y": 534,
           "side": "right"
         },
-        "net": "P0.09",
-        "mcuPort": "P0.09"
+        "net": "P1.04",
+        "mcuPort": "P1.04"
       },
       {
         "number": 19,
@@ -384896,20 +387470,14 @@
         "type": "GPIO",
         "functions": [
           {
-            "name": "NFC2",
-            "signal": "NFC2",
-            "group": "SYSTEM",
-            "evidence": "nrf52840-dk-headers"
-          },
-          {
             "name": "PWM",
             "signal": "PWM",
             "group": "PWM",
             "evidence": "nrf52840-dk-headers"
           },
           {
-            "name": "P0.10",
-            "signal": "P0.10",
+            "name": "P1.05",
+            "signal": "P1.05",
             "group": "GPIO",
             "evidence": "nrf52840-dk-headers"
           }
@@ -384923,8 +387491,8 @@
           "y": 508,
           "side": "right"
         },
-        "net": "P0.10",
-        "mcuPort": "P0.10"
+        "net": "P1.05",
+        "mcuPort": "P1.05"
       },
       {
         "number": 20,
@@ -385007,8 +387575,8 @@
             "evidence": "nrf52840-dk-headers"
           },
           {
-            "name": "P1.02",
-            "signal": "P1.02",
+            "name": "P1.08",
+            "signal": "P1.08",
             "group": "GPIO",
             "evidence": "nrf52840-dk-headers"
           }
@@ -385022,8 +387590,8 @@
           "y": 430,
           "side": "right"
         },
-        "net": "P1.02",
-        "mcuPort": "P1.02"
+        "net": "P1.08",
+        "mcuPort": "P1.08"
       },
       {
         "number": 23,
@@ -385033,78 +387601,6 @@
         "name": "D8",
         "type": "GPIO",
         "functions": [
-          {
-            "name": "PWM",
-            "signal": "PWM",
-            "group": "PWM",
-            "evidence": "nrf52840-dk-headers"
-          },
-          {
-            "name": "P1.08",
-            "signal": "P1.08",
-            "group": "GPIO",
-            "evidence": "nrf52840-dk-headers"
-          }
-        ],
-        "evidence": [
-          "nrf52840-dk-layout",
-          "nrf52840-dk-headers"
-        ],
-        "position": {
-          "x": 600,
-          "y": 384,
-          "side": "right"
-        },
-        "net": "P1.08",
-        "mcuPort": "P1.08"
-      },
-      {
-        "number": 24,
-        "physicalLabel": "DIGITAL.10",
-        "connector": "DIGITAL",
-        "connectorPin": 10,
-        "name": "D9",
-        "type": "GPIO",
-        "functions": [
-          {
-            "name": "PWM",
-            "signal": "PWM",
-            "group": "PWM",
-            "evidence": "nrf52840-dk-headers"
-          },
-          {
-            "name": "P1.09",
-            "signal": "P1.09",
-            "group": "GPIO",
-            "evidence": "nrf52840-dk-headers"
-          }
-        ],
-        "evidence": [
-          "nrf52840-dk-layout",
-          "nrf52840-dk-headers"
-        ],
-        "position": {
-          "x": 600,
-          "y": 358,
-          "side": "right"
-        },
-        "net": "P1.09",
-        "mcuPort": "P1.09"
-      },
-      {
-        "number": 25,
-        "physicalLabel": "DIGITAL.11",
-        "connector": "DIGITAL",
-        "connectorPin": 11,
-        "name": "D10",
-        "type": "GPIO",
-        "functions": [
-          {
-            "name": "CS",
-            "signal": "CS",
-            "group": "SPI",
-            "evidence": "nrf52840-dk-headers"
-          },
           {
             "name": "PWM",
             "signal": "PWM",
@@ -385124,25 +387620,58 @@
         ],
         "position": {
           "x": 600,
-          "y": 332,
+          "y": 384,
           "side": "right"
         },
         "net": "P1.10",
         "mcuPort": "P1.10"
       },
       {
-        "number": 26,
-        "physicalLabel": "DIGITAL.12",
+        "number": 24,
+        "physicalLabel": "DIGITAL.10",
         "connector": "DIGITAL",
-        "connectorPin": 12,
-        "name": "D11",
+        "connectorPin": 10,
+        "name": "D9",
         "type": "GPIO",
         "functions": [
           {
-            "name": "MOSI",
-            "signal": "MOSI",
-            "group": "SPI",
+            "name": "PWM",
+            "signal": "PWM",
+            "group": "PWM",
             "evidence": "nrf52840-dk-headers"
+          },
+          {
+            "name": "P1.11",
+            "signal": "P1.11",
+            "group": "GPIO",
+            "evidence": "nrf52840-dk-headers"
+          }
+        ],
+        "evidence": [
+          "nrf52840-dk-layout",
+          "nrf52840-dk-headers"
+        ],
+        "position": {
+          "x": 600,
+          "y": 358,
+          "side": "right"
+        },
+        "net": "P1.11",
+        "mcuPort": "P1.11"
+      },
+      {
+        "number": 25,
+        "physicalLabel": "DIGITAL.11",
+        "connector": "DIGITAL",
+        "connectorPin": 11,
+        "name": "D10",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "CS",
+            "signal": "CS",
+            "group": "SPI",
+            "evidence": "nrf52840-dk-buses"
           },
           {
             "name": "PWM",
@@ -385159,29 +387688,30 @@
         ],
         "evidence": [
           "nrf52840-dk-layout",
-          "nrf52840-dk-headers"
+          "nrf52840-dk-headers",
+          "nrf52840-dk-buses"
         ],
         "position": {
           "x": 600,
-          "y": 306,
+          "y": 332,
           "side": "right"
         },
         "net": "P1.12",
         "mcuPort": "P1.12"
       },
       {
-        "number": 27,
-        "physicalLabel": "DIGITAL.13",
+        "number": 26,
+        "physicalLabel": "DIGITAL.12",
         "connector": "DIGITAL",
-        "connectorPin": 13,
-        "name": "D12",
+        "connectorPin": 12,
+        "name": "D11",
         "type": "GPIO",
         "functions": [
           {
-            "name": "MISO",
-            "signal": "MISO",
+            "name": "MOSI",
+            "signal": "MOSI",
             "group": "SPI",
-            "evidence": "nrf52840-dk-headers"
+            "evidence": "nrf52840-dk-buses"
           },
           {
             "name": "PWM",
@@ -385198,15 +387728,56 @@
         ],
         "evidence": [
           "nrf52840-dk-layout",
-          "nrf52840-dk-headers"
+          "nrf52840-dk-headers",
+          "nrf52840-dk-buses"
+        ],
+        "position": {
+          "x": 600,
+          "y": 306,
+          "side": "right"
+        },
+        "net": "P1.13",
+        "mcuPort": "P1.13"
+      },
+      {
+        "number": 27,
+        "physicalLabel": "DIGITAL.13",
+        "connector": "DIGITAL",
+        "connectorPin": 13,
+        "name": "D12",
+        "type": "GPIO",
+        "functions": [
+          {
+            "name": "MISO",
+            "signal": "MISO",
+            "group": "SPI",
+            "evidence": "nrf52840-dk-buses"
+          },
+          {
+            "name": "PWM",
+            "signal": "PWM",
+            "group": "PWM",
+            "evidence": "nrf52840-dk-headers"
+          },
+          {
+            "name": "P1.14",
+            "signal": "P1.14",
+            "group": "GPIO",
+            "evidence": "nrf52840-dk-headers"
+          }
+        ],
+        "evidence": [
+          "nrf52840-dk-layout",
+          "nrf52840-dk-headers",
+          "nrf52840-dk-buses"
         ],
         "position": {
           "x": 600,
           "y": 280,
           "side": "right"
         },
-        "net": "P1.13",
-        "mcuPort": "P1.13"
+        "net": "P1.14",
+        "mcuPort": "P1.14"
       },
       {
         "number": 28,
@@ -385220,7 +387791,7 @@
             "name": "SCK",
             "signal": "SCK",
             "group": "SPI",
-            "evidence": "nrf52840-dk-headers"
+            "evidence": "nrf52840-dk-buses"
           },
           {
             "name": "PWM",
@@ -385237,7 +387808,8 @@
         ],
         "evidence": [
           "nrf52840-dk-layout",
-          "nrf52840-dk-headers"
+          "nrf52840-dk-headers",
+          "nrf52840-dk-buses"
         ],
         "position": {
           "x": 600,
@@ -385295,7 +387867,7 @@
             "name": "SDA",
             "signal": "SDA",
             "group": "I2C",
-            "evidence": "nrf52840-dk-headers"
+            "evidence": "nrf52840-dk-buses"
           },
           {
             "name": "PWM",
@@ -385312,7 +387884,8 @@
         ],
         "evidence": [
           "nrf52840-dk-layout",
-          "nrf52840-dk-headers"
+          "nrf52840-dk-headers",
+          "nrf52840-dk-buses"
         ],
         "position": {
           "x": 600,
@@ -385334,7 +387907,7 @@
             "name": "SCL",
             "signal": "SCL",
             "group": "I2C",
-            "evidence": "nrf52840-dk-headers"
+            "evidence": "nrf52840-dk-buses"
           },
           {
             "name": "PWM",
@@ -385351,7 +387924,8 @@
         ],
         "evidence": [
           "nrf52840-dk-layout",
-          "nrf52840-dk-headers"
+          "nrf52840-dk-headers",
+          "nrf52840-dk-buses"
         ],
         "position": {
           "x": 600,

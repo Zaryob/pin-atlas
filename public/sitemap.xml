@@ -1544,6 +1544,20 @@ permalink: /sitemap.xml
     <lastmod>2026-11-19</lastmod>
   </url>
   <url>
+    <loc>https://zaryob.github.io/pin-atlas/boards/esp32-c6-qfn40/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zaryob.github.io/pin-atlas/boards/esp32-c6-qfn40/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zaryob.github.io/pin-atlas/tr/boards/esp32-c6-qfn40/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zaryob.github.io/pin-atlas/boards/esp32-c6-qfn40/" />
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://zaryob.github.io/pin-atlas/tr/boards/esp32-c6-qfn40/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zaryob.github.io/pin-atlas/boards/esp32-c6-qfn40/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zaryob.github.io/pin-atlas/tr/boards/esp32-c6-qfn40/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zaryob.github.io/pin-atlas/boards/esp32-c6-qfn40/" />
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
     <loc>https://zaryob.github.io/pin-atlas/boards/ch32v003f4p6-tssop20/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zaryob.github.io/pin-atlas/boards/ch32v003f4p6-tssop20/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://zaryob.github.io/pin-atlas/tr/boards/ch32v003f4p6-tssop20/" />

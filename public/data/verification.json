@@ -1,7 +1,7 @@
 {
   "verifiedOn": "2026-11-05",
-  "physicalPins": 7050,
-  "functionAssignments": 32248,
+  "physicalPins": 7090,
+  "functionAssignments": 32595,
   "documents": [
     {
       "id": "rp2350",
@@ -1607,6 +1607,24 @@
       "revision": "PCA10056 Hardware v1.3.0+",
       "url": "https://docs.nordicsemi.com/bundle/ug_nrf52840_dk/page/UG/dk/intro.html",
       "unlocked": "docs.nordicsemi.com publishes this guide as HTML for its latest revision only and answers scripted downloads with HTTP 403, so no stable copy can be hashed."
+    },
+    {
+      "id": "nrf52840-dk-dts",
+      "title": "nRF Connect SDK Zephyr tree · boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts",
+      "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts",
+      "viewUrl": "https://github.com/nrfconnect/sdk-zephyr/blob/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts",
+      "publisher": "Nordic Semiconductor",
+      "revision": "2d22884f52a01236d404fb2e6910d3683f680af6",
+      "sha256": "3fea9d8202f5136380c8cb8270606cd6a4d4a839c1904934b07c535e1fdd43af"
+    },
+    {
+      "id": "nrf52840-dk-pinctrl",
+      "title": "nRF Connect SDK Zephyr tree · boards/nordic/nrf52840dk/nrf52840dk_nrf52840-pinctrl.dtsi",
+      "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840-pinctrl.dtsi",
+      "viewUrl": "https://github.com/nrfconnect/sdk-zephyr/blob/2d22884f52a01236d404fb2e6910d3683f680af6/boards/nordic/nrf52840dk/nrf52840dk_nrf52840-pinctrl.dtsi",
+      "publisher": "Nordic Semiconductor",
+      "revision": "2d22884f52a01236d404fb2e6910d3683f680af6",
+      "sha256": "8a06b68a9523f5073aaf38a408a4b83204f4d4f8f22bb7a099ceec37c2731af9"
     }
   ],
   "boards": [
@@ -2607,6 +2625,15 @@
       ]
     },
     {
+      "id": "esp32-c6-qfn40",
+      "physicalPins": 40,
+      "functionAssignments": 349,
+      "physicalSourceMethods": [
+        "pdf-table",
+        "visual-diagram"
+      ]
+    },
+    {
       "id": "ch32v003f4p6-tssop20",
       "physicalPins": 20,
       "functionAssignments": 84,
@@ -2628,9 +2655,9 @@
     {
       "id": "nrf52840-dk",
       "physicalPins": 32,
-      "functionAssignments": 62,
+      "functionAssignments": 60,
       "physicalSourceMethods": [
-        "source-table",
+        "source-code",
         "visual-diagram"
       ]
     }

@@ -8,7 +8,7 @@ Contributing a profile? Follow the [board and MCU verification workflow](docs/AD
 
 A pin guide in English and Turkish, built from manufacturer documentation and identified board references. View physical pin positions, alternate functions, and wiring plans in one workspace. The interface, schematic drawings, and application code were made for this project. The console theme is shared with my personal site.
 
-The catalog contains 107 board, header and chip profiles. It lists 6,946 physical pin records and 31,756 function assignments from 177 hash-locked source records. The catalog-wide verification date is 5 November 2026. Profiles added or reviewed later carry their own verification dates.
+The catalog contains 112 board, header and chip profiles. It lists 7,090 physical pin records and 32,595 function assignments from 181 hash-locked source records. One further document, Nordic’s HTML-only nRF52840 DK guide, is recorded without a lock. The catalog-wide verification date is 5 November 2026. Profiles added or reviewed later carry their own verification dates.
 
 ## Pin layouts
 
@@ -135,7 +135,7 @@ GitHub Actions runs `python3 scripts/verify-official-sources.py --table-snapshot
 
 - **Parsed from the document.** The generator reads PDF tables, XML, KiCad or source files from the locked copy. This covers most STM32, Raspberry Pi, Espressif, Arduino core, Jetson, BeagleBone Black and micro:bit data.
 - **Hand-recorded tables.** The generators for Adafruit Feather RP2040 and Teensy 4.1 contain tables typed in from the cited pinout and do not open the locked document. For Teensy, the PWM, ADC and port data were cross-checked against the Teensy core source, which is not a locked document.
-- **Visual reading.** Some contact positions and labels were transcribed from a drawing or photo. Earlier observations are in `sources/manual-observations.json`. The recently added profiles record these readings alongside their source extractors. In [the generated verification report](public/data/verification.json), 68 of 107 profiles list visual evidence, and 700 of 6,946 pin records (10.1%) cite only visual evidence for their physical contacts.
+- **Visual reading.** Some contact positions and labels were transcribed from a drawing or photo. Earlier observations are in `sources/manual-observations.json`. The recently added profiles record these readings alongside their source extractors. In [the generated verification report](public/data/verification.json), 73 of 112 profiles list visual evidence, and 700 of 7,090 pin records (9.9%) cite only visual evidence for their physical contacts.
 
 The same record explains the IOVDD discrepancy in RP2350 Release 8. See the full method in the [verification record](docs/VERIFICATION.md).
 

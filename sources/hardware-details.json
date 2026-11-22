@@ -5574,6 +5574,24 @@
       },
       "reviewedOn": "2026-11-19"
     },
+    "esp32-c6-qfn40": {
+      "sources": [
+        "esp32c6-datasheet"
+      ],
+      "cpu": "1 × HP RISC-V + LP RISC-V",
+      "clock": "160 MHz HP / 20 MHz LP",
+      "ram": "512 KB HP SRAM + 16 KB LP SRAM",
+      "flash": "Off-package Flash on GPIO24–GPIO30",
+      "power": "3.0–3.6 V VDD",
+      "date": {
+        "kind": "documented",
+        "value": "2023",
+        "sources": [
+          "esp32c6-datasheet"
+        ]
+      },
+      "reviewedOn": "2026-11-19"
+    },
     "ch32v003f4p6-tssop20": {
       "sources": [
         "ch32v003-datasheet"

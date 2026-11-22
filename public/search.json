@@ -1513,6 +1513,20 @@
   },
   {
     "lang": "tr",
+    "title": "ESP32-C6 · QFN-40",
+    "url": "/pin-atlas/#board=esp32-c6-qfn40&profile=esp32-c6-qfn40",
+    "type": "pin-atlas/",
+    "description": "QFN-40 · yalın MCU · 160 MHz · ESP32-C6 · Espressif"
+  },
+  {
+    "lang": "en",
+    "title": "ESP32-C6 · QFN-40",
+    "url": "/pin-atlas/#board=esp32-c6-qfn40&profile=esp32-c6-qfn40",
+    "type": "pin-atlas/",
+    "description": "QFN-40 · bare MCU · 160 MHz · ESP32-C6 · Espressif"
+  },
+  {
+    "lang": "tr",
     "title": "CH32V003F4P6 · TSSOP-20",
     "url": "/pin-atlas/#board=ch32v003f4p6-tssop20&profile=ch32v003f4p6-tssop20",
     "type": "pin-atlas/",
