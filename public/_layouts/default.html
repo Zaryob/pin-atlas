@@ -37,6 +37,7 @@
   <link rel="alternate" hreflang="en" href="{{ atlas_origin }}/" data-language-route="{{ '/' | relative_url }}">
   <link rel="alternate" hreflang="tr" href="{{ atlas_origin }}/tr/" data-language-route="{{ '/tr/' | relative_url }}">
   <link rel="alternate" hreflang="x-default" href="{{ atlas_origin }}/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Pin Atlas","url":{{ atlas_origin | append: atlas_path | jsonify }},"description":{{ atlas_description | jsonify }},"inLanguage":{{ atlas_lang | jsonify }},"author":{"@type":"Person","name":"Süleyman Poyraz","url":"https://zaryob.github.io/"}}</script>
 </head>
 <body class="pin-atlas-site">
   {% include console-header.html %}

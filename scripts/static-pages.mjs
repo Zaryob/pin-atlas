@@ -198,7 +198,7 @@ function sitemap(site, bundles, profiles) {
   return `---\nlayout: null\npermalink: /sitemap.xml\n---\n<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${languages.map(language => url(home[language],home)).join('\n')}
+${languages.map(language => url(home[language],home,[...dates].sort().at(-1))).join('\n')}
 ${languages.map(language => url(index[language],index,[...dates].sort().at(-1))).join('\n')}
 ${profiles.flatMap((profile,position) => {
     const paths = Object.fromEntries(languages.map(language => [language,boardPath(profile.id,language)]));
