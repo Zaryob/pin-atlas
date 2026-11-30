@@ -4,7 +4,7 @@
 Tables are extracted afresh with pdfplumber, from commit-pinned manufacturer
 Markdown, or from hash-locked raw ST table snapshots when requested. Outline-only diagrams use recorded visual observations.
 """
-import argparse,copy,csv,hashlib,io,json,re,subprocess,sys
+import argparse,copy,csv,hashlib,io,json,re,subprocess,sys,time
 from pathlib import Path
 try:
     import pdfplumber
@@ -70,12 +70,20 @@ def acquire(use_snapshots=False):
                     if re.match(r'https://www\.st\.com(\.cn)?/',url):
                         # st.com answers only HTTP/2 requests that negotiate compression and send a Safari-style User-Agent.
                         attempts.insert(0,base+['--compressed','--max-time','120','-A','Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15','-H','Accept-Language: en-US,en;q=0.9'])
-                    for command in attempts:
-                        result=subprocess.run(command+[url,'-o',str(temporary)])
-                        if result.returncode==0:break
+                    # A CDN can answer 200 with a page that is not the document. That is an
+                    # unavailable download, not a new revision: retry it, and name what arrived.
+                    for retry in range(3):
+                        for command in attempts:
+                            result=subprocess.run(command+[url,'-o',str(temporary)])
+                            if result.returncode==0:break
+                        body=temporary.read_bytes() if result.returncode==0 else b''
+                        if result.returncode!=0 or not doc['file'].endswith('.pdf') or body.startswith(b'%PDF'):break
+                        print(f"Not a PDF from {url} for {doc['id']} ({len(body)} bytes, starts {body[:60]!r}); retrying.",flush=True)
+                        time.sleep(5*(retry+1));result=subprocess.CompletedProcess(command,1)
                     if result.returncode==0:
-                        if hashlib.sha256(temporary.read_bytes()).hexdigest()!=doc['sha256']:
-                            sys.exit(f"Source hash mismatch: {doc['id']}. Review the source revision; do not silently update the lock.")
+                        actual=hashlib.sha256(body).hexdigest()
+                        if actual!=doc['sha256']:
+                            sys.exit(f"Source hash mismatch: {doc['id']} ({len(body)} bytes, sha256 {actual[:12]}). Review the source revision; do not silently update the lock.")
                         temporary.replace(path)
                         break
                     print(f"Download unavailable for {doc['id']}; trying the next recorded URL.",flush=True)
