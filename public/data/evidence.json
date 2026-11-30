@@ -11,10 +11,10 @@
     {
       "id": "pico2w",
       "title": "Raspberry Pi Pico 2 W Datasheet",
-      "revision": "Release 2 · 2026-07-03",
+      "revision": "Release 3 · 2026-11-19",
       "file": "pico2w.pdf",
       "url": "https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-3-pico-2-w-datasheet.pdf",
-      "sha256": "8f519b945e9f7078ffd3fee464992fca376d8037ebcd1f83bd2a021241717eb2"
+      "sha256": "f6e2108dff57547bc62664f164eaeb317878dc6164aa1e05f8081e6429b233aa"
     },
     {
       "id": "pico2w-pinout",
@@ -68,18 +68,18 @@
     {
       "id": "pico",
       "title": "Raspberry Pi Pico Datasheet",
-      "revision": "Release 21 · 2026-07-03",
+      "revision": "Release 22 · 2026-11-19",
       "file": "pico.pdf",
       "url": "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf",
-      "sha256": "757ff485227493b9fcc0c2c96c4dea9de020e1d8b2b11e2aa4f9ee8b25aa89eb"
+      "sha256": "bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb"
     },
     {
       "id": "picow",
       "title": "Raspberry Pi Pico W Datasheet",
-      "revision": "Release 7 · 2026-07-03",
+      "revision": "Release 8 · 2026-11-19",
       "file": "picow.pdf",
       "url": "https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf",
-      "sha256": "ba8649ba98437301b9f1621504569a27f1d2ba6111795b4df76783adb08de7c5"
+      "sha256": "ea1b76c6413f1afda7ea6fe5b3d3ba14fceafe92aa935590c5181220253bcd29"
     },
     {
       "id": "pico2",
@@ -533,10 +533,10 @@
       "id": "esp32c3-datasheet",
       "title": "ESP32C3 series datasheet",
       "publisher": "Espressif",
-      "revision": "Snapshot reviewed 2026-11-04",
+      "revision": "Version 2.5 · snapshot reviewed 2026-11-30",
       "file": "esp32c3.pdf",
       "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf",
-      "sha256": "833fc000b4b3c3d39c496fcbd597fed5806956503ce7390b19cc8ae82f19f968"
+      "sha256": "fede706c39ce663c861136724ffe32dff3f1407fa7f2dac18bbd0d21f0634205"
     },
     {
       "id": "esp32s3-devkit-guide",
@@ -591,10 +591,10 @@
       "id": "esp32c6-datasheet",
       "title": "ESP32C6 series datasheet",
       "publisher": "Espressif",
-      "revision": "Snapshot reviewed 2026-11-04",
+      "revision": "Version 1.6 · snapshot reviewed 2026-11-30",
       "file": "esp32-c6-datasheet.pdf",
       "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf",
-      "sha256": "372a5b42b2900c83ef4309149c8835e9ae2d1be19244995bf2fb83af4dc5edf1"
+      "sha256": "c9bf7ece109859a93be2b4d780370478655a7830c0c171cea6670caf8ab3c339"
     },
     {
       "id": "atmega328p-datasheet",
@@ -1365,8 +1365,8 @@
       "url": "https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf",
       "viewUrl": "https://www.raspberrypi.com/documentation/computers/compute-module.html",
       "publisher": "Raspberry Pi Ltd",
-      "revision": "RP-008180-DS",
-      "sha256": "80070fefd8db6e8abc6e146c8b7b5fb318ba129cc1e28826936d547fde79c863"
+      "revision": "RP-008180-DS · Release 4 · 2026-11-19",
+      "sha256": "47f4eada50a7e0cf4807ecb60a02774b9c151739e2d2b4df1c5315ac7ff21f92"
     },
     {
       "id": "bcm2835-peripherals",
@@ -1663,7 +1663,7 @@
       "revision": "SLASEX6C · October 2025",
       "file": "mspm0g3507-datasheet.pdf",
       "url": "https://www.ti.com/lit/ds/symlink/mspm0g3507.pdf",
-      "sha256": "0cba2418fd28709c77829d98168988d3577628aa7dbb26f16587545a64a6b636"
+      "sha256": "25790de446c0cd576e327e45e3235387a15602a4b88f2a6546674c1e05a57c7e"
     },
     {
       "id": "xiao-rp2350-back",
@@ -1708,7 +1708,7 @@
       "revision": "SLASEX0D · 2024-01",
       "file": "mspm0l1306.pdf",
       "url": "https://www.ti.com/lit/ds/symlink/mspm0l1306.pdf",
-      "sha256": "d79bb920f524c429e1eaf57ddef6103042453971d4975c900bb09071328effbb"
+      "sha256": "caa1c253861bce886a0657804080d6bea30d09fe8ce9d5ab0120f8646d528a59"
     },
     {
       "id": "mspm33c321a-datasheet",
@@ -1726,7 +1726,7 @@
       "revision": "SLASEC4D · 2019-12",
       "file": "msp430fr2355.pdf",
       "url": "https://www.ti.com/lit/ds/symlink/msp430fr2355.pdf",
-      "sha256": "561aca0b9465dcf9f8ef44b81a7320b92bdd14287b89fe028b136cb5b36f9162"
+      "sha256": "d4640c5acc5db397e7628bff95c055f3744cac32d54670198f1b33439001f44b"
     },
     {
       "id": "lp-mspm0g3507-guide",
@@ -3033,8 +3033,8 @@
     "esp32c3-adc2-note": {
       "document": "esp32c3-datasheet",
       "title": "ESP32C3 series datasheet",
-      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf#page=49",
-      "page": 49,
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf#page=50",
+      "page": 50,
       "locator": "§4.2.2.1 SAR ADC · note: ADC2 of some chip revisions is not operable; ADC2 is not factory-calibrated",
       "method": "pdf-text"
     },

@@ -80,8 +80,8 @@ def build_espressif(cache,docs,obs,ref,verified_on):
                         pin['analogCautionKey']='espAdc2Note'
                         if chip=='esp32c3':
                             # ESP32-C3 has its own, stronger caveat than the classic ESP32 Wi-Fi sharing note.
-                            with pdfplumber.open(cache/docs[ds]['file']) as sheet:assert 'ADC2ofsomechiprevisionsisnotoperable' in ''.join((sheet.pages[48].extract_text() or '').split())
-                            adc2=ref('esp32c3-adc2-note',ds,49,'§4.2.2.1 SAR ADC · note: ADC2 of some chip revisions is not operable; ADC2 is not factory-calibrated','pdf-text')
+                            with pdfplumber.open(cache/docs[ds]['file']) as sheet:assert 'ADC2ofsomechiprevisionsisnotoperable' in ''.join((sheet.pages[49].extract_text() or '').split())
+                            adc2=ref('esp32c3-adc2-note',ds,50,'§4.2.2.1 SAR ADC · note: ADC2 of some chip revisions is not operable; ADC2 is not factory-calibrated','pdf-text')
                             pin['analogCautionKey']='espC3Adc2Note';pin['noteEvidence']={'espC3Adc2Note':[adc2]};pin['evidence'].append(adc2)
                     if gp in ({1,3} if chip=='esp32' else {20,21} if chip=='esp32c3' else {16,17} if chip=='esp32c6' else {43,44}):pin['boardCircuitKey']='espUartBridgeNote'
                 elif pin['type']=='SYSTEM' and not pin.get('reserved'):pin['noteKey']='espEnableNote'

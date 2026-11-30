@@ -97,9 +97,9 @@ def build_seeed(cache, docs, observations, ref, verified_on, bank2040, rp2040_ph
                   'Boot configurations · strapping levels sampled during reset')
 
     with pdfplumber.open(cache / docs['esp32c3-datasheet']['file']) as pdf:
-        adc_text = ''.join((pdf.pages[48].extract_text() or '').split())
+        adc_text = ''.join((pdf.pages[49].extract_text() or '').split())
     assert 'ADC2ofsomechiprevisionsisnotoperable' in adc_text and 'isnotfactory-calibrated' in adc_text
-    adc_c3 = ref('esp32c3-adc2-note', 'esp32c3-datasheet', 49, '§4.2.2.1 SAR ADC · note: ADC2 of some chip revisions is not operable; ADC2 is not factory-calibrated', 'pdf-text')
+    adc_c3 = ref('esp32c3-adc2-note', 'esp32c3-datasheet', 50, '§4.2.2.1 SAR ADC · note: ADC2 of some chip revisions is not operable; ADC2 is not factory-calibrated', 'pdf-text')
     with pdfplumber.open(schematic_c3) as pdf:
         sheet_words = {word['text'] for word in pdf.pages[2].extract_words()}
     # Sheet 3 routes USB straight to the SoC (ESP_USB_DP/DM) and puts the BOOT0 switch on net D9.

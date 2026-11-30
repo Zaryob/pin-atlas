@@ -313,7 +313,7 @@ assert not any('rp2350E9Note' in p.get('warnings',[]) for id in ('pico','picow',
 assert not any(p.get('boardCircuitKey')=='espUartBridgeNote' for p in xiao_c3.values())
 assert xiao_c3[7]['boardCircuitKey']==xiao_c3[14]['boardCircuitKey']=='xiaoC3Uart0Note' and xiao_c3[12]['boardCircuitKey']=='xiaoC3BootNote' and xiao_c3[12]['net']=='GPIO9'
 c3kit=next(p for p in board_by_id['esp32-c3-devkitm-1']['pins'] if p.get('analogCautionKey'))
-assert c3kit['analogCautionKey']=='espC3Adc2Note' and refs['esp32c3-adc2-note']['page']==49
+assert c3kit['analogCautionKey']=='espC3Adc2Note' and refs['esp32c3-adc2-note']['page']==50
 assert all(p.get('analogCautionKey')!='espC3Adc2Note' for id in ('esp32-devkitc-v4','esp32-s3-devkitc-1') for p in board_by_id[id]['pins'])
 # XIAO SAMD21: TCC names from DS40001882L Table 7-1; PA08 is NMI only; D5/D7 share EXTINT[9].
 samd=by_label('xiao-samd21')
