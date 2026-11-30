@@ -60,10 +60,10 @@
     {
       "id": "rp2040",
       "title": "RP2040 Datasheet",
-      "revision": "2025-02-20 build",
+      "revision": "Release 13 · 2026-11-19",
       "file": "rp2040.pdf",
       "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
-      "sha256": "be56fbb75ba0ae9e26558a73c93ac3e75c2ad4e6878d3b6703de2a76d886ea8c"
+      "sha256": "a4c31537d6052d2b83a12c0d550b1e0a172ca12a342d3dee40d8d03416028b4d"
     },
     {
       "id": "pico",
@@ -1966,19 +1966,19 @@
       "locator": "§3.1.1 · Table 4 · GPIO function selection a0–a8",
       "method": "pdf-table"
     },
-    "rp2040-bank0-p13": {
-      "document": "rp2040",
-      "title": "RP2040 Datasheet",
-      "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf#page=13",
-      "page": 13,
-      "locator": "§1.4.3 · Table 2 · Bank 0 function selectors F1–F9",
-      "method": "pdf-table"
-    },
     "rp2040-bank0-p14": {
       "document": "rp2040",
       "title": "RP2040 Datasheet",
       "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf#page=14",
       "page": 14,
+      "locator": "§1.4.3 · Table 2 · Bank 0 function selectors F1–F9",
+      "method": "pdf-table"
+    },
+    "rp2040-bank0-p15": {
+      "document": "rp2040",
+      "title": "RP2040 Datasheet",
+      "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf#page=15",
+      "page": 15,
       "locator": "§1.4.3 · Table 2 · Bank 0 function selectors F1–F9",
       "method": "pdf-table"
     },
@@ -3521,8 +3521,8 @@
     "rp2040-qfn56-physical": {
       "document": "rp2040",
       "title": "RP2040 Datasheet",
-      "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf#page=12",
-      "page": 12,
+      "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf#page=13",
+      "page": 13,
       "locator": "Figure 3 · QFN-56 top view and exposed GND pad",
       "method": "visual-diagram"
     },

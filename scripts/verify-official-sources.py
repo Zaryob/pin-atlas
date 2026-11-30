@@ -198,7 +198,7 @@ def pico(bank0):
 def rp2040_functions():
     bank0={}
     with pdfplumber.open(CACHE/'rp2040.pdf') as pdf:
-        for index in (12,13):
+        for index in (13,14):
             for table in pdf.pages[index].extract_tables():
                 if len(table[0])!=10:continue
                 for row in table:
@@ -374,7 +374,7 @@ def jetson_orin_nano():
     return {'id':'jetson-orin-nano','name':'NVIDIA Jetson Orin Nano','shortName':'Jetson Orin Nano','family':'NVIDIA Jetson','subtitle':'J12 · P3768 carrier · 40-pin expansion header','layout':'header','packagePins':40,'gpioCount':28,'voltage':'3.3 V I/O','mcu':'Tegra234','processor':'Jetson Orin Nano','verifiedOn':MANIFEST['verifiedOn'],'scopeKey':'jetsonScope','compatibleKey':'jetsonCompatible','headerLabel':'J12','source':DOCS[doc]['url']+'#page=25','datasheet':DOCS[doc]['url'],'searchTerms':'Jetson Orin Nano NVIDIA P3768 J12 Tegra234','pins':pins}
 
 def rp2040_package(bank0, board_base):
-    physical=ref('rp2040-qfn56-physical','rp2040',12,'Figure 3 · QFN-56 top view and exposed GND pad','visual-diagram')
+    physical=ref('rp2040-qfn56-physical','rp2040',13,'Figure 3 · QFN-56 top view and exposed GND pad','visual-diagram')
     names=OBS['rp2040-qfn56']['pins']
     assert len(names)==56
     pins=[]
@@ -388,7 +388,7 @@ def rp2040_package(bank0, board_base):
     return {**board_base,'id':'rp2040','name':'RP2040','subtitle':'QFN-56 · dual Cortex-M0+',
             'layout':'qfn','packageName':'QFN-56','packagePins':56,'gpioCount':30,'voltage':'1.8–3.3 V I/O',
             'mcu':'RP2040','processor':'Cortex-M0+','clock':'133 MHz',
-            'source':DOCS['rp2040']['url']+'#page=12','datasheet':DOCS['rp2040']['url'],'pins':pins}
+            'source':DOCS['rp2040']['url']+'#page=13','datasheet':DOCS['rp2040']['url'],'pins':pins}
 
 def link_board_packages(boards):
     by_id={board['id']:board for board in boards}
@@ -473,7 +473,7 @@ def build(use_snapshots=False):
     boards.extend(build_compute_modules(CACHE,DOCS,OBS,ref,MANIFEST['verifiedOn'],boards[1]['pins'],boards[2]['pins']))
     boards.extend(build_pi_header_boards(CACHE,DOCS,ref,function,clean,MANIFEST['verifiedOn'],boards[1]['pins'],boards[2]['pins']))
     boards.extend(build_avr_packages(CACHE,DOCS,OBS,ref,MANIFEST['verifiedOn']))
-    rp2040_phys = ref('rp2040-qfn56-physical','rp2040',12,'Figure 3 · QFN-56 top view and exposed GND pad','visual-diagram')
+    rp2040_phys = ref('rp2040-qfn56-physical','rp2040',13,'Figure 3 · QFN-56 top view and exposed GND pad','visual-diagram')
     boards.extend(build_seeed(CACHE,DOCS,OBS,ref,MANIFEST['verifiedOn'],bank2040,rp2040_phys))
     boards.extend(build_microbit(CACHE,DOCS,OBS,ref,MANIFEST['verifiedOn']))
     rp2040_chip=rp2040_package(bank2040,board_base)

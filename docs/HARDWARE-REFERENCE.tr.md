@@ -1017,7 +1017,7 @@ Belirtilen saat, MCU üst sınırıdır. PLL, besleme ve Flash bekleme çevrimle
 
 ### RP2040
 
-[Pin Atlas](https://zaryob.github.io/pin-atlas/#board=rp2040&profile=rp2040) · [Pin referansı](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf#page=12) · [Datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf)
+[Pin Atlas](https://zaryob.github.io/pin-atlas/#board=rp2040&profile=rp2040) · [Pin referansı](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf#page=13) · [Datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf)
 
 - **Yonga tanıtımı:** 2021-01-21. [pico launch announcement](https://www.raspberrypi.com/news/raspberry-pi-silicon-pico-now-on-sale/)
 - **İşlemci:** 2 × Arm Cortex-M0+. [RP2040 Datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf)

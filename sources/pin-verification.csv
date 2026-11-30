@@ -710,227 +710,227 @@ raspberry-pi-5,40,GPIO21,GPIO,I2S1_SDO[0],ALT4,I2S1_SDO[0],pi-header-doc | pi4-j
 raspberry-pi-5,40,GPIO21,GPIO,SYS_RIO[21],ALT5,SYS_RIO[21],pi-header-doc | pi4-j8,rp1-alt-p16
 raspberry-pi-5,40,GPIO21,GPIO,PROC_RIO[21],ALT6,PROC_RIO[21],pi-header-doc | pi4-j8,rp1-alt-p16
 raspberry-pi-5,40,GPIO21,GPIO,PIO[21],ALT7,PIO[21],pi-header-doc | pi4-j8,rp1-alt-p16
-pico,1,GP0,GPIO,SPI0 RX,F1,SPI0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,1,GP0,GPIO,UART0 TX,F2,UART0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,1,GP0,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,1,GP0,GPIO,PWM0 A,F4,PWM0 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,1,GP0,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,1,GP0,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,1,GP0,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,1,GP0,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,2,GP1,GPIO,SPI0 CSn,F1,SPI0 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,2,GP1,GPIO,UART0 RX,F2,UART0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,2,GP1,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,2,GP1,GPIO,PWM0 B,F4,PWM0 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,2,GP1,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,2,GP1,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,2,GP1,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,2,GP1,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+pico,1,GP0,GPIO,SPI0 RX,F1,SPI0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,1,GP0,GPIO,UART0 TX,F2,UART0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,1,GP0,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,1,GP0,GPIO,PWM0 A,F4,PWM0 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,1,GP0,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,1,GP0,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,1,GP0,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,1,GP0,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,2,GP1,GPIO,SPI0 CSn,F1,SPI0 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,2,GP1,GPIO,UART0 RX,F2,UART0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,2,GP1,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,2,GP1,GPIO,PWM0 B,F4,PWM0 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,2,GP1,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,2,GP1,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,2,GP1,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,2,GP1,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 pico,3,GND,GND,,,,pico-physical,
-pico,4,GP2,GPIO,SPI0 SCK,F1,SPI0 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,4,GP2,GPIO,UART0 CTS,F2,UART0 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,4,GP2,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,4,GP2,GPIO,PWM1 A,F4,PWM1 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,4,GP2,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,4,GP2,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,4,GP2,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,4,GP2,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,5,GP3,GPIO,SPI0 TX,F1,SPI0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,5,GP3,GPIO,UART0 RTS,F2,UART0 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,5,GP3,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,5,GP3,GPIO,PWM1 B,F4,PWM1 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,5,GP3,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,5,GP3,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,5,GP3,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,5,GP3,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,6,GP4,GPIO,SPI0 RX,F1,SPI0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,6,GP4,GPIO,UART1 TX,F2,UART1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,6,GP4,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,6,GP4,GPIO,PWM2 A,F4,PWM2 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,6,GP4,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,6,GP4,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,6,GP4,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,6,GP4,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,7,GP5,GPIO,SPI0 CSn,F1,SPI0 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,7,GP5,GPIO,UART1 RX,F2,UART1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,7,GP5,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,7,GP5,GPIO,PWM2 B,F4,PWM2 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,7,GP5,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,7,GP5,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,7,GP5,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,7,GP5,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+pico,4,GP2,GPIO,SPI0 SCK,F1,SPI0 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,4,GP2,GPIO,UART0 CTS,F2,UART0 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,4,GP2,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,4,GP2,GPIO,PWM1 A,F4,PWM1 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,4,GP2,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,4,GP2,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,4,GP2,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,4,GP2,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,5,GP3,GPIO,SPI0 TX,F1,SPI0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,5,GP3,GPIO,UART0 RTS,F2,UART0 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,5,GP3,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,5,GP3,GPIO,PWM1 B,F4,PWM1 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,5,GP3,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,5,GP3,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,5,GP3,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,5,GP3,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,6,GP4,GPIO,SPI0 RX,F1,SPI0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,6,GP4,GPIO,UART1 TX,F2,UART1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,6,GP4,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,6,GP4,GPIO,PWM2 A,F4,PWM2 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,6,GP4,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,6,GP4,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,6,GP4,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,6,GP4,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,7,GP5,GPIO,SPI0 CSn,F1,SPI0 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,7,GP5,GPIO,UART1 RX,F2,UART1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,7,GP5,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,7,GP5,GPIO,PWM2 B,F4,PWM2 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,7,GP5,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,7,GP5,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,7,GP5,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,7,GP5,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 pico,8,GND,GND,,,,pico-physical,
-pico,9,GP6,GPIO,SPI0 SCK,F1,SPI0 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,9,GP6,GPIO,UART1 CTS,F2,UART1 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,9,GP6,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,9,GP6,GPIO,PWM3 A,F4,PWM3 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,9,GP6,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,9,GP6,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,9,GP6,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,9,GP6,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,10,GP7,GPIO,SPI0 TX,F1,SPI0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,10,GP7,GPIO,UART1 RTS,F2,UART1 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,10,GP7,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,10,GP7,GPIO,PWM3 B,F4,PWM3 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,10,GP7,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,10,GP7,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,10,GP7,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,10,GP7,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,11,GP8,GPIO,SPI1 RX,F1,SPI1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,11,GP8,GPIO,UART1 TX,F2,UART1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,11,GP8,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,11,GP8,GPIO,PWM4 A,F4,PWM4 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,11,GP8,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,11,GP8,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,11,GP8,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,11,GP8,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,12,GP9,GPIO,SPI1 CSn,F1,SPI1 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,12,GP9,GPIO,UART1 RX,F2,UART1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,12,GP9,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,12,GP9,GPIO,PWM4 B,F4,PWM4 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,12,GP9,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,12,GP9,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,12,GP9,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,12,GP9,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+pico,9,GP6,GPIO,SPI0 SCK,F1,SPI0 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,9,GP6,GPIO,UART1 CTS,F2,UART1 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,9,GP6,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,9,GP6,GPIO,PWM3 A,F4,PWM3 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,9,GP6,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,9,GP6,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,9,GP6,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,9,GP6,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,10,GP7,GPIO,SPI0 TX,F1,SPI0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,10,GP7,GPIO,UART1 RTS,F2,UART1 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,10,GP7,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,10,GP7,GPIO,PWM3 B,F4,PWM3 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,10,GP7,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,10,GP7,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,10,GP7,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,10,GP7,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,11,GP8,GPIO,SPI1 RX,F1,SPI1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,11,GP8,GPIO,UART1 TX,F2,UART1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,11,GP8,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,11,GP8,GPIO,PWM4 A,F4,PWM4 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,11,GP8,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,11,GP8,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,11,GP8,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,11,GP8,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,12,GP9,GPIO,SPI1 CSn,F1,SPI1 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,12,GP9,GPIO,UART1 RX,F2,UART1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,12,GP9,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,12,GP9,GPIO,PWM4 B,F4,PWM4 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,12,GP9,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,12,GP9,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,12,GP9,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,12,GP9,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 pico,13,GND,GND,,,,pico-physical,
-pico,14,GP10,GPIO,SPI1 SCK,F1,SPI1 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,14,GP10,GPIO,UART1 CTS,F2,UART1 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,14,GP10,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,14,GP10,GPIO,PWM5 A,F4,PWM5 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,14,GP10,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,14,GP10,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,14,GP10,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,14,GP10,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,15,GP11,GPIO,SPI1 TX,F1,SPI1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,15,GP11,GPIO,UART1 RTS,F2,UART1 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,15,GP11,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,15,GP11,GPIO,PWM5 B,F4,PWM5 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,15,GP11,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,15,GP11,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,15,GP11,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,15,GP11,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,16,GP12,GPIO,SPI1 RX,F1,SPI1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,16,GP12,GPIO,UART0 TX,F2,UART0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,16,GP12,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,16,GP12,GPIO,PWM6 A,F4,PWM6 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,16,GP12,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,16,GP12,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,16,GP12,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,16,GP12,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,17,GP13,GPIO,SPI1 CSn,F1,SPI1 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,17,GP13,GPIO,UART0 RX,F2,UART0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,17,GP13,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,17,GP13,GPIO,PWM6 B,F4,PWM6 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,17,GP13,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,17,GP13,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,17,GP13,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,17,GP13,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+pico,14,GP10,GPIO,SPI1 SCK,F1,SPI1 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,14,GP10,GPIO,UART1 CTS,F2,UART1 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,14,GP10,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,14,GP10,GPIO,PWM5 A,F4,PWM5 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,14,GP10,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,14,GP10,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,14,GP10,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,14,GP10,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,15,GP11,GPIO,SPI1 TX,F1,SPI1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,15,GP11,GPIO,UART1 RTS,F2,UART1 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,15,GP11,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,15,GP11,GPIO,PWM5 B,F4,PWM5 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,15,GP11,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,15,GP11,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,15,GP11,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,15,GP11,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,16,GP12,GPIO,SPI1 RX,F1,SPI1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,16,GP12,GPIO,UART0 TX,F2,UART0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,16,GP12,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,16,GP12,GPIO,PWM6 A,F4,PWM6 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,16,GP12,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,16,GP12,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,16,GP12,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,16,GP12,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,17,GP13,GPIO,SPI1 CSn,F1,SPI1 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,17,GP13,GPIO,UART0 RX,F2,UART0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,17,GP13,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,17,GP13,GPIO,PWM6 B,F4,PWM6 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,17,GP13,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,17,GP13,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,17,GP13,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,17,GP13,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 pico,18,GND,GND,,,,pico-physical,
-pico,19,GP14,GPIO,SPI1 SCK,F1,SPI1 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,19,GP14,GPIO,UART0 CTS,F2,UART0 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,19,GP14,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,19,GP14,GPIO,PWM7 A,F4,PWM7 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,19,GP14,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,19,GP14,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,19,GP14,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,19,GP14,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,20,GP15,GPIO,SPI1 TX,F1,SPI1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,20,GP15,GPIO,UART0 RTS,F2,UART0 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,20,GP15,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,20,GP15,GPIO,PWM7 B,F4,PWM7 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,20,GP15,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,20,GP15,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,20,GP15,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,20,GP15,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,21,GP16,GPIO,SPI0 RX,F1,SPI0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,21,GP16,GPIO,UART0 TX,F2,UART0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,21,GP16,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,21,GP16,GPIO,PWM0 A,F4,PWM0 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,21,GP16,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,21,GP16,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,21,GP16,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,21,GP16,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,22,GP17,GPIO,SPI0 CSn,F1,SPI0 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,22,GP17,GPIO,UART0 RX,F2,UART0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,22,GP17,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,22,GP17,GPIO,PWM0 B,F4,PWM0 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,22,GP17,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,22,GP17,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,22,GP17,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,22,GP17,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+pico,19,GP14,GPIO,SPI1 SCK,F1,SPI1 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,19,GP14,GPIO,UART0 CTS,F2,UART0 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,19,GP14,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,19,GP14,GPIO,PWM7 A,F4,PWM7 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,19,GP14,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,19,GP14,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,19,GP14,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,19,GP14,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,20,GP15,GPIO,SPI1 TX,F1,SPI1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,20,GP15,GPIO,UART0 RTS,F2,UART0 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,20,GP15,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,20,GP15,GPIO,PWM7 B,F4,PWM7 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,20,GP15,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,20,GP15,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,20,GP15,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,20,GP15,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,21,GP16,GPIO,SPI0 RX,F1,SPI0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,21,GP16,GPIO,UART0 TX,F2,UART0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,21,GP16,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,21,GP16,GPIO,PWM0 A,F4,PWM0 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,21,GP16,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,21,GP16,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,21,GP16,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,21,GP16,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,22,GP17,GPIO,SPI0 CSn,F1,SPI0 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,22,GP17,GPIO,UART0 RX,F2,UART0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,22,GP17,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,22,GP17,GPIO,PWM0 B,F4,PWM0 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,22,GP17,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,22,GP17,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,22,GP17,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,22,GP17,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 pico,23,GND,GND,,,,pico-physical,
-pico,24,GP18,GPIO,SPI0 SCK,F1,SPI0 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,24,GP18,GPIO,UART0 CTS,F2,UART0 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,24,GP18,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,24,GP18,GPIO,PWM1 A,F4,PWM1 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,24,GP18,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,24,GP18,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,24,GP18,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,24,GP18,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,25,GP19,GPIO,SPI0 TX,F1,SPI0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,25,GP19,GPIO,UART0 RTS,F2,UART0 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,25,GP19,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,25,GP19,GPIO,PWM1 B,F4,PWM1 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,25,GP19,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,25,GP19,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,25,GP19,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,25,GP19,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,26,GP20,GPIO,SPI0 RX,F1,SPI0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,26,GP20,GPIO,UART1 TX,F2,UART1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,26,GP20,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,26,GP20,GPIO,PWM2 A,F4,PWM2 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,26,GP20,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,26,GP20,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,26,GP20,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,26,GP20,GPIO,CLOCK GPIN0,F8,CLOCK GPIN0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,26,GP20,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,27,GP21,GPIO,SPI0 CSn,F1,SPI0 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,27,GP21,GPIO,UART1 RX,F2,UART1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,27,GP21,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,27,GP21,GPIO,PWM2 B,F4,PWM2 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,27,GP21,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,27,GP21,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,27,GP21,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,27,GP21,GPIO,CLOCK GPOUT0,F8,CLOCK GPOUT0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-pico,27,GP21,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+pico,24,GP18,GPIO,SPI0 SCK,F1,SPI0 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,24,GP18,GPIO,UART0 CTS,F2,UART0 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,24,GP18,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,24,GP18,GPIO,PWM1 A,F4,PWM1 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,24,GP18,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,24,GP18,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,24,GP18,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,24,GP18,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,25,GP19,GPIO,SPI0 TX,F1,SPI0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,25,GP19,GPIO,UART0 RTS,F2,UART0 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,25,GP19,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,25,GP19,GPIO,PWM1 B,F4,PWM1 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,25,GP19,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,25,GP19,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,25,GP19,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,25,GP19,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,26,GP20,GPIO,SPI0 RX,F1,SPI0 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,26,GP20,GPIO,UART1 TX,F2,UART1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,26,GP20,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,26,GP20,GPIO,PWM2 A,F4,PWM2 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,26,GP20,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,26,GP20,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,26,GP20,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,26,GP20,GPIO,CLOCK GPIN0,F8,CLOCK GPIN0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,26,GP20,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,27,GP21,GPIO,SPI0 CSn,F1,SPI0 CSn,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,27,GP21,GPIO,UART1 RX,F2,UART1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,27,GP21,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,27,GP21,GPIO,PWM2 B,F4,PWM2 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,27,GP21,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,27,GP21,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,27,GP21,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,27,GP21,GPIO,CLOCK GPOUT0,F8,CLOCK GPOUT0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,27,GP21,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 pico,28,GND,GND,,,,pico-physical,
-pico,29,GP22,GPIO,SPI0 SCK,F1,SPI0 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,29,GP22,GPIO,UART1 CTS,F2,UART1 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,29,GP22,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,29,GP22,GPIO,PWM3 A,F4,PWM3 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,29,GP22,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,29,GP22,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,29,GP22,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,29,GP22,GPIO,CLOCK GPIN1,F8,CLOCK GPIN1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,29,GP22,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,29,GP22,GPIO,SPI0 SCK,F1,SPI0 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,29,GP22,GPIO,UART1 CTS,F2,UART1 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,29,GP22,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,29,GP22,GPIO,PWM3 A,F4,PWM3 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,29,GP22,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,29,GP22,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,29,GP22,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,29,GP22,GPIO,CLOCK GPIN1,F8,CLOCK GPIN1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,29,GP22,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 pico,30,RUN,SYSTEM,,,,pico-physical | pico-supply | rp2040-qfn56-physical,
-pico,31,GP26,GPIO,SPI1 SCK,F1,SPI1 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,31,GP26,GPIO,UART1 CTS,F2,UART1 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,31,GP26,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,31,GP26,GPIO,PWM5 A,F4,PWM5 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,31,GP26,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,31,GP26,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,31,GP26,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,31,GP26,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,31,GP26,GPIO,SPI1 SCK,F1,SPI1 SCK,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,31,GP26,GPIO,UART1 CTS,F2,UART1 CTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,31,GP26,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,31,GP26,GPIO,PWM5 A,F4,PWM5 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,31,GP26,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,31,GP26,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,31,GP26,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,31,GP26,GPIO,USB VBUS EN,F9,USB VBUS EN,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 pico,31,GP26,GPIO,ADC0,,ADC0,pico-physical | rp2040-qfn56-physical,pico-physical
-pico,32,GP27,GPIO,SPI1 TX,F1,SPI1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,32,GP27,GPIO,UART1 RTS,F2,UART1 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,32,GP27,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,32,GP27,GPIO,PWM5 B,F4,PWM5 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,32,GP27,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,32,GP27,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,32,GP27,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,32,GP27,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,32,GP27,GPIO,SPI1 TX,F1,SPI1 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,32,GP27,GPIO,UART1 RTS,F2,UART1 RTS,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,32,GP27,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,32,GP27,GPIO,PWM5 B,F4,PWM5 B,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,32,GP27,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,32,GP27,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,32,GP27,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,32,GP27,GPIO,USB OVCUR DET,F9,USB OVCUR DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 pico,32,GP27,GPIO,ADC1,,ADC1,pico-physical | rp2040-qfn56-physical,pico-physical
 pico,33,AGND,GND,,,,pico-physical | pico-supply,
-pico,34,GP28,GPIO,SPI1 RX,F1,SPI1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,34,GP28,GPIO,UART0 TX,F2,UART0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,34,GP28,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,34,GP28,GPIO,PWM6 A,F4,PWM6 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,34,GP28,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,34,GP28,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,34,GP28,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-pico,34,GP28,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+pico,34,GP28,GPIO,SPI1 RX,F1,SPI1 RX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,34,GP28,GPIO,UART0 TX,F2,UART0 TX,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,34,GP28,GPIO,I2C0 SDA,F3,I2C0 SDA,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,34,GP28,GPIO,PWM6 A,F4,PWM6 A,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,34,GP28,GPIO,SIO,F5,SIO,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,34,GP28,GPIO,PIO0,F6,PIO0,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,34,GP28,GPIO,PIO1,F7,PIO1,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+pico,34,GP28,GPIO,USB VBUS DET,F9,USB VBUS DET,pico-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 pico,34,GP28,GPIO,ADC2,,ADC2,pico-physical | rp2040-qfn56-physical,pico-physical
 pico,35,ADC_VREF,ADC,,,,pico-physical | pico-supply,
 pico,36,3V3(OUT),POWER,,,,pico-physical | pico-supply,
@@ -938,227 +938,227 @@ pico,37,3V3_EN,SYSTEM,,,,pico-physical | pico-supply,
 pico,38,GND,GND,,,,pico-physical,
 pico,39,VSYS,POWER,,,,pico-physical | pico-supply,
 pico,40,VBUS,POWER,,,,pico-physical | pico-supply,
-picow,1,GP0,GPIO,SPI0 RX,F1,SPI0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,1,GP0,GPIO,UART0 TX,F2,UART0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,1,GP0,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,1,GP0,GPIO,PWM0 A,F4,PWM0 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,1,GP0,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,1,GP0,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,1,GP0,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,1,GP0,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,2,GP1,GPIO,SPI0 CSn,F1,SPI0 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,2,GP1,GPIO,UART0 RX,F2,UART0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,2,GP1,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,2,GP1,GPIO,PWM0 B,F4,PWM0 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,2,GP1,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,2,GP1,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,2,GP1,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,2,GP1,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+picow,1,GP0,GPIO,SPI0 RX,F1,SPI0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,1,GP0,GPIO,UART0 TX,F2,UART0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,1,GP0,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,1,GP0,GPIO,PWM0 A,F4,PWM0 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,1,GP0,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,1,GP0,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,1,GP0,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,1,GP0,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,2,GP1,GPIO,SPI0 CSn,F1,SPI0 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,2,GP1,GPIO,UART0 RX,F2,UART0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,2,GP1,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,2,GP1,GPIO,PWM0 B,F4,PWM0 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,2,GP1,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,2,GP1,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,2,GP1,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,2,GP1,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 picow,3,GND,GND,,,,picow-physical,
-picow,4,GP2,GPIO,SPI0 SCK,F1,SPI0 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,4,GP2,GPIO,UART0 CTS,F2,UART0 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,4,GP2,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,4,GP2,GPIO,PWM1 A,F4,PWM1 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,4,GP2,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,4,GP2,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,4,GP2,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,4,GP2,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,5,GP3,GPIO,SPI0 TX,F1,SPI0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,5,GP3,GPIO,UART0 RTS,F2,UART0 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,5,GP3,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,5,GP3,GPIO,PWM1 B,F4,PWM1 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,5,GP3,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,5,GP3,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,5,GP3,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,5,GP3,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,6,GP4,GPIO,SPI0 RX,F1,SPI0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,6,GP4,GPIO,UART1 TX,F2,UART1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,6,GP4,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,6,GP4,GPIO,PWM2 A,F4,PWM2 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,6,GP4,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,6,GP4,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,6,GP4,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,6,GP4,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,7,GP5,GPIO,SPI0 CSn,F1,SPI0 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,7,GP5,GPIO,UART1 RX,F2,UART1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,7,GP5,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,7,GP5,GPIO,PWM2 B,F4,PWM2 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,7,GP5,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,7,GP5,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,7,GP5,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,7,GP5,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+picow,4,GP2,GPIO,SPI0 SCK,F1,SPI0 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,4,GP2,GPIO,UART0 CTS,F2,UART0 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,4,GP2,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,4,GP2,GPIO,PWM1 A,F4,PWM1 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,4,GP2,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,4,GP2,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,4,GP2,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,4,GP2,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,5,GP3,GPIO,SPI0 TX,F1,SPI0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,5,GP3,GPIO,UART0 RTS,F2,UART0 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,5,GP3,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,5,GP3,GPIO,PWM1 B,F4,PWM1 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,5,GP3,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,5,GP3,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,5,GP3,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,5,GP3,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,6,GP4,GPIO,SPI0 RX,F1,SPI0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,6,GP4,GPIO,UART1 TX,F2,UART1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,6,GP4,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,6,GP4,GPIO,PWM2 A,F4,PWM2 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,6,GP4,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,6,GP4,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,6,GP4,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,6,GP4,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,7,GP5,GPIO,SPI0 CSn,F1,SPI0 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,7,GP5,GPIO,UART1 RX,F2,UART1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,7,GP5,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,7,GP5,GPIO,PWM2 B,F4,PWM2 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,7,GP5,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,7,GP5,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,7,GP5,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,7,GP5,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 picow,8,GND,GND,,,,picow-physical,
-picow,9,GP6,GPIO,SPI0 SCK,F1,SPI0 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,9,GP6,GPIO,UART1 CTS,F2,UART1 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,9,GP6,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,9,GP6,GPIO,PWM3 A,F4,PWM3 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,9,GP6,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,9,GP6,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,9,GP6,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,9,GP6,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,10,GP7,GPIO,SPI0 TX,F1,SPI0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,10,GP7,GPIO,UART1 RTS,F2,UART1 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,10,GP7,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,10,GP7,GPIO,PWM3 B,F4,PWM3 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,10,GP7,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,10,GP7,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,10,GP7,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,10,GP7,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,11,GP8,GPIO,SPI1 RX,F1,SPI1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,11,GP8,GPIO,UART1 TX,F2,UART1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,11,GP8,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,11,GP8,GPIO,PWM4 A,F4,PWM4 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,11,GP8,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,11,GP8,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,11,GP8,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,11,GP8,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,12,GP9,GPIO,SPI1 CSn,F1,SPI1 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,12,GP9,GPIO,UART1 RX,F2,UART1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,12,GP9,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,12,GP9,GPIO,PWM4 B,F4,PWM4 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,12,GP9,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,12,GP9,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,12,GP9,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,12,GP9,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+picow,9,GP6,GPIO,SPI0 SCK,F1,SPI0 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,9,GP6,GPIO,UART1 CTS,F2,UART1 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,9,GP6,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,9,GP6,GPIO,PWM3 A,F4,PWM3 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,9,GP6,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,9,GP6,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,9,GP6,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,9,GP6,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,10,GP7,GPIO,SPI0 TX,F1,SPI0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,10,GP7,GPIO,UART1 RTS,F2,UART1 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,10,GP7,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,10,GP7,GPIO,PWM3 B,F4,PWM3 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,10,GP7,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,10,GP7,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,10,GP7,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,10,GP7,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,11,GP8,GPIO,SPI1 RX,F1,SPI1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,11,GP8,GPIO,UART1 TX,F2,UART1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,11,GP8,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,11,GP8,GPIO,PWM4 A,F4,PWM4 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,11,GP8,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,11,GP8,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,11,GP8,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,11,GP8,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,12,GP9,GPIO,SPI1 CSn,F1,SPI1 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,12,GP9,GPIO,UART1 RX,F2,UART1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,12,GP9,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,12,GP9,GPIO,PWM4 B,F4,PWM4 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,12,GP9,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,12,GP9,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,12,GP9,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,12,GP9,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 picow,13,GND,GND,,,,picow-physical,
-picow,14,GP10,GPIO,SPI1 SCK,F1,SPI1 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,14,GP10,GPIO,UART1 CTS,F2,UART1 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,14,GP10,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,14,GP10,GPIO,PWM5 A,F4,PWM5 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,14,GP10,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,14,GP10,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,14,GP10,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,14,GP10,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,15,GP11,GPIO,SPI1 TX,F1,SPI1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,15,GP11,GPIO,UART1 RTS,F2,UART1 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,15,GP11,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,15,GP11,GPIO,PWM5 B,F4,PWM5 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,15,GP11,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,15,GP11,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,15,GP11,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,15,GP11,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,16,GP12,GPIO,SPI1 RX,F1,SPI1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,16,GP12,GPIO,UART0 TX,F2,UART0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,16,GP12,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,16,GP12,GPIO,PWM6 A,F4,PWM6 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,16,GP12,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,16,GP12,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,16,GP12,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,16,GP12,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,17,GP13,GPIO,SPI1 CSn,F1,SPI1 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,17,GP13,GPIO,UART0 RX,F2,UART0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,17,GP13,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,17,GP13,GPIO,PWM6 B,F4,PWM6 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,17,GP13,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,17,GP13,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,17,GP13,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,17,GP13,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+picow,14,GP10,GPIO,SPI1 SCK,F1,SPI1 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,14,GP10,GPIO,UART1 CTS,F2,UART1 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,14,GP10,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,14,GP10,GPIO,PWM5 A,F4,PWM5 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,14,GP10,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,14,GP10,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,14,GP10,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,14,GP10,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,15,GP11,GPIO,SPI1 TX,F1,SPI1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,15,GP11,GPIO,UART1 RTS,F2,UART1 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,15,GP11,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,15,GP11,GPIO,PWM5 B,F4,PWM5 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,15,GP11,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,15,GP11,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,15,GP11,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,15,GP11,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,16,GP12,GPIO,SPI1 RX,F1,SPI1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,16,GP12,GPIO,UART0 TX,F2,UART0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,16,GP12,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,16,GP12,GPIO,PWM6 A,F4,PWM6 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,16,GP12,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,16,GP12,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,16,GP12,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,16,GP12,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,17,GP13,GPIO,SPI1 CSn,F1,SPI1 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,17,GP13,GPIO,UART0 RX,F2,UART0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,17,GP13,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,17,GP13,GPIO,PWM6 B,F4,PWM6 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,17,GP13,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,17,GP13,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,17,GP13,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,17,GP13,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 picow,18,GND,GND,,,,picow-physical,
-picow,19,GP14,GPIO,SPI1 SCK,F1,SPI1 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,19,GP14,GPIO,UART0 CTS,F2,UART0 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,19,GP14,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,19,GP14,GPIO,PWM7 A,F4,PWM7 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,19,GP14,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,19,GP14,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,19,GP14,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,19,GP14,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,20,GP15,GPIO,SPI1 TX,F1,SPI1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,20,GP15,GPIO,UART0 RTS,F2,UART0 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,20,GP15,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,20,GP15,GPIO,PWM7 B,F4,PWM7 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,20,GP15,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,20,GP15,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,20,GP15,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,20,GP15,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,21,GP16,GPIO,SPI0 RX,F1,SPI0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,21,GP16,GPIO,UART0 TX,F2,UART0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,21,GP16,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,21,GP16,GPIO,PWM0 A,F4,PWM0 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,21,GP16,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,21,GP16,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,21,GP16,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,21,GP16,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,22,GP17,GPIO,SPI0 CSn,F1,SPI0 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,22,GP17,GPIO,UART0 RX,F2,UART0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,22,GP17,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,22,GP17,GPIO,PWM0 B,F4,PWM0 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,22,GP17,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,22,GP17,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,22,GP17,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,22,GP17,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+picow,19,GP14,GPIO,SPI1 SCK,F1,SPI1 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,19,GP14,GPIO,UART0 CTS,F2,UART0 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,19,GP14,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,19,GP14,GPIO,PWM7 A,F4,PWM7 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,19,GP14,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,19,GP14,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,19,GP14,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,19,GP14,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,20,GP15,GPIO,SPI1 TX,F1,SPI1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,20,GP15,GPIO,UART0 RTS,F2,UART0 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,20,GP15,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,20,GP15,GPIO,PWM7 B,F4,PWM7 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,20,GP15,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,20,GP15,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,20,GP15,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,20,GP15,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,21,GP16,GPIO,SPI0 RX,F1,SPI0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,21,GP16,GPIO,UART0 TX,F2,UART0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,21,GP16,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,21,GP16,GPIO,PWM0 A,F4,PWM0 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,21,GP16,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,21,GP16,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,21,GP16,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,21,GP16,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,22,GP17,GPIO,SPI0 CSn,F1,SPI0 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,22,GP17,GPIO,UART0 RX,F2,UART0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,22,GP17,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,22,GP17,GPIO,PWM0 B,F4,PWM0 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,22,GP17,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,22,GP17,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,22,GP17,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,22,GP17,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
 picow,23,GND,GND,,,,picow-physical,
-picow,24,GP18,GPIO,SPI0 SCK,F1,SPI0 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,24,GP18,GPIO,UART0 CTS,F2,UART0 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,24,GP18,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,24,GP18,GPIO,PWM1 A,F4,PWM1 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,24,GP18,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,24,GP18,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,24,GP18,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,24,GP18,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,25,GP19,GPIO,SPI0 TX,F1,SPI0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,25,GP19,GPIO,UART0 RTS,F2,UART0 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,25,GP19,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,25,GP19,GPIO,PWM1 B,F4,PWM1 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,25,GP19,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,25,GP19,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,25,GP19,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,25,GP19,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,26,GP20,GPIO,SPI0 RX,F1,SPI0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,26,GP20,GPIO,UART1 TX,F2,UART1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,26,GP20,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,26,GP20,GPIO,PWM2 A,F4,PWM2 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,26,GP20,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,26,GP20,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,26,GP20,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,26,GP20,GPIO,CLOCK GPIN0,F8,CLOCK GPIN0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,26,GP20,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,27,GP21,GPIO,SPI0 CSn,F1,SPI0 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,27,GP21,GPIO,UART1 RX,F2,UART1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,27,GP21,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,27,GP21,GPIO,PWM2 B,F4,PWM2 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,27,GP21,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,27,GP21,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,27,GP21,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,27,GP21,GPIO,CLOCK GPOUT0,F8,CLOCK GPOUT0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
-picow,27,GP21,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p13
+picow,24,GP18,GPIO,SPI0 SCK,F1,SPI0 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,24,GP18,GPIO,UART0 CTS,F2,UART0 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,24,GP18,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,24,GP18,GPIO,PWM1 A,F4,PWM1 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,24,GP18,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,24,GP18,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,24,GP18,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,24,GP18,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,25,GP19,GPIO,SPI0 TX,F1,SPI0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,25,GP19,GPIO,UART0 RTS,F2,UART0 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,25,GP19,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,25,GP19,GPIO,PWM1 B,F4,PWM1 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,25,GP19,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,25,GP19,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,25,GP19,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,25,GP19,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,26,GP20,GPIO,SPI0 RX,F1,SPI0 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,26,GP20,GPIO,UART1 TX,F2,UART1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,26,GP20,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,26,GP20,GPIO,PWM2 A,F4,PWM2 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,26,GP20,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,26,GP20,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,26,GP20,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,26,GP20,GPIO,CLOCK GPIN0,F8,CLOCK GPIN0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,26,GP20,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,27,GP21,GPIO,SPI0 CSn,F1,SPI0 CSn,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,27,GP21,GPIO,UART1 RX,F2,UART1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,27,GP21,GPIO,I2C0 SCL,F3,I2C0 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,27,GP21,GPIO,PWM2 B,F4,PWM2 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,27,GP21,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,27,GP21,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,27,GP21,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,27,GP21,GPIO,CLOCK GPOUT0,F8,CLOCK GPOUT0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,27,GP21,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 picow,28,GND,GND,,,,picow-physical,
-picow,29,GP22,GPIO,SPI0 SCK,F1,SPI0 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,29,GP22,GPIO,UART1 CTS,F2,UART1 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,29,GP22,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,29,GP22,GPIO,PWM3 A,F4,PWM3 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,29,GP22,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,29,GP22,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,29,GP22,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,29,GP22,GPIO,CLOCK GPIN1,F8,CLOCK GPIN1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,29,GP22,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,29,GP22,GPIO,SPI0 SCK,F1,SPI0 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,29,GP22,GPIO,UART1 CTS,F2,UART1 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,29,GP22,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,29,GP22,GPIO,PWM3 A,F4,PWM3 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,29,GP22,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,29,GP22,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,29,GP22,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,29,GP22,GPIO,CLOCK GPIN1,F8,CLOCK GPIN1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,29,GP22,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 picow,30,RUN,SYSTEM,,,,picow-physical | picow-supply | rp2040-qfn56-physical,
-picow,31,GP26,GPIO,SPI1 SCK,F1,SPI1 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,31,GP26,GPIO,UART1 CTS,F2,UART1 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,31,GP26,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,31,GP26,GPIO,PWM5 A,F4,PWM5 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,31,GP26,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,31,GP26,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,31,GP26,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,31,GP26,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,31,GP26,GPIO,SPI1 SCK,F1,SPI1 SCK,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,31,GP26,GPIO,UART1 CTS,F2,UART1 CTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,31,GP26,GPIO,I2C1 SDA,F3,I2C1 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,31,GP26,GPIO,PWM5 A,F4,PWM5 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,31,GP26,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,31,GP26,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,31,GP26,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,31,GP26,GPIO,USB VBUS EN,F9,USB VBUS EN,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 picow,31,GP26,GPIO,ADC0,,ADC0,picow-physical | rp2040-qfn56-physical,picow-physical
-picow,32,GP27,GPIO,SPI1 TX,F1,SPI1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,32,GP27,GPIO,UART1 RTS,F2,UART1 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,32,GP27,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,32,GP27,GPIO,PWM5 B,F4,PWM5 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,32,GP27,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,32,GP27,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,32,GP27,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,32,GP27,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,32,GP27,GPIO,SPI1 TX,F1,SPI1 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,32,GP27,GPIO,UART1 RTS,F2,UART1 RTS,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,32,GP27,GPIO,I2C1 SCL,F3,I2C1 SCL,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,32,GP27,GPIO,PWM5 B,F4,PWM5 B,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,32,GP27,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,32,GP27,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,32,GP27,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,32,GP27,GPIO,USB OVCUR DET,F9,USB OVCUR DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 picow,32,GP27,GPIO,ADC1,,ADC1,picow-physical | rp2040-qfn56-physical,picow-physical
 picow,33,AGND,GND,,,,picow-physical | picow-supply,
-picow,34,GP28,GPIO,SPI1 RX,F1,SPI1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,34,GP28,GPIO,UART0 TX,F2,UART0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,34,GP28,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,34,GP28,GPIO,PWM6 A,F4,PWM6 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,34,GP28,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,34,GP28,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,34,GP28,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
-picow,34,GP28,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p14
+picow,34,GP28,GPIO,SPI1 RX,F1,SPI1 RX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,34,GP28,GPIO,UART0 TX,F2,UART0 TX,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,34,GP28,GPIO,I2C0 SDA,F3,I2C0 SDA,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,34,GP28,GPIO,PWM6 A,F4,PWM6 A,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,34,GP28,GPIO,SIO,F5,SIO,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,34,GP28,GPIO,PIO0,F6,PIO0,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,34,GP28,GPIO,PIO1,F7,PIO1,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
+picow,34,GP28,GPIO,USB VBUS DET,F9,USB VBUS DET,picow-physical | rp2040-qfn56-physical,rp2040-bank0-p15
 picow,34,GP28,GPIO,ADC2,,ADC2,picow-physical | rp2040-qfn56-physical,picow-physical
 picow,35,ADC_VREF,ADC,,,,picow-physical | picow-supply,
 picow,36,3V3(OUT),POWER,,,,picow-physical | picow-supply,
@@ -10199,101 +10199,101 @@ atmega2561-tqfp64,61,PF0,GPIO,ADC0,,ADC0,atmega2561-tqfp64-physical,atmega2560-p
 atmega2561-tqfp64,62,AREF,SYSTEM,,,,atmega2561-tqfp64-physical,
 atmega2561-tqfp64,63,GND,GND,,,,atmega2561-tqfp64-physical,
 atmega2561-tqfp64,64,AVCC,POWER,,,,atmega2561-tqfp64-physical,
-xiao-rp2040,1,D0_ADC0,GPIO,SPI1 SCK,F1,SPI1 SCK,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,1,D0_ADC0,GPIO,UART1 CTS,F2,UART1 CTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,1,D0_ADC0,GPIO,I2C1 SDA,F3,I2C1 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,1,D0_ADC0,GPIO,PWM5 A,F4,PWM5 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,1,D0_ADC0,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,1,D0_ADC0,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,1,D0_ADC0,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,1,D0_ADC0,GPIO,USB VBUS EN,F9,USB VBUS EN,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,1,D0_ADC0,GPIO,SPI1 SCK,F1,SPI1 SCK,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,1,D0_ADC0,GPIO,UART1 CTS,F2,UART1 CTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,1,D0_ADC0,GPIO,I2C1 SDA,F3,I2C1 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,1,D0_ADC0,GPIO,PWM5 A,F4,PWM5 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,1,D0_ADC0,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,1,D0_ADC0,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,1,D0_ADC0,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,1,D0_ADC0,GPIO,USB VBUS EN,F9,USB VBUS EN,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
 xiao-rp2040,1,D0_ADC0,GPIO,ADC0,,ADC0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-qfn56-physical
-xiao-rp2040,2,D1_ADC1,GPIO,SPI1 TX,F1,SPI1 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,2,D1_ADC1,GPIO,UART1 RTS,F2,UART1 RTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,2,D1_ADC1,GPIO,I2C1 SCL,F3,I2C1 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,2,D1_ADC1,GPIO,PWM5 B,F4,PWM5 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,2,D1_ADC1,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,2,D1_ADC1,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,2,D1_ADC1,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,2,D1_ADC1,GPIO,USB OVCUR DET,F9,USB OVCUR DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,2,D1_ADC1,GPIO,SPI1 TX,F1,SPI1 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,2,D1_ADC1,GPIO,UART1 RTS,F2,UART1 RTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,2,D1_ADC1,GPIO,I2C1 SCL,F3,I2C1 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,2,D1_ADC1,GPIO,PWM5 B,F4,PWM5 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,2,D1_ADC1,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,2,D1_ADC1,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,2,D1_ADC1,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,2,D1_ADC1,GPIO,USB OVCUR DET,F9,USB OVCUR DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
 xiao-rp2040,2,D1_ADC1,GPIO,ADC1,,ADC1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-qfn56-physical
-xiao-rp2040,3,D2_ADC2,GPIO,SPI1 RX,F1,SPI1 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,3,D2_ADC2,GPIO,UART0 TX,F2,UART0 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,3,D2_ADC2,GPIO,I2C0 SDA,F3,I2C0 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,3,D2_ADC2,GPIO,PWM6 A,F4,PWM6 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,3,D2_ADC2,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,3,D2_ADC2,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,3,D2_ADC2,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,3,D2_ADC2,GPIO,USB VBUS DET,F9,USB VBUS DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,3,D2_ADC2,GPIO,SPI1 RX,F1,SPI1 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,3,D2_ADC2,GPIO,UART0 TX,F2,UART0 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,3,D2_ADC2,GPIO,I2C0 SDA,F3,I2C0 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,3,D2_ADC2,GPIO,PWM6 A,F4,PWM6 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,3,D2_ADC2,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,3,D2_ADC2,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,3,D2_ADC2,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,3,D2_ADC2,GPIO,USB VBUS DET,F9,USB VBUS DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
 xiao-rp2040,3,D2_ADC2,GPIO,ADC2,,ADC2,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-qfn56-physical
-xiao-rp2040,4,D3_ADC3,GPIO,SPI1 CSn,F1,SPI1 CSn,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,4,D3_ADC3,GPIO,UART0 RX,F2,UART0 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,4,D3_ADC3,GPIO,I2C0 SCL,F3,I2C0 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,4,D3_ADC3,GPIO,PWM6 B,F4,PWM6 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,4,D3_ADC3,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,4,D3_ADC3,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,4,D3_ADC3,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
-xiao-rp2040,4,D3_ADC3,GPIO,USB VBUS EN,F9,USB VBUS EN,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,4,D3_ADC3,GPIO,SPI1 CSn,F1,SPI1 CSn,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,4,D3_ADC3,GPIO,UART0 RX,F2,UART0 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,4,D3_ADC3,GPIO,I2C0 SCL,F3,I2C0 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,4,D3_ADC3,GPIO,PWM6 B,F4,PWM6 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,4,D3_ADC3,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,4,D3_ADC3,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,4,D3_ADC3,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
+xiao-rp2040,4,D3_ADC3,GPIO,USB VBUS EN,F9,USB VBUS EN,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p15
 xiao-rp2040,4,D3_ADC3,GPIO,ADC3,,ADC3,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-qfn56-physical
-xiao-rp2040,5,D4,GPIO,SPI0 SCK,F1,SPI0 SCK,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,5,D4,GPIO,UART1 CTS,F2,UART1 CTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,5,D4,GPIO,I2C1 SDA,F3,I2C1 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,5,D4,GPIO,PWM3 A,F4,PWM3 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,5,D4,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,5,D4,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,5,D4,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,5,D4,GPIO,USB OVCUR DET,F9,USB OVCUR DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,6,D5,GPIO,SPI0 TX,F1,SPI0 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,6,D5,GPIO,UART1 RTS,F2,UART1 RTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,6,D5,GPIO,I2C1 SCL,F3,I2C1 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,6,D5,GPIO,PWM3 B,F4,PWM3 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,6,D5,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,6,D5,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,6,D5,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,6,D5,GPIO,USB VBUS DET,F9,USB VBUS DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,7,D6,GPIO,SPI0 RX,F1,SPI0 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,7,D6,GPIO,UART0 TX,F2,UART0 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,7,D6,GPIO,I2C0 SDA,F3,I2C0 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,7,D6,GPIO,PWM0 A,F4,PWM0 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,7,D6,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,7,D6,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,7,D6,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,7,D6,GPIO,USB OVCUR DET,F9,USB OVCUR DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
+xiao-rp2040,5,D4,GPIO,SPI0 SCK,F1,SPI0 SCK,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,5,D4,GPIO,UART1 CTS,F2,UART1 CTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,5,D4,GPIO,I2C1 SDA,F3,I2C1 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,5,D4,GPIO,PWM3 A,F4,PWM3 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,5,D4,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,5,D4,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,5,D4,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,5,D4,GPIO,USB OVCUR DET,F9,USB OVCUR DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,6,D5,GPIO,SPI0 TX,F1,SPI0 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,6,D5,GPIO,UART1 RTS,F2,UART1 RTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,6,D5,GPIO,I2C1 SCL,F3,I2C1 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,6,D5,GPIO,PWM3 B,F4,PWM3 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,6,D5,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,6,D5,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,6,D5,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,6,D5,GPIO,USB VBUS DET,F9,USB VBUS DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,7,D6,GPIO,SPI0 RX,F1,SPI0 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,7,D6,GPIO,UART0 TX,F2,UART0 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,7,D6,GPIO,I2C0 SDA,F3,I2C0 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,7,D6,GPIO,PWM0 A,F4,PWM0 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,7,D6,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,7,D6,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,7,D6,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,7,D6,GPIO,USB OVCUR DET,F9,USB OVCUR DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
 xiao-rp2040,8,5V,POWER,,,,xiao-rp2040-header,
 xiao-rp2040,9,GND,GND,,,,xiao-rp2040-header,
 xiao-rp2040,10,3V3,POWER,,,,xiao-rp2040-header,
-xiao-rp2040,11,D10,GPIO,SPI0 TX,F1,SPI0 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,11,D10,GPIO,UART0 RTS,F2,UART0 RTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,11,D10,GPIO,I2C1 SCL,F3,I2C1 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,11,D10,GPIO,PWM1 B,F4,PWM1 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,11,D10,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,11,D10,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,11,D10,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,11,D10,GPIO,USB OVCUR DET,F9,USB OVCUR DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,12,D9,GPIO,SPI0 RX,F1,SPI0 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,12,D9,GPIO,UART1 TX,F2,UART1 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,12,D9,GPIO,I2C0 SDA,F3,I2C0 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,12,D9,GPIO,PWM2 A,F4,PWM2 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,12,D9,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,12,D9,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,12,D9,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,12,D9,GPIO,USB VBUS DET,F9,USB VBUS DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,13,D8,GPIO,SPI0 SCK,F1,SPI0 SCK,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,13,D8,GPIO,UART0 CTS,F2,UART0 CTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,13,D8,GPIO,I2C1 SDA,F3,I2C1 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,13,D8,GPIO,PWM1 A,F4,PWM1 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,13,D8,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,13,D8,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,13,D8,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,13,D8,GPIO,USB VBUS EN,F9,USB VBUS EN,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,14,D7,GPIO,SPI0 CSn,F1,SPI0 CSn,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,14,D7,GPIO,UART0 RX,F2,UART0 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,14,D7,GPIO,I2C0 SCL,F3,I2C0 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,14,D7,GPIO,PWM0 B,F4,PWM0 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,14,D7,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,14,D7,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,14,D7,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
-xiao-rp2040,14,D7,GPIO,USB VBUS DET,F9,USB VBUS DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p13
+xiao-rp2040,11,D10,GPIO,SPI0 TX,F1,SPI0 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,11,D10,GPIO,UART0 RTS,F2,UART0 RTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,11,D10,GPIO,I2C1 SCL,F3,I2C1 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,11,D10,GPIO,PWM1 B,F4,PWM1 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,11,D10,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,11,D10,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,11,D10,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,11,D10,GPIO,USB OVCUR DET,F9,USB OVCUR DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,12,D9,GPIO,SPI0 RX,F1,SPI0 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,12,D9,GPIO,UART1 TX,F2,UART1 TX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,12,D9,GPIO,I2C0 SDA,F3,I2C0 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,12,D9,GPIO,PWM2 A,F4,PWM2 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,12,D9,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,12,D9,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,12,D9,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,12,D9,GPIO,USB VBUS DET,F9,USB VBUS DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,13,D8,GPIO,SPI0 SCK,F1,SPI0 SCK,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,13,D8,GPIO,UART0 CTS,F2,UART0 CTS,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,13,D8,GPIO,I2C1 SDA,F3,I2C1 SDA,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,13,D8,GPIO,PWM1 A,F4,PWM1 A,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,13,D8,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,13,D8,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,13,D8,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,13,D8,GPIO,USB VBUS EN,F9,USB VBUS EN,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,14,D7,GPIO,SPI0 CSn,F1,SPI0 CSn,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,14,D7,GPIO,UART0 RX,F2,UART0 RX,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,14,D7,GPIO,I2C0 SCL,F3,I2C0 SCL,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,14,D7,GPIO,PWM0 B,F4,PWM0 B,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,14,D7,GPIO,SIO,F5,SIO,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,14,D7,GPIO,PIO0,F6,PIO0,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,14,D7,GPIO,PIO1,F7,PIO1,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
+xiao-rp2040,14,D7,GPIO,USB VBUS DET,F9,USB VBUS DET,xiao-rp2040-header | rp2040-qfn56-physical,rp2040-bank0-p14
 xiao-esp32c3,1,D0,GPIO,ADC1_CH2,,ADC1_CH2,xiao-esp32c3-header | xiao-esp32c3-strapping,xiao-esp32c3-header
 xiao-esp32c3,1,D0,GPIO,FSPIQ,,FSPIQ,xiao-esp32c3-header | xiao-esp32c3-strapping,xiao-esp32c3-header
 xiao-esp32c3,1,D0,GPIO,UART1 RX (matrix),GPIO matrix,UART1 RX,xiao-esp32c3-header | xiao-esp32c3-strapping,xiao-esp32c3-matrix
@@ -10728,184 +10728,184 @@ adafruit-feather-rp2040,1,RESET,SYSTEM,,,,feather-rp2040-pinout | feather-rp2040
 adafruit-feather-rp2040,2,3V3,POWER,,,,feather-rp2040-pinout | feather-rp2040-top-view,
 adafruit-feather-rp2040,3,3V3,POWER,,,,feather-rp2040-pinout | feather-rp2040-top-view,
 adafruit-feather-rp2040,4,GND,GND,,,,feather-rp2040-pinout | feather-rp2040-top-view,
-adafruit-feather-rp2040,5,A0,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,5,A0,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,5,A0,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,5,A0,GPIO,PWM5 A,F4,PWM5 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,5,A0,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,5,A0,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,5,A0,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,5,A0,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,5,A0,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,5,A0,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,5,A0,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,5,A0,GPIO,PWM5 A,F4,PWM5 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,5,A0,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,5,A0,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,5,A0,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,5,A0,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
 adafruit-feather-rp2040,5,A0,GPIO,ADC0,,ADC0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-qfn56-physical
-adafruit-feather-rp2040,6,A1,GPIO,SPI1 TX,F1,SPI1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,6,A1,GPIO,UART1 RTS,F2,UART1 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,6,A1,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,6,A1,GPIO,PWM5 B,F4,PWM5 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,6,A1,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,6,A1,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,6,A1,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,6,A1,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,6,A1,GPIO,SPI1 TX,F1,SPI1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,6,A1,GPIO,UART1 RTS,F2,UART1 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,6,A1,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,6,A1,GPIO,PWM5 B,F4,PWM5 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,6,A1,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,6,A1,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,6,A1,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,6,A1,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
 adafruit-feather-rp2040,6,A1,GPIO,ADC1,,ADC1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-qfn56-physical
-adafruit-feather-rp2040,7,A2,GPIO,SPI1 RX,F1,SPI1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,7,A2,GPIO,UART0 TX,F2,UART0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,7,A2,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,7,A2,GPIO,PWM6 A,F4,PWM6 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,7,A2,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,7,A2,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,7,A2,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,7,A2,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,7,A2,GPIO,SPI1 RX,F1,SPI1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,7,A2,GPIO,UART0 TX,F2,UART0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,7,A2,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,7,A2,GPIO,PWM6 A,F4,PWM6 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,7,A2,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,7,A2,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,7,A2,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,7,A2,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
 adafruit-feather-rp2040,7,A2,GPIO,ADC2,,ADC2,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-qfn56-physical
-adafruit-feather-rp2040,8,A3,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,8,A3,GPIO,UART0 RX,F2,UART0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,8,A3,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,8,A3,GPIO,PWM6 B,F4,PWM6 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,8,A3,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,8,A3,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,8,A3,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,8,A3,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,8,A3,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,8,A3,GPIO,UART0 RX,F2,UART0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,8,A3,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,8,A3,GPIO,PWM6 B,F4,PWM6 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,8,A3,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,8,A3,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,8,A3,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,8,A3,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
 adafruit-feather-rp2040,8,A3,GPIO,ADC3,,ADC3,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-qfn56-physical
-adafruit-feather-rp2040,9,D24,GPIO,SPI1 RX,F1,SPI1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,9,D24,GPIO,UART1 TX,F2,UART1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,9,D24,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,9,D24,GPIO,PWM4 A,F4,PWM4 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,9,D24,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,9,D24,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,9,D24,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,9,D24,GPIO,CLOCK GPOUT2,F8,CLOCK GPOUT2,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,9,D24,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,10,D25,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,10,D25,GPIO,UART1 RX,F2,UART1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,10,D25,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,10,D25,GPIO,PWM4 B,F4,PWM4 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,10,D25,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,10,D25,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,10,D25,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,10,D25,GPIO,CLOCK GPOUT3,F8,CLOCK GPOUT3,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,10,D25,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
-adafruit-feather-rp2040,11,SCK,GPIO,SPI0 SCK,F1,SPI0 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,11,SCK,GPIO,UART0 CTS,F2,UART0 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,11,SCK,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,11,SCK,GPIO,PWM1 A,F4,PWM1 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,11,SCK,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,11,SCK,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,11,SCK,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,11,SCK,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,12,MOSI,GPIO,SPI0 TX,F1,SPI0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,12,MOSI,GPIO,UART0 RTS,F2,UART0 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,12,MOSI,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,12,MOSI,GPIO,PWM1 B,F4,PWM1 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,12,MOSI,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,12,MOSI,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,12,MOSI,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,12,MOSI,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,13,MISO,GPIO,SPI0 RX,F1,SPI0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,13,MISO,GPIO,UART1 TX,F2,UART1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,13,MISO,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,13,MISO,GPIO,PWM2 A,F4,PWM2 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,13,MISO,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,13,MISO,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,13,MISO,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,13,MISO,GPIO,CLOCK GPIN0,F8,CLOCK GPIN0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,13,MISO,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,14,RX,GPIO,SPI0 CSn,F1,SPI0 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,14,RX,GPIO,UART0 RX,F2,UART0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,14,RX,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,14,RX,GPIO,PWM0 B,F4,PWM0 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,14,RX,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,14,RX,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,14,RX,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,14,RX,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,15,TX,GPIO,SPI0 RX,F1,SPI0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,15,TX,GPIO,UART0 TX,F2,UART0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,15,TX,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,15,TX,GPIO,PWM0 A,F4,PWM0 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,15,TX,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,15,TX,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,15,TX,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,15,TX,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,16,D4,GPIO,SPI0 SCK,F1,SPI0 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,16,D4,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,16,D4,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,16,D4,GPIO,PWM3 A,F4,PWM3 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,16,D4,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,16,D4,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,16,D4,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,16,D4,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
+adafruit-feather-rp2040,9,D24,GPIO,SPI1 RX,F1,SPI1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,9,D24,GPIO,UART1 TX,F2,UART1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,9,D24,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,9,D24,GPIO,PWM4 A,F4,PWM4 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,9,D24,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,9,D24,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,9,D24,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,9,D24,GPIO,CLOCK GPOUT2,F8,CLOCK GPOUT2,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,9,D24,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,10,D25,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,10,D25,GPIO,UART1 RX,F2,UART1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,10,D25,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,10,D25,GPIO,PWM4 B,F4,PWM4 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,10,D25,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,10,D25,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,10,D25,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,10,D25,GPIO,CLOCK GPOUT3,F8,CLOCK GPOUT3,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,10,D25,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,11,SCK,GPIO,SPI0 SCK,F1,SPI0 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,11,SCK,GPIO,UART0 CTS,F2,UART0 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,11,SCK,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,11,SCK,GPIO,PWM1 A,F4,PWM1 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,11,SCK,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,11,SCK,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,11,SCK,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,11,SCK,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,12,MOSI,GPIO,SPI0 TX,F1,SPI0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,12,MOSI,GPIO,UART0 RTS,F2,UART0 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,12,MOSI,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,12,MOSI,GPIO,PWM1 B,F4,PWM1 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,12,MOSI,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,12,MOSI,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,12,MOSI,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,12,MOSI,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,13,MISO,GPIO,SPI0 RX,F1,SPI0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,13,MISO,GPIO,UART1 TX,F2,UART1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,13,MISO,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,13,MISO,GPIO,PWM2 A,F4,PWM2 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,13,MISO,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,13,MISO,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,13,MISO,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,13,MISO,GPIO,CLOCK GPIN0,F8,CLOCK GPIN0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,13,MISO,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p15
+adafruit-feather-rp2040,14,RX,GPIO,SPI0 CSn,F1,SPI0 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,14,RX,GPIO,UART0 RX,F2,UART0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,14,RX,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,14,RX,GPIO,PWM0 B,F4,PWM0 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,14,RX,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,14,RX,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,14,RX,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,14,RX,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,15,TX,GPIO,SPI0 RX,F1,SPI0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,15,TX,GPIO,UART0 TX,F2,UART0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,15,TX,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,15,TX,GPIO,PWM0 A,F4,PWM0 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,15,TX,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,15,TX,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,15,TX,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,15,TX,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,16,D4,GPIO,SPI0 SCK,F1,SPI0 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,16,D4,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,16,D4,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,16,D4,GPIO,PWM3 A,F4,PWM3 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,16,D4,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,16,D4,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,16,D4,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,16,D4,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
 adafruit-feather-rp2040,17,VBAT,POWER,,,,feather-rp2040-pinout | feather-rp2040-top-view,
 adafruit-feather-rp2040,18,EN,SYSTEM,,,,feather-rp2040-pinout | feather-rp2040-top-view,
 adafruit-feather-rp2040,19,VBUS,POWER,,,,feather-rp2040-pinout | feather-rp2040-top-view,
-adafruit-feather-rp2040,20,D13,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,20,D13,GPIO,UART0 RX,F2,UART0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,20,D13,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,20,D13,GPIO,PWM6 B,F4,PWM6 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,20,D13,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,20,D13,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,20,D13,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,20,D13,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,21,D12,GPIO,SPI1 RX,F1,SPI1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,21,D12,GPIO,UART0 TX,F2,UART0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,21,D12,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,21,D12,GPIO,PWM6 A,F4,PWM6 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,21,D12,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,21,D12,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,21,D12,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,21,D12,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,22,D11,GPIO,SPI1 TX,F1,SPI1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,22,D11,GPIO,UART1 RTS,F2,UART1 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,22,D11,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,22,D11,GPIO,PWM5 B,F4,PWM5 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,22,D11,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,22,D11,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,22,D11,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,22,D11,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,23,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,23,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,23,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,23,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,23,D10,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,23,D10,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,23,D10,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,23,D10,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,24,D9,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,24,D9,GPIO,UART1 RX,F2,UART1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,24,D9,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,24,D9,GPIO,PWM4 B,F4,PWM4 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,24,D9,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,24,D9,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,24,D9,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,24,D9,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,25,D6,GPIO,SPI1 RX,F1,SPI1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,25,D6,GPIO,UART1 TX,F2,UART1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,25,D6,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,25,D6,GPIO,PWM4 A,F4,PWM4 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,25,D6,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,25,D6,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,25,D6,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,25,D6,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,26,D5,GPIO,SPI0 TX,F1,SPI0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,26,D5,GPIO,UART1 RTS,F2,UART1 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,26,D5,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,26,D5,GPIO,PWM3 B,F4,PWM3 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,26,D5,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,26,D5,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,26,D5,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,26,D5,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,27,SCL,GPIO,SPI0 TX,F1,SPI0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,27,SCL,GPIO,UART0 RTS,F2,UART0 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,27,SCL,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,27,SCL,GPIO,PWM1 B,F4,PWM1 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,27,SCL,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,27,SCL,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,27,SCL,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,27,SCL,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,28,SDA,GPIO,SPI0 SCK,F1,SPI0 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,28,SDA,GPIO,UART0 CTS,F2,UART0 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,28,SDA,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,28,SDA,GPIO,PWM1 A,F4,PWM1 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,28,SDA,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,28,SDA,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,28,SDA,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
-adafruit-feather-rp2040,28,SDA,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p13
+adafruit-feather-rp2040,20,D13,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,20,D13,GPIO,UART0 RX,F2,UART0 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,20,D13,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,20,D13,GPIO,PWM6 B,F4,PWM6 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,20,D13,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,20,D13,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,20,D13,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,20,D13,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,21,D12,GPIO,SPI1 RX,F1,SPI1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,21,D12,GPIO,UART0 TX,F2,UART0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,21,D12,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,21,D12,GPIO,PWM6 A,F4,PWM6 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,21,D12,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,21,D12,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,21,D12,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,21,D12,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,22,D11,GPIO,SPI1 TX,F1,SPI1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,22,D11,GPIO,UART1 RTS,F2,UART1 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,22,D11,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,22,D11,GPIO,PWM5 B,F4,PWM5 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,22,D11,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,22,D11,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,22,D11,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,22,D11,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,23,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,23,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,23,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,23,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,23,D10,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,23,D10,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,23,D10,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,23,D10,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,24,D9,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,24,D9,GPIO,UART1 RX,F2,UART1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,24,D9,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,24,D9,GPIO,PWM4 B,F4,PWM4 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,24,D9,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,24,D9,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,24,D9,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,24,D9,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,25,D6,GPIO,SPI1 RX,F1,SPI1 RX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,25,D6,GPIO,UART1 TX,F2,UART1 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,25,D6,GPIO,I2C0 SDA,F3,I2C0 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,25,D6,GPIO,PWM4 A,F4,PWM4 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,25,D6,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,25,D6,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,25,D6,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,25,D6,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,26,D5,GPIO,SPI0 TX,F1,SPI0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,26,D5,GPIO,UART1 RTS,F2,UART1 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,26,D5,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,26,D5,GPIO,PWM3 B,F4,PWM3 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,26,D5,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,26,D5,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,26,D5,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,26,D5,GPIO,USB VBUS DET,F9,USB VBUS DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,27,SCL,GPIO,SPI0 TX,F1,SPI0 TX,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,27,SCL,GPIO,UART0 RTS,F2,UART0 RTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,27,SCL,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,27,SCL,GPIO,PWM1 B,F4,PWM1 B,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,27,SCL,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,27,SCL,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,27,SCL,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,27,SCL,GPIO,USB OVCUR DET,F9,USB OVCUR DET,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,28,SDA,GPIO,SPI0 SCK,F1,SPI0 SCK,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,28,SDA,GPIO,UART0 CTS,F2,UART0 CTS,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,28,SDA,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,28,SDA,GPIO,PWM1 A,F4,PWM1 A,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,28,SDA,GPIO,SIO,F5,SIO,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,28,SDA,GPIO,PIO0,F6,PIO0,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,28,SDA,GPIO,PIO1,F7,PIO1,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
+adafruit-feather-rp2040,28,SDA,GPIO,USB VBUS EN,F9,USB VBUS EN,feather-rp2040-pinout | feather-rp2040-top-view | rp2040-qfn56-physical,rp2040-bank0-p14
 teensy-41,1,GND,GND,,,,teensy41-front,
 teensy-41,2,0,GPIO,UART1 RX,,RX1,teensy41-front | teensy41-voltage,teensy41-front
 teensy-41,2,0,GPIO,SPI1 CS,,CS1,teensy41-front | teensy41-voltage,teensy41-front
@@ -14714,135 +14714,135 @@ stm32h723zgt6,142,PE1,GPIO,UART8_TX,AF8,UART8_TX,h723zg-package,h723zg-package |
 stm32h723zgt6,143,PDR_ON,POWER,,,,h723zg-package,
 stm32h723zgt6,144,VDD,POWER,,,,h723zg-package,
 rp2040,1,IOVDD,POWER,,,,rp2040-qfn56-physical,
-rp2040,2,GPIO0,GPIO,SPI0 RX,F1,SPI0 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,2,GPIO0,GPIO,UART0 TX,F2,UART0 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,2,GPIO0,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,2,GPIO0,GPIO,PWM0 A,F4,PWM0 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,2,GPIO0,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,2,GPIO0,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,2,GPIO0,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,2,GPIO0,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,3,GPIO1,GPIO,SPI0 CSn,F1,SPI0 CSn,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,3,GPIO1,GPIO,UART0 RX,F2,UART0 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,3,GPIO1,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,3,GPIO1,GPIO,PWM0 B,F4,PWM0 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,3,GPIO1,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,3,GPIO1,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,3,GPIO1,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,3,GPIO1,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,4,GPIO2,GPIO,SPI0 SCK,F1,SPI0 SCK,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,4,GPIO2,GPIO,UART0 CTS,F2,UART0 CTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,4,GPIO2,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,4,GPIO2,GPIO,PWM1 A,F4,PWM1 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,4,GPIO2,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,4,GPIO2,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,4,GPIO2,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,4,GPIO2,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,5,GPIO3,GPIO,SPI0 TX,F1,SPI0 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,5,GPIO3,GPIO,UART0 RTS,F2,UART0 RTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,5,GPIO3,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,5,GPIO3,GPIO,PWM1 B,F4,PWM1 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,5,GPIO3,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,5,GPIO3,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,5,GPIO3,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,5,GPIO3,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,6,GPIO4,GPIO,SPI0 RX,F1,SPI0 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,6,GPIO4,GPIO,UART1 TX,F2,UART1 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,6,GPIO4,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,6,GPIO4,GPIO,PWM2 A,F4,PWM2 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,6,GPIO4,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,6,GPIO4,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,6,GPIO4,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,6,GPIO4,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,7,GPIO5,GPIO,SPI0 CSn,F1,SPI0 CSn,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,7,GPIO5,GPIO,UART1 RX,F2,UART1 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,7,GPIO5,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,7,GPIO5,GPIO,PWM2 B,F4,PWM2 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,7,GPIO5,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,7,GPIO5,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,7,GPIO5,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,7,GPIO5,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,8,GPIO6,GPIO,SPI0 SCK,F1,SPI0 SCK,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,8,GPIO6,GPIO,UART1 CTS,F2,UART1 CTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,8,GPIO6,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,8,GPIO6,GPIO,PWM3 A,F4,PWM3 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,8,GPIO6,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,8,GPIO6,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,8,GPIO6,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,8,GPIO6,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,9,GPIO7,GPIO,SPI0 TX,F1,SPI0 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,9,GPIO7,GPIO,UART1 RTS,F2,UART1 RTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,9,GPIO7,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,9,GPIO7,GPIO,PWM3 B,F4,PWM3 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,9,GPIO7,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,9,GPIO7,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,9,GPIO7,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,9,GPIO7,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p13
+rp2040,2,GPIO0,GPIO,SPI0 RX,F1,SPI0 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,2,GPIO0,GPIO,UART0 TX,F2,UART0 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,2,GPIO0,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,2,GPIO0,GPIO,PWM0 A,F4,PWM0 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,2,GPIO0,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,2,GPIO0,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,2,GPIO0,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,2,GPIO0,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,3,GPIO1,GPIO,SPI0 CSn,F1,SPI0 CSn,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,3,GPIO1,GPIO,UART0 RX,F2,UART0 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,3,GPIO1,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,3,GPIO1,GPIO,PWM0 B,F4,PWM0 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,3,GPIO1,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,3,GPIO1,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,3,GPIO1,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,3,GPIO1,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,4,GPIO2,GPIO,SPI0 SCK,F1,SPI0 SCK,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,4,GPIO2,GPIO,UART0 CTS,F2,UART0 CTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,4,GPIO2,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,4,GPIO2,GPIO,PWM1 A,F4,PWM1 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,4,GPIO2,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,4,GPIO2,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,4,GPIO2,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,4,GPIO2,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,5,GPIO3,GPIO,SPI0 TX,F1,SPI0 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,5,GPIO3,GPIO,UART0 RTS,F2,UART0 RTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,5,GPIO3,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,5,GPIO3,GPIO,PWM1 B,F4,PWM1 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,5,GPIO3,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,5,GPIO3,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,5,GPIO3,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,5,GPIO3,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,6,GPIO4,GPIO,SPI0 RX,F1,SPI0 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,6,GPIO4,GPIO,UART1 TX,F2,UART1 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,6,GPIO4,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,6,GPIO4,GPIO,PWM2 A,F4,PWM2 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,6,GPIO4,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,6,GPIO4,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,6,GPIO4,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,6,GPIO4,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,7,GPIO5,GPIO,SPI0 CSn,F1,SPI0 CSn,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,7,GPIO5,GPIO,UART1 RX,F2,UART1 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,7,GPIO5,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,7,GPIO5,GPIO,PWM2 B,F4,PWM2 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,7,GPIO5,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,7,GPIO5,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,7,GPIO5,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,7,GPIO5,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,8,GPIO6,GPIO,SPI0 SCK,F1,SPI0 SCK,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,8,GPIO6,GPIO,UART1 CTS,F2,UART1 CTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,8,GPIO6,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,8,GPIO6,GPIO,PWM3 A,F4,PWM3 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,8,GPIO6,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,8,GPIO6,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,8,GPIO6,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,8,GPIO6,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,9,GPIO7,GPIO,SPI0 TX,F1,SPI0 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,9,GPIO7,GPIO,UART1 RTS,F2,UART1 RTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,9,GPIO7,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,9,GPIO7,GPIO,PWM3 B,F4,PWM3 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,9,GPIO7,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,9,GPIO7,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,9,GPIO7,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,9,GPIO7,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
 rp2040,10,IOVDD,POWER,,,,rp2040-qfn56-physical,
-rp2040,11,GPIO8,GPIO,SPI1 RX,F1,SPI1 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,11,GPIO8,GPIO,UART1 TX,F2,UART1 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,11,GPIO8,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,11,GPIO8,GPIO,PWM4 A,F4,PWM4 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,11,GPIO8,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,11,GPIO8,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,11,GPIO8,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,11,GPIO8,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,12,GPIO9,GPIO,SPI1 CSn,F1,SPI1 CSn,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,12,GPIO9,GPIO,UART1 RX,F2,UART1 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,12,GPIO9,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,12,GPIO9,GPIO,PWM4 B,F4,PWM4 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,12,GPIO9,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,12,GPIO9,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,12,GPIO9,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,12,GPIO9,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,13,GPIO10,GPIO,SPI1 SCK,F1,SPI1 SCK,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,13,GPIO10,GPIO,UART1 CTS,F2,UART1 CTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,13,GPIO10,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,13,GPIO10,GPIO,PWM5 A,F4,PWM5 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,13,GPIO10,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,13,GPIO10,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,13,GPIO10,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,13,GPIO10,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,14,GPIO11,GPIO,SPI1 TX,F1,SPI1 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,14,GPIO11,GPIO,UART1 RTS,F2,UART1 RTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,14,GPIO11,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,14,GPIO11,GPIO,PWM5 B,F4,PWM5 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,14,GPIO11,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,14,GPIO11,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,14,GPIO11,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,14,GPIO11,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,15,GPIO12,GPIO,SPI1 RX,F1,SPI1 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,15,GPIO12,GPIO,UART0 TX,F2,UART0 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,15,GPIO12,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,15,GPIO12,GPIO,PWM6 A,F4,PWM6 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,15,GPIO12,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,15,GPIO12,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,15,GPIO12,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,15,GPIO12,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,16,GPIO13,GPIO,SPI1 CSn,F1,SPI1 CSn,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,16,GPIO13,GPIO,UART0 RX,F2,UART0 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,16,GPIO13,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,16,GPIO13,GPIO,PWM6 B,F4,PWM6 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,16,GPIO13,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,16,GPIO13,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,16,GPIO13,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,16,GPIO13,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,17,GPIO14,GPIO,SPI1 SCK,F1,SPI1 SCK,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,17,GPIO14,GPIO,UART0 CTS,F2,UART0 CTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,17,GPIO14,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,17,GPIO14,GPIO,PWM7 A,F4,PWM7 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,17,GPIO14,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,17,GPIO14,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,17,GPIO14,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,17,GPIO14,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,18,GPIO15,GPIO,SPI1 TX,F1,SPI1 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,18,GPIO15,GPIO,UART0 RTS,F2,UART0 RTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,18,GPIO15,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,18,GPIO15,GPIO,PWM7 B,F4,PWM7 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,18,GPIO15,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,18,GPIO15,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,18,GPIO15,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,18,GPIO15,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p13
+rp2040,11,GPIO8,GPIO,SPI1 RX,F1,SPI1 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,11,GPIO8,GPIO,UART1 TX,F2,UART1 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,11,GPIO8,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,11,GPIO8,GPIO,PWM4 A,F4,PWM4 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,11,GPIO8,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,11,GPIO8,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,11,GPIO8,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,11,GPIO8,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,12,GPIO9,GPIO,SPI1 CSn,F1,SPI1 CSn,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,12,GPIO9,GPIO,UART1 RX,F2,UART1 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,12,GPIO9,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,12,GPIO9,GPIO,PWM4 B,F4,PWM4 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,12,GPIO9,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,12,GPIO9,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,12,GPIO9,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,12,GPIO9,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,13,GPIO10,GPIO,SPI1 SCK,F1,SPI1 SCK,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,13,GPIO10,GPIO,UART1 CTS,F2,UART1 CTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,13,GPIO10,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,13,GPIO10,GPIO,PWM5 A,F4,PWM5 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,13,GPIO10,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,13,GPIO10,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,13,GPIO10,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,13,GPIO10,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,14,GPIO11,GPIO,SPI1 TX,F1,SPI1 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,14,GPIO11,GPIO,UART1 RTS,F2,UART1 RTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,14,GPIO11,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,14,GPIO11,GPIO,PWM5 B,F4,PWM5 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,14,GPIO11,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,14,GPIO11,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,14,GPIO11,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,14,GPIO11,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,15,GPIO12,GPIO,SPI1 RX,F1,SPI1 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,15,GPIO12,GPIO,UART0 TX,F2,UART0 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,15,GPIO12,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,15,GPIO12,GPIO,PWM6 A,F4,PWM6 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,15,GPIO12,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,15,GPIO12,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,15,GPIO12,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,15,GPIO12,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,16,GPIO13,GPIO,SPI1 CSn,F1,SPI1 CSn,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,16,GPIO13,GPIO,UART0 RX,F2,UART0 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,16,GPIO13,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,16,GPIO13,GPIO,PWM6 B,F4,PWM6 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,16,GPIO13,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,16,GPIO13,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,16,GPIO13,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,16,GPIO13,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,17,GPIO14,GPIO,SPI1 SCK,F1,SPI1 SCK,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,17,GPIO14,GPIO,UART0 CTS,F2,UART0 CTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,17,GPIO14,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,17,GPIO14,GPIO,PWM7 A,F4,PWM7 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,17,GPIO14,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,17,GPIO14,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,17,GPIO14,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,17,GPIO14,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,18,GPIO15,GPIO,SPI1 TX,F1,SPI1 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,18,GPIO15,GPIO,UART0 RTS,F2,UART0 RTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,18,GPIO15,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,18,GPIO15,GPIO,PWM7 B,F4,PWM7 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,18,GPIO15,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,18,GPIO15,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,18,GPIO15,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,18,GPIO15,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p14
 rp2040,19,TESTEN,SYSTEM,,,,rp2040-qfn56-physical,
 rp2040,20,XIN,SYSTEM,,,,rp2040-qfn56-physical,
 rp2040,21,XOUT,SYSTEM,,,,rp2040-qfn56-physical,
@@ -14851,128 +14851,128 @@ rp2040,23,DVDD,POWER,,,,rp2040-qfn56-physical,
 rp2040,24,SWCLK,SYSTEM,,,,rp2040-qfn56-physical,
 rp2040,25,SWDIO,SYSTEM,,,,rp2040-qfn56-physical,
 rp2040,26,RUN,SYSTEM,,,,rp2040-qfn56-physical,
-rp2040,27,GPIO16,GPIO,SPI0 RX,F1,SPI0 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,27,GPIO16,GPIO,UART0 TX,F2,UART0 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,27,GPIO16,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,27,GPIO16,GPIO,PWM0 A,F4,PWM0 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,27,GPIO16,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,27,GPIO16,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,27,GPIO16,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,27,GPIO16,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,28,GPIO17,GPIO,SPI0 CSn,F1,SPI0 CSn,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,28,GPIO17,GPIO,UART0 RX,F2,UART0 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,28,GPIO17,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,28,GPIO17,GPIO,PWM0 B,F4,PWM0 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,28,GPIO17,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,28,GPIO17,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,28,GPIO17,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,28,GPIO17,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,29,GPIO18,GPIO,SPI0 SCK,F1,SPI0 SCK,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,29,GPIO18,GPIO,UART0 CTS,F2,UART0 CTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,29,GPIO18,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,29,GPIO18,GPIO,PWM1 A,F4,PWM1 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,29,GPIO18,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,29,GPIO18,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,29,GPIO18,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,29,GPIO18,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,30,GPIO19,GPIO,SPI0 TX,F1,SPI0 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,30,GPIO19,GPIO,UART0 RTS,F2,UART0 RTS,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,30,GPIO19,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,30,GPIO19,GPIO,PWM1 B,F4,PWM1 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,30,GPIO19,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,30,GPIO19,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,30,GPIO19,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,30,GPIO19,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,31,GPIO20,GPIO,SPI0 RX,F1,SPI0 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,31,GPIO20,GPIO,UART1 TX,F2,UART1 TX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,31,GPIO20,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,31,GPIO20,GPIO,PWM2 A,F4,PWM2 A,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,31,GPIO20,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,31,GPIO20,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,31,GPIO20,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,31,GPIO20,GPIO,CLOCK GPIN0,F8,CLOCK GPIN0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,31,GPIO20,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,32,GPIO21,GPIO,SPI0 CSn,F1,SPI0 CSn,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,32,GPIO21,GPIO,UART1 RX,F2,UART1 RX,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,32,GPIO21,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,32,GPIO21,GPIO,PWM2 B,F4,PWM2 B,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,32,GPIO21,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,32,GPIO21,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,32,GPIO21,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,32,GPIO21,GPIO,CLOCK GPOUT0,F8,CLOCK GPOUT0,rp2040-qfn56-physical,rp2040-bank0-p13
-rp2040,32,GPIO21,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p13
+rp2040,27,GPIO16,GPIO,SPI0 RX,F1,SPI0 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,27,GPIO16,GPIO,UART0 TX,F2,UART0 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,27,GPIO16,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,27,GPIO16,GPIO,PWM0 A,F4,PWM0 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,27,GPIO16,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,27,GPIO16,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,27,GPIO16,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,27,GPIO16,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,28,GPIO17,GPIO,SPI0 CSn,F1,SPI0 CSn,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,28,GPIO17,GPIO,UART0 RX,F2,UART0 RX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,28,GPIO17,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,28,GPIO17,GPIO,PWM0 B,F4,PWM0 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,28,GPIO17,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,28,GPIO17,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,28,GPIO17,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,28,GPIO17,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,29,GPIO18,GPIO,SPI0 SCK,F1,SPI0 SCK,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,29,GPIO18,GPIO,UART0 CTS,F2,UART0 CTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,29,GPIO18,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,29,GPIO18,GPIO,PWM1 A,F4,PWM1 A,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,29,GPIO18,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,29,GPIO18,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,29,GPIO18,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,29,GPIO18,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,30,GPIO19,GPIO,SPI0 TX,F1,SPI0 TX,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,30,GPIO19,GPIO,UART0 RTS,F2,UART0 RTS,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,30,GPIO19,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,30,GPIO19,GPIO,PWM1 B,F4,PWM1 B,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,30,GPIO19,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,30,GPIO19,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,30,GPIO19,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,30,GPIO19,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,31,GPIO20,GPIO,SPI0 RX,F1,SPI0 RX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,31,GPIO20,GPIO,UART1 TX,F2,UART1 TX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,31,GPIO20,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,31,GPIO20,GPIO,PWM2 A,F4,PWM2 A,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,31,GPIO20,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,31,GPIO20,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,31,GPIO20,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,31,GPIO20,GPIO,CLOCK GPIN0,F8,CLOCK GPIN0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,31,GPIO20,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,32,GPIO21,GPIO,SPI0 CSn,F1,SPI0 CSn,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,32,GPIO21,GPIO,UART1 RX,F2,UART1 RX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,32,GPIO21,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,32,GPIO21,GPIO,PWM2 B,F4,PWM2 B,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,32,GPIO21,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,32,GPIO21,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,32,GPIO21,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,32,GPIO21,GPIO,CLOCK GPOUT0,F8,CLOCK GPOUT0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,32,GPIO21,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p15
 rp2040,33,IOVDD,POWER,,,,rp2040-qfn56-physical,
-rp2040,34,GPIO22,GPIO,SPI0 SCK,F1,SPI0 SCK,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,34,GPIO22,GPIO,UART1 CTS,F2,UART1 CTS,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,34,GPIO22,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,34,GPIO22,GPIO,PWM3 A,F4,PWM3 A,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,34,GPIO22,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,34,GPIO22,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,34,GPIO22,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,34,GPIO22,GPIO,CLOCK GPIN1,F8,CLOCK GPIN1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,34,GPIO22,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,35,GPIO23,GPIO,SPI0 TX,F1,SPI0 TX,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,35,GPIO23,GPIO,UART1 RTS,F2,UART1 RTS,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,35,GPIO23,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,35,GPIO23,GPIO,PWM3 B,F4,PWM3 B,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,35,GPIO23,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,35,GPIO23,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,35,GPIO23,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,35,GPIO23,GPIO,CLOCK GPOUT1,F8,CLOCK GPOUT1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,35,GPIO23,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,36,GPIO24,GPIO,SPI1 RX,F1,SPI1 RX,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,36,GPIO24,GPIO,UART1 TX,F2,UART1 TX,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,36,GPIO24,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,36,GPIO24,GPIO,PWM4 A,F4,PWM4 A,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,36,GPIO24,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,36,GPIO24,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,36,GPIO24,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,36,GPIO24,GPIO,CLOCK GPOUT2,F8,CLOCK GPOUT2,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,36,GPIO24,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,37,GPIO25,GPIO,SPI1 CSn,F1,SPI1 CSn,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,37,GPIO25,GPIO,UART1 RX,F2,UART1 RX,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,37,GPIO25,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,37,GPIO25,GPIO,PWM4 B,F4,PWM4 B,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,37,GPIO25,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,37,GPIO25,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,37,GPIO25,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,37,GPIO25,GPIO,CLOCK GPOUT3,F8,CLOCK GPOUT3,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,37,GPIO25,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,38,GPIO26_ADC0,GPIO,SPI1 SCK,F1,SPI1 SCK,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,38,GPIO26_ADC0,GPIO,UART1 CTS,F2,UART1 CTS,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,38,GPIO26_ADC0,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,38,GPIO26_ADC0,GPIO,PWM5 A,F4,PWM5 A,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,38,GPIO26_ADC0,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,38,GPIO26_ADC0,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,38,GPIO26_ADC0,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,38,GPIO26_ADC0,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,34,GPIO22,GPIO,SPI0 SCK,F1,SPI0 SCK,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,34,GPIO22,GPIO,UART1 CTS,F2,UART1 CTS,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,34,GPIO22,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,34,GPIO22,GPIO,PWM3 A,F4,PWM3 A,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,34,GPIO22,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,34,GPIO22,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,34,GPIO22,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,34,GPIO22,GPIO,CLOCK GPIN1,F8,CLOCK GPIN1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,34,GPIO22,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,35,GPIO23,GPIO,SPI0 TX,F1,SPI0 TX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,35,GPIO23,GPIO,UART1 RTS,F2,UART1 RTS,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,35,GPIO23,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,35,GPIO23,GPIO,PWM3 B,F4,PWM3 B,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,35,GPIO23,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,35,GPIO23,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,35,GPIO23,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,35,GPIO23,GPIO,CLOCK GPOUT1,F8,CLOCK GPOUT1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,35,GPIO23,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,36,GPIO24,GPIO,SPI1 RX,F1,SPI1 RX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,36,GPIO24,GPIO,UART1 TX,F2,UART1 TX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,36,GPIO24,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,36,GPIO24,GPIO,PWM4 A,F4,PWM4 A,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,36,GPIO24,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,36,GPIO24,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,36,GPIO24,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,36,GPIO24,GPIO,CLOCK GPOUT2,F8,CLOCK GPOUT2,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,36,GPIO24,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,37,GPIO25,GPIO,SPI1 CSn,F1,SPI1 CSn,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,37,GPIO25,GPIO,UART1 RX,F2,UART1 RX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,37,GPIO25,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,37,GPIO25,GPIO,PWM4 B,F4,PWM4 B,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,37,GPIO25,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,37,GPIO25,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,37,GPIO25,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,37,GPIO25,GPIO,CLOCK GPOUT3,F8,CLOCK GPOUT3,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,37,GPIO25,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,38,GPIO26_ADC0,GPIO,SPI1 SCK,F1,SPI1 SCK,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,38,GPIO26_ADC0,GPIO,UART1 CTS,F2,UART1 CTS,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,38,GPIO26_ADC0,GPIO,I2C1 SDA,F3,I2C1 SDA,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,38,GPIO26_ADC0,GPIO,PWM5 A,F4,PWM5 A,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,38,GPIO26_ADC0,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,38,GPIO26_ADC0,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,38,GPIO26_ADC0,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,38,GPIO26_ADC0,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p15
 rp2040,38,GPIO26_ADC0,GPIO,ADC0,,ADC0,rp2040-qfn56-physical,rp2040-qfn56-physical
-rp2040,39,GPIO27_ADC1,GPIO,SPI1 TX,F1,SPI1 TX,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,39,GPIO27_ADC1,GPIO,UART1 RTS,F2,UART1 RTS,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,39,GPIO27_ADC1,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,39,GPIO27_ADC1,GPIO,PWM5 B,F4,PWM5 B,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,39,GPIO27_ADC1,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,39,GPIO27_ADC1,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,39,GPIO27_ADC1,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,39,GPIO27_ADC1,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,39,GPIO27_ADC1,GPIO,SPI1 TX,F1,SPI1 TX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,39,GPIO27_ADC1,GPIO,UART1 RTS,F2,UART1 RTS,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,39,GPIO27_ADC1,GPIO,I2C1 SCL,F3,I2C1 SCL,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,39,GPIO27_ADC1,GPIO,PWM5 B,F4,PWM5 B,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,39,GPIO27_ADC1,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,39,GPIO27_ADC1,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,39,GPIO27_ADC1,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,39,GPIO27_ADC1,GPIO,USB OVCUR DET,F9,USB OVCUR DET,rp2040-qfn56-physical,rp2040-bank0-p15
 rp2040,39,GPIO27_ADC1,GPIO,ADC1,,ADC1,rp2040-qfn56-physical,rp2040-qfn56-physical
-rp2040,40,GPIO28_ADC2,GPIO,SPI1 RX,F1,SPI1 RX,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,40,GPIO28_ADC2,GPIO,UART0 TX,F2,UART0 TX,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,40,GPIO28_ADC2,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,40,GPIO28_ADC2,GPIO,PWM6 A,F4,PWM6 A,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,40,GPIO28_ADC2,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,40,GPIO28_ADC2,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,40,GPIO28_ADC2,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,40,GPIO28_ADC2,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,40,GPIO28_ADC2,GPIO,SPI1 RX,F1,SPI1 RX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,40,GPIO28_ADC2,GPIO,UART0 TX,F2,UART0 TX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,40,GPIO28_ADC2,GPIO,I2C0 SDA,F3,I2C0 SDA,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,40,GPIO28_ADC2,GPIO,PWM6 A,F4,PWM6 A,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,40,GPIO28_ADC2,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,40,GPIO28_ADC2,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,40,GPIO28_ADC2,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,40,GPIO28_ADC2,GPIO,USB VBUS DET,F9,USB VBUS DET,rp2040-qfn56-physical,rp2040-bank0-p15
 rp2040,40,GPIO28_ADC2,GPIO,ADC2,,ADC2,rp2040-qfn56-physical,rp2040-qfn56-physical
-rp2040,41,GPIO29_ADC3,GPIO,SPI1 CSn,F1,SPI1 CSn,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,41,GPIO29_ADC3,GPIO,UART0 RX,F2,UART0 RX,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,41,GPIO29_ADC3,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,41,GPIO29_ADC3,GPIO,PWM6 B,F4,PWM6 B,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,41,GPIO29_ADC3,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,41,GPIO29_ADC3,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,41,GPIO29_ADC3,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p14
-rp2040,41,GPIO29_ADC3,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p14
+rp2040,41,GPIO29_ADC3,GPIO,SPI1 CSn,F1,SPI1 CSn,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,41,GPIO29_ADC3,GPIO,UART0 RX,F2,UART0 RX,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,41,GPIO29_ADC3,GPIO,I2C0 SCL,F3,I2C0 SCL,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,41,GPIO29_ADC3,GPIO,PWM6 B,F4,PWM6 B,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,41,GPIO29_ADC3,GPIO,SIO,F5,SIO,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,41,GPIO29_ADC3,GPIO,PIO0,F6,PIO0,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,41,GPIO29_ADC3,GPIO,PIO1,F7,PIO1,rp2040-qfn56-physical,rp2040-bank0-p15
+rp2040,41,GPIO29_ADC3,GPIO,USB VBUS EN,F9,USB VBUS EN,rp2040-qfn56-physical,rp2040-bank0-p15
 rp2040,41,GPIO29_ADC3,GPIO,ADC3,,ADC3,rp2040-qfn56-physical,rp2040-qfn56-physical
 rp2040,42,IOVDD,POWER,,,,rp2040-qfn56-physical,
 rp2040,43,ADC_AVDD,POWER,,,,rp2040-qfn56-physical,

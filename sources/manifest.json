@@ -129,10 +129,10 @@
     {
       "id": "rp2040",
       "title": "RP2040 Datasheet",
-      "revision": "2025-02-20 build",
+      "revision": "Release 13 · 2026-11-19",
       "file": "rp2040.pdf",
       "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
-      "sha256": "be56fbb75ba0ae9e26558a73c93ac3e75c2ad4e6878d3b6703de2a76d886ea8c"
+      "sha256": "a4c31537d6052d2b83a12c0d550b1e0a172ca12a342d3dee40d8d03416028b4d"
     },
     {
       "id": "pico",
