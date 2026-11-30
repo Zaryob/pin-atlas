@@ -7,6 +7,8 @@ import json
 from pathlib import Path
 import urllib.request
 
+from source_urls import download_url
+
 ROOT = Path(__file__).resolve().parents[1]
 
 def audit(document):
@@ -17,7 +19,7 @@ def audit(document):
         return result
     for url in document.get('downloadUrls', [document['url']]):
         try:
-            request = urllib.request.Request(url, headers={'User-Agent':'Pin-Atlas-source-audit'})
+            request = urllib.request.Request(download_url(url), headers={'User-Agent':'Pin-Atlas-source-audit'})
             with urllib.request.urlopen(request, timeout=45) as response:
                 digest = hashlib.sha256()
                 while chunk := response.read(1024*1024):

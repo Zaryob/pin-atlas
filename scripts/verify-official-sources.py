@@ -6,6 +6,7 @@ Markdown, or from hash-locked raw ST table snapshots when requested. Outline-onl
 """
 import argparse,copy,csv,hashlib,io,json,re,subprocess,sys,time
 from pathlib import Path
+from source_urls import download_url
 try:
     import pdfplumber
     from stm32_sources import build_stm32,verify_snapshot
@@ -74,7 +75,7 @@ def acquire(use_snapshots=False):
                     # unavailable download, not a new revision: retry it, and name what arrived.
                     for retry in range(3):
                         for command in attempts:
-                            result=subprocess.run(command+[url,'-o',str(temporary)])
+                            result=subprocess.run(command+[download_url(url),'-o',str(temporary)])
                             if result.returncode==0:break
                         body=temporary.read_bytes() if result.returncode==0 else b''
                         if result.returncode!=0 or not doc['file'].endswith('.pdf') or body.startswith(b'%PDF'):break
