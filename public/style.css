@@ -1386,6 +1386,9 @@
 .static-facts dt { color: var(--muted); font-size: var(--text-xs); }
 .static-facts dd { margin: 3px 0 0; font-size: var(--text-sm); overflow-wrap: anywhere; }
 .static-facts dd a, .static-pins td:last-child a, .static-section li > a + a { font-size: var(--text-xs); }
+.static-overview { margin: 0; max-width: 72ch; font-size: var(--text-sm); line-height: 1.7; }
+.static-signals dd a { font-size: var(--text-sm); white-space: nowrap; }
+.static-signals dd a small { color: var(--muted); }
 .static-pins { width: 100%; border-collapse: collapse; font-size: var(--text-xs); text-align: left; }
 .static-pins caption { caption-side: top; text-align: left; color: var(--muted); padding: 0 0 12px; }
 .static-pins thead th { padding: 10px; color: var(--muted); background: var(--surface); font-weight: 400; border-bottom: 1px solid var(--line); white-space: nowrap; }

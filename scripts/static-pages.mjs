@@ -96,6 +96,39 @@ function boardPage({site,language,t,board,profile,entry,related,evidence}) {
     fact(t('staticReviewed'),research?.reviewedOn)
   ].join('');
 
+  // A readable summary built only from the facts above; research values keep their citations.
+  const researchFact = key => research?.facts.find(item => item.key === key);
+  const factText = key => { const item = researchFact(key); return item ? esc(localized(item.value,language).replace(/\.$/,''))+(item.sources?.length ? ' '+researchCite(item.sources) : '') : ''; };
+  const core = [factText('cpu') || esc(board.processor || ''),factText('clock') || esc(board.clock || '')].filter(Boolean).join(', ');
+  const memory = ['ram','flash','rom'].map(factText).filter(Boolean).join(', ');
+  const overview = [
+    board.mcu && board.mcu !== name ? esc(t('staticOverviewMcu',{name,mcu:board.mcu})) : '',
+    core ? esc(t('staticOverviewCore',{core:'\u0000'})).replace('\u0000',core) : '',
+    memory ? esc(t('staticOverviewMemory',{memory:'\u0000'})).replace('\u0000',memory) : '',
+    esc(t(gpio ? 'staticOverviewPins' : 'staticOverviewPinsPlain',{name,pins:board.pins.length,gpio,voltage:board.voltage})),
+    keyBuses ? esc(t('staticOverviewBuses',{buses:keyBuses})) : '',
+    factText('power') ? esc(t('staticOverviewPower',{power:'\u0000'})).replace('\u0000',factText('power')) : ''
+  ].filter(Boolean).join(' ');
+  const about = `<section class="static-section" aria-labelledby="about-title"><h2 id="about-title">${esc(t('staticOverviewTitle',{name}))}</h2><p class="static-overview">${overview}</p></section>`;
+
+  // Contacts grouped by signal, so each bus answers "which pins carry it" without reading the whole table.
+  const pinLink = (pin,named=true) => `<a href="#pin-${pin.number}">${named ? `${esc(pin.name)} <small>${esc(physicalLabel(pin))}</small>` : esc(physicalLabel(pin))}</a>`;
+  const byName = (pins, nameOf) => {
+    const groups = new Map();
+    for (const [pin,label] of pins.flatMap(pin => nameOf(pin).map(label => [pin,label]))) {
+      const list = groups.get(label) || [];
+      if (!list.includes(pin)) list.push(pin);
+      groups.set(label,list);
+    }
+    return [...groups].sort(([a],[b]) => a.localeCompare(b,'en',{numeric:true}));
+  };
+  const signalList = (entries,named=true) => `<dl class="static-facts static-signals">${entries.map(([label,pins]) => `<div><dt>${esc(label)}</dt><dd>${pins.map(pin => pinLink(pin,named)).join(' · ')}</dd></div>`).join('')}</dl>`;
+  const busGroups = busOrder.map(group => ({group,signals:byName(board.pins,pin => pin.functions.filter(fn => fn.group === group).map(fn => fn.name))})).filter(item => item.signals.length);
+  const byInterface = busGroups.length ? `<section class="static-section" aria-labelledby="interfaces-title"><h2 id="interfaces-title">${esc(t('staticByInterface',{name}))}</h2><p>${esc(t('staticByInterfaceNote'))}</p>
+${busGroups.map(item => `<h3>${esc(groupLabel(t,item.group))}</h3>${signalList(item.signals)}`).join('\n')}</section>` : '';
+  const supplyPins = byName(board.pins.filter(pin => pin.type === 'POWER' || pin.type === 'GND'),pin => [pin.name]);
+  const power = supplyPins.length ? `<section class="static-section" aria-labelledby="power-title"><h2 id="power-title">${esc(t('staticPowerPins',{name}))}</h2>${signalList(supplyPins,false)}</section>` : '';
+
   const scope = board.scopeKey ? t(board.scopeKey) : '';
   const cautions = (board.cautions||[]).length ? `<section class="board-cautions" aria-labelledby="cautions-title"><h2 id="cautions-title">${esc(t('boardCautions'))}</h2><ul>${board.cautions.map(item => `<li><span>${esc(t(item.key))}</span>${sourced(item.evidence)}</li>`).join('')}</ul></section>` : '';
 
@@ -145,8 +178,11 @@ ${researchKeys.length ? `<h3>${esc(t('researchSources',{count:researchKeys.lengt
 <header class="static-heading"><p class="hardware-kind">${esc(typeLabel)}</p><h1>${esc(t('staticHeading',{name}))}</h1><p class="static-lead">${esc(t('board.'+board.id,{},board.subtitle))}</p></header>
 <p class="static-actions"><a class="button primary" href="${prefix}${language === 'tr' ? 'tr/' : ''}${esc(atlasHash(profile))}">${esc(t('staticOpenAtlas'))} →</a><span>${esc(t('staticOpenAtlasNote'))}</span><a class="static-language" href="${prefix}${boardPath(board.id,other)}" hreflang="${other}" lang="${other}">${other === 'tr' ? 'Türkçe' : 'English'}</a></p>
 ${scope ? `<p class="board-scope">${esc(scope)}</p>` : ''}
+${about}
 <section class="static-section" aria-labelledby="facts-title"><h2 id="facts-title">${esc(t('staticFacts'))}</h2><dl class="static-facts">${facts}</dl></section>
 ${cautions}${wireLab ? '\n' + wireLab : ''}
+${byInterface}
+${power}
 ${table}
 ${researchNotes}
 ${sources}
