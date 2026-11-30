@@ -93,26 +93,26 @@ pico2w,11,GP8,GPIO,PIO1,F7,PIO1,pico-header | rp2350-input-limits | rp-pin-list-
 pico2w,11,GP8,GPIO,PIO2,F8,PIO2,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
 pico2w,11,GP8,GPIO,QMI CS1n,F9,QMI CS1n,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
 pico2w,11,GP8,GPIO,USB VBUS EN,F10,USB VBUS EN,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,12,GP9,GPIO,SPI1 CSn,F1,SPI1 CSn,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,12,GP9,GPIO,UART1 RX,F2,UART1 RX,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,12,GP9,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,12,GP9,GPIO,PWM4 B,F4,PWM4 B,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,12,GP9,GPIO,SIO,F5,SIO,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,12,GP9,GPIO,PIO0,F6,PIO0,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,12,GP9,GPIO,PIO1,F7,PIO1,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,12,GP9,GPIO,PIO2,F8,PIO2,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,12,GP9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
+pico2w,12,GP9,GPIO,SPI1 CSn,F1,SPI1 CSn,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,12,GP9,GPIO,UART1 RX,F2,UART1 RX,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,12,GP9,GPIO,I2C0 SCL,F3,I2C0 SCL,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,12,GP9,GPIO,PWM4 B,F4,PWM4 B,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,12,GP9,GPIO,SIO,F5,SIO,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,12,GP9,GPIO,PIO0,F6,PIO0,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,12,GP9,GPIO,PIO1,F7,PIO1,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,12,GP9,GPIO,PIO2,F8,PIO2,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,12,GP9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
 pico2w,13,GND,GND,,,,pico-header,
-pico2w,14,GP10,GPIO,SPI1 SCK,F1,SPI1 SCK,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,14,GP10,GPIO,UART1 CTS,F2,UART1 CTS,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,14,GP10,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,14,GP10,GPIO,PWM5 A,F4,PWM5 A,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,14,GP10,GPIO,SIO,F5,SIO,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,14,GP10,GPIO,PIO0,F6,PIO0,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,14,GP10,GPIO,PIO1,F7,PIO1,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,14,GP10,GPIO,PIO2,F8,PIO2,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,14,GP10,GPIO,USB VBUS DET,F10,USB VBUS DET,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2w,14,GP10,GPIO,UART1 TX,F11,UART1 TX,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
+pico2w,14,GP10,GPIO,SPI1 SCK,F1,SPI1 SCK,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,14,GP10,GPIO,UART1 CTS,F2,UART1 CTS,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,14,GP10,GPIO,I2C1 SDA,F3,I2C1 SDA,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,14,GP10,GPIO,PWM5 A,F4,PWM5 A,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,14,GP10,GPIO,SIO,F5,SIO,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,14,GP10,GPIO,PIO0,F6,PIO0,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,14,GP10,GPIO,PIO1,F7,PIO1,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,14,GP10,GPIO,PIO2,F8,PIO2,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,14,GP10,GPIO,USB VBUS DET,F10,USB VBUS DET,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2w,14,GP10,GPIO,UART1 TX,F11,UART1 TX,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
 pico2w,15,GP11,GPIO,SPI1 TX,F1,SPI1 TX,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
 pico2w,15,GP11,GPIO,UART1 RTS,F2,UART1 RTS,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
 pico2w,15,GP11,GPIO,I2C1 SCL,F3,I2C1 SCL,pico-header | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
@@ -1260,26 +1260,26 @@ pico2,11,GP8,GPIO,PIO1,F7,PIO1,pico2-physical | rp2350-input-limits | rp-pin-lis
 pico2,11,GP8,GPIO,PIO2,F8,PIO2,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
 pico2,11,GP8,GPIO,QMI CS1n,F9,QMI CS1n,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
 pico2,11,GP8,GPIO,USB VBUS EN,F10,USB VBUS EN,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,12,GP9,GPIO,SPI1 CSn,F1,SPI1 CSn,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,12,GP9,GPIO,UART1 RX,F2,UART1 RX,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,12,GP9,GPIO,I2C0 SCL,F3,I2C0 SCL,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,12,GP9,GPIO,PWM4 B,F4,PWM4 B,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,12,GP9,GPIO,SIO,F5,SIO,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,12,GP9,GPIO,PIO0,F6,PIO0,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,12,GP9,GPIO,PIO1,F7,PIO1,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,12,GP9,GPIO,PIO2,F8,PIO2,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,12,GP9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
+pico2,12,GP9,GPIO,SPI1 CSn,F1,SPI1 CSn,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,12,GP9,GPIO,UART1 RX,F2,UART1 RX,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,12,GP9,GPIO,I2C0 SCL,F3,I2C0 SCL,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,12,GP9,GPIO,PWM4 B,F4,PWM4 B,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,12,GP9,GPIO,SIO,F5,SIO,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,12,GP9,GPIO,PIO0,F6,PIO0,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,12,GP9,GPIO,PIO1,F7,PIO1,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,12,GP9,GPIO,PIO2,F8,PIO2,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,12,GP9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
 pico2,13,GND,GND,,,,pico2-physical,
-pico2,14,GP10,GPIO,SPI1 SCK,F1,SPI1 SCK,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,14,GP10,GPIO,UART1 CTS,F2,UART1 CTS,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,14,GP10,GPIO,I2C1 SDA,F3,I2C1 SDA,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,14,GP10,GPIO,PWM5 A,F4,PWM5 A,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,14,GP10,GPIO,SIO,F5,SIO,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,14,GP10,GPIO,PIO0,F6,PIO0,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,14,GP10,GPIO,PIO1,F7,PIO1,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,14,GP10,GPIO,PIO2,F8,PIO2,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,14,GP10,GPIO,USB VBUS DET,F10,USB VBUS DET,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
-pico2,14,GP10,GPIO,UART1 TX,F11,UART1 TX,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p18
+pico2,14,GP10,GPIO,SPI1 SCK,F1,SPI1 SCK,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,14,GP10,GPIO,UART1 CTS,F2,UART1 CTS,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,14,GP10,GPIO,I2C1 SDA,F3,I2C1 SDA,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,14,GP10,GPIO,PWM5 A,F4,PWM5 A,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,14,GP10,GPIO,SIO,F5,SIO,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,14,GP10,GPIO,PIO0,F6,PIO0,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,14,GP10,GPIO,PIO1,F7,PIO1,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,14,GP10,GPIO,PIO2,F8,PIO2,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,14,GP10,GPIO,USB VBUS DET,F10,USB VBUS DET,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
+pico2,14,GP10,GPIO,UART1 TX,F11,UART1 TX,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
 pico2,15,GP11,GPIO,SPI1 TX,F1,SPI1 TX,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
 pico2,15,GP11,GPIO,UART1 RTS,F2,UART1 RTS,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
 pico2,15,GP11,GPIO,I2C1 SCL,F3,I2C1 SCL,pico2-physical | rp2350-input-limits | rp-pin-list-p1333 | rp2350-e9,rp-bank0-p19
@@ -11695,25 +11695,25 @@ rp2350a,12,GPIO8,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp2
 rp2350a,12,GPIO8,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 rp2350a,12,GPIO8,GPIO,QMI CS1n,F9,QMI CS1n,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 rp2350a,12,GPIO8,GPIO,USB VBUS EN,F10,USB VBUS EN,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,13,GPIO9,GPIO,SPI1 CSn,F1,SPI1 CSn,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,13,GPIO9,GPIO,UART1 RX,F2,UART1 RX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,13,GPIO9,GPIO,I2C0 SCL,F3,I2C0 SCL,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,13,GPIO9,GPIO,PWM4 B,F4,PWM4 B,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,13,GPIO9,GPIO,SIO,F5,SIO,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,13,GPIO9,GPIO,PIO0,F6,PIO0,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,13,GPIO9,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,13,GPIO9,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,13,GPIO9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,SPI1 SCK,F1,SPI1 SCK,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,UART1 CTS,F2,UART1 CTS,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,I2C1 SDA,F3,I2C1 SDA,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,PWM5 A,F4,PWM5 A,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,SIO,F5,SIO,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,PIO0,F6,PIO0,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,USB VBUS DET,F10,USB VBUS DET,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350a,14,GPIO10,GPIO,UART1 TX,F11,UART1 TX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
+rp2350a,13,GPIO9,GPIO,SPI1 CSn,F1,SPI1 CSn,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,13,GPIO9,GPIO,UART1 RX,F2,UART1 RX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,13,GPIO9,GPIO,I2C0 SCL,F3,I2C0 SCL,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,13,GPIO9,GPIO,PWM4 B,F4,PWM4 B,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,13,GPIO9,GPIO,SIO,F5,SIO,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,13,GPIO9,GPIO,PIO0,F6,PIO0,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,13,GPIO9,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,13,GPIO9,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,13,GPIO9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,SPI1 SCK,F1,SPI1 SCK,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,UART1 CTS,F2,UART1 CTS,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,I2C1 SDA,F3,I2C1 SDA,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,PWM5 A,F4,PWM5 A,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,SIO,F5,SIO,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,PIO0,F6,PIO0,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,USB VBUS DET,F10,USB VBUS DET,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350a,14,GPIO10,GPIO,UART1 TX,F11,UART1 TX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 rp2350a,15,GPIO11,GPIO,SPI1 TX,F1,SPI1 TX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 rp2350a,15,GPIO11,GPIO,UART1 RTS,F2,UART1 RTS,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 rp2350a,15,GPIO11,GPIO,I2C1 SCL,F3,I2C1 SCL,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
@@ -12021,25 +12021,25 @@ rp2350b,6,GPIO8,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp23
 rp2350b,6,GPIO8,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 rp2350b,6,GPIO8,GPIO,QMI CS1n,F9,QMI CS1n,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 rp2350b,6,GPIO8,GPIO,USB VBUS EN,F10,USB VBUS EN,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,7,GPIO9,GPIO,SPI1 CSn,F1,SPI1 CSn,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,7,GPIO9,GPIO,UART1 RX,F2,UART1 RX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,7,GPIO9,GPIO,I2C0 SCL,F3,I2C0 SCL,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,7,GPIO9,GPIO,PWM4 B,F4,PWM4 B,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,7,GPIO9,GPIO,SIO,F5,SIO,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,7,GPIO9,GPIO,PIO0,F6,PIO0,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,7,GPIO9,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,7,GPIO9,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,7,GPIO9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,SPI1 SCK,F1,SPI1 SCK,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,UART1 CTS,F2,UART1 CTS,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,I2C1 SDA,F3,I2C1 SDA,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,PWM5 A,F4,PWM5 A,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,SIO,F5,SIO,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,PIO0,F6,PIO0,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,USB VBUS DET,F10,USB VBUS DET,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-rp2350b,8,GPIO10,GPIO,UART1 TX,F11,UART1 TX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
+rp2350b,7,GPIO9,GPIO,SPI1 CSn,F1,SPI1 CSn,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,7,GPIO9,GPIO,UART1 RX,F2,UART1 RX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,7,GPIO9,GPIO,I2C0 SCL,F3,I2C0 SCL,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,7,GPIO9,GPIO,PWM4 B,F4,PWM4 B,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,7,GPIO9,GPIO,SIO,F5,SIO,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,7,GPIO9,GPIO,PIO0,F6,PIO0,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,7,GPIO9,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,7,GPIO9,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,7,GPIO9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,SPI1 SCK,F1,SPI1 SCK,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,UART1 CTS,F2,UART1 CTS,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,I2C1 SDA,F3,I2C1 SDA,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,PWM5 A,F4,PWM5 A,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,SIO,F5,SIO,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,PIO0,F6,PIO0,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,PIO1,F7,PIO1,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,PIO2,F8,PIO2,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,USB VBUS DET,F10,USB VBUS DET,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,8,GPIO10,GPIO,UART1 TX,F11,UART1 TX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 rp2350b,9,GPIO11,GPIO,SPI1 TX,F1,SPI1 TX,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 rp2350b,9,GPIO11,GPIO,UART1 RTS,F2,UART1 RTS,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 rp2350b,9,GPIO11,GPIO,I2C1 SCL,F3,I2C1 SCL,rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
@@ -12288,26 +12288,26 @@ rp2350b,42,GPIO33,GPIO,PIO0,F6,PIO0,rp-pin-list-p1334 | rp2350-input-limits | rp
 rp2350b,42,GPIO33,GPIO,PIO1,F7,PIO1,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 rp2350b,42,GPIO33,GPIO,PIO2,F8,PIO2,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 rp2350b,42,GPIO33,GPIO,USB OVCUR DET,F10,USB OVCUR DET,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,SPI0 SCK,F1,SPI0 SCK,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,UART0 CTS,F2,UART0 CTS,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,I2C1 SDA,F3,I2C1 SDA,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,PWM9 A,F4,PWM9 A,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,SIO,F5,SIO,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,PIO0,F6,PIO0,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,PIO1,F7,PIO1,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,PIO2,F8,PIO2,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,USB VBUS DET,F10,USB VBUS DET,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,43,GPIO34,GPIO,UART0 TX,F11,UART0 TX,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,SPI0 TX,F1,SPI0 TX,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,UART0 RTS,F2,UART0 RTS,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,I2C1 SCL,F3,I2C1 SCL,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,PWM9 B,F4,PWM9 B,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,SIO,F5,SIO,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,PIO0,F6,PIO0,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,PIO1,F7,PIO1,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,PIO2,F8,PIO2,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,USB VBUS EN,F10,USB VBUS EN,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-rp2350b,44,GPIO35,GPIO,UART0 RX,F11,UART0 RX,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+rp2350b,43,GPIO34,GPIO,SPI0 SCK,F1,SPI0 SCK,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,43,GPIO34,GPIO,UART0 CTS,F2,UART0 CTS,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,43,GPIO34,GPIO,I2C1 SDA,F3,I2C1 SDA,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,43,GPIO34,GPIO,PWM9 A,F4,PWM9 A,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,43,GPIO34,GPIO,SIO,F5,SIO,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,43,GPIO34,GPIO,PIO0,F6,PIO0,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,43,GPIO34,GPIO,PIO1,F7,PIO1,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,43,GPIO34,GPIO,PIO2,F8,PIO2,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,43,GPIO34,GPIO,USB VBUS DET,F10,USB VBUS DET,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,43,GPIO34,GPIO,UART0 TX,F11,UART0 TX,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,SPI0 TX,F1,SPI0 TX,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,UART0 RTS,F2,UART0 RTS,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,I2C1 SCL,F3,I2C1 SCL,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,PWM9 B,F4,PWM9 B,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,SIO,F5,SIO,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,PIO0,F6,PIO0,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,PIO1,F7,PIO1,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,PIO2,F8,PIO2,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,USB VBUS EN,F10,USB VBUS EN,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
+rp2350b,44,GPIO35,GPIO,UART0 RX,F11,UART0 RX,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
 rp2350b,45,GPIO36,GPIO,SPI0 RX,F1,SPI0 RX,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
 rp2350b,45,GPIO36,GPIO,UART1 TX,F2,UART1 TX,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
 rp2350b,45,GPIO36,GPIO,I2C0 SDA,F3,I2C0 SDA,rp-pin-list-p1334 | rp2350-input-limits | rp2350-e9,rp-bank0-p20
@@ -30400,25 +30400,25 @@ xiao-rp2350,18,D14,GPIO,PIO0,F6,PIO0,xiao-rp2350-back | xiao-rp2350-headers | rp
 xiao-rp2350,18,D14,GPIO,PIO1,F7,PIO1,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 xiao-rp2350,18,D14,GPIO,PIO2,F8,PIO2,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 xiao-rp2350,18,D14,GPIO,USB VBUS DET,F10,USB VBUS DET,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-xiao-rp2350,19,D18,GPIO,SPI1 CSn,F1,SPI1 CSn,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,19,D18,GPIO,UART1 RX,F2,UART1 RX,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,19,D18,GPIO,I2C0 SCL,F3,I2C0 SCL,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,19,D18,GPIO,PWM4 B,F4,PWM4 B,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,19,D18,GPIO,SIO,F5,SIO,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,19,D18,GPIO,PIO0,F6,PIO0,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,19,D18,GPIO,PIO1,F7,PIO1,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,19,D18,GPIO,PIO2,F8,PIO2,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,19,D18,GPIO,USB OVCUR DET,F10,USB OVCUR DET,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,SPI1 SCK,F1,SPI1 SCK,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,UART1 CTS,F2,UART1 CTS,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,I2C1 SDA,F3,I2C1 SDA,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,PWM5 A,F4,PWM5 A,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,SIO,F5,SIO,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,PIO0,F6,PIO0,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,PIO1,F7,PIO1,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,PIO2,F8,PIO2,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,USB VBUS DET,F10,USB VBUS DET,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-xiao-rp2350,20,D17,GPIO,UART1 TX,F11,UART1 TX,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
+xiao-rp2350,19,D18,GPIO,SPI1 CSn,F1,SPI1 CSn,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,19,D18,GPIO,UART1 RX,F2,UART1 RX,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,19,D18,GPIO,I2C0 SCL,F3,I2C0 SCL,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,19,D18,GPIO,PWM4 B,F4,PWM4 B,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,19,D18,GPIO,SIO,F5,SIO,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,19,D18,GPIO,PIO0,F6,PIO0,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,19,D18,GPIO,PIO1,F7,PIO1,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,19,D18,GPIO,PIO2,F8,PIO2,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,19,D18,GPIO,USB OVCUR DET,F10,USB OVCUR DET,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,SPI1 SCK,F1,SPI1 SCK,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,UART1 CTS,F2,UART1 CTS,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,I2C1 SDA,F3,I2C1 SDA,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,PWM5 A,F4,PWM5 A,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,SIO,F5,SIO,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,PIO0,F6,PIO0,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,PIO1,F7,PIO1,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,PIO2,F8,PIO2,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,USB VBUS DET,F10,USB VBUS DET,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+xiao-rp2350,20,D17,GPIO,UART1 TX,F11,UART1 TX,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 xiao-rp2350,21,D16,GPIO,HSTX,F0,HSTX,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 xiao-rp2350,21,D16,GPIO,SPI1 RX,F1,SPI1 RX,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 xiao-rp2350,21,D16,GPIO,UART0 TX,F2,UART0 TX,xiao-rp2350-back | xiao-rp2350-headers | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
@@ -30601,25 +30601,25 @@ adafruit-feather-rp2350,22,D11,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | fea
 adafruit-feather-rp2350,22,D11,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350,22,D11,GPIO,USB VBUS EN,F10,USB VBUS EN,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350,22,D11,GPIO,UART1 RX,F11,UART1 RX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-adafruit-feather-rp2350,23,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,23,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,23,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,23,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,23,D10,GPIO,SIO,F5,SIO,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,23,D10,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,23,D10,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,23,D10,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,23,D10,GPIO,USB VBUS DET,F10,USB VBUS DET,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,23,D10,GPIO,UART1 TX,F11,UART1 TX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,24,D9,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,24,D9,GPIO,UART1 RX,F2,UART1 RX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,24,D9,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,24,D9,GPIO,PWM4 B,F4,PWM4 B,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,24,D9,GPIO,SIO,F5,SIO,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,24,D9,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,24,D9,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,24,D9,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,24,D9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
+adafruit-feather-rp2350,23,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,23,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,23,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,23,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,23,D10,GPIO,SIO,F5,SIO,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,23,D10,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,23,D10,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,23,D10,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,23,D10,GPIO,USB VBUS DET,F10,USB VBUS DET,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,23,D10,GPIO,UART1 TX,F11,UART1 TX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,24,D9,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,24,D9,GPIO,UART1 RX,F2,UART1 RX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,24,D9,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,24,D9,GPIO,PWM4 B,F4,PWM4 B,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,24,D9,GPIO,SIO,F5,SIO,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,24,D9,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,24,D9,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,24,D9,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,24,D9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350,25,D6,GPIO,SPI0 SCK,F1,SPI0 SCK,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 adafruit-feather-rp2350,25,D6,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 adafruit-feather-rp2350,25,D6,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
@@ -30686,16 +30686,16 @@ adafruit-feather-rp2350,31,SCL,GPIO,TRACEDATA1,F9,TRACEDATA1,feather-rp2350-conn
 adafruit-feather-rp2350,31,SCL,GPIO,USB OVCUR DET,F10,USB OVCUR DET,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 adafruit-feather-rp2350,31,SCL,GPIO,UART0 RX,F11,UART0 RX,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 adafruit-feather-rp2350,32,GND,GND,,,,feather-rp2350-connectors,
-adafruit-feather-rp2350,33,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,33,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,33,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,33,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,33,D10,GPIO,SIO,F5,SIO,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,33,D10,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,33,D10,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,33,D10,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,33,D10,GPIO,USB VBUS DET,F10,USB VBUS DET,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350,33,D10,GPIO,UART1 TX,F11,UART1 TX,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
+adafruit-feather-rp2350,33,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,33,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,33,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,33,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,33,D10,GPIO,SIO,F5,SIO,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,33,D10,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,33,D10,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,33,D10,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,33,D10,GPIO,USB VBUS DET,F10,USB VBUS DET,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350,33,D10,GPIO,UART1 TX,F11,UART1 TX,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350,34,D11,GPIO,SPI1 TX,F1,SPI1 TX,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350,34,D11,GPIO,UART1 RTS,F2,UART1 RTS,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350,34,D11,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
@@ -30988,25 +30988,25 @@ adafruit-feather-rp2350-psram,22,D11,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors
 adafruit-feather-rp2350-psram,22,D11,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350-psram,22,D11,GPIO,USB VBUS EN,F10,USB VBUS EN,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350-psram,22,D11,GPIO,UART1 RX,F11,UART1 RX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
-adafruit-feather-rp2350-psram,23,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,23,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,23,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,23,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,23,D10,GPIO,SIO,F5,SIO,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,23,D10,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,23,D10,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,23,D10,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,23,D10,GPIO,USB VBUS DET,F10,USB VBUS DET,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,23,D10,GPIO,UART1 TX,F11,UART1 TX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,24,D9,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,24,D9,GPIO,UART1 RX,F2,UART1 RX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,24,D9,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,24,D9,GPIO,PWM4 B,F4,PWM4 B,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,24,D9,GPIO,SIO,F5,SIO,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,24,D9,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,24,D9,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,24,D9,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,24,D9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
+adafruit-feather-rp2350-psram,23,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,23,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,23,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,23,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,23,D10,GPIO,SIO,F5,SIO,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,23,D10,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,23,D10,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,23,D10,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,23,D10,GPIO,USB VBUS DET,F10,USB VBUS DET,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,23,D10,GPIO,UART1 TX,F11,UART1 TX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,24,D9,GPIO,SPI1 CSn,F1,SPI1 CSn,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,24,D9,GPIO,UART1 RX,F2,UART1 RX,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,24,D9,GPIO,I2C0 SCL,F3,I2C0 SCL,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,24,D9,GPIO,PWM4 B,F4,PWM4 B,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,24,D9,GPIO,SIO,F5,SIO,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,24,D9,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,24,D9,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,24,D9,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,24,D9,GPIO,USB OVCUR DET,F10,USB OVCUR DET,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350-psram,25,D6,GPIO,SPI0 SCK,F1,SPI0 SCK,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 adafruit-feather-rp2350-psram,25,D6,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 adafruit-feather-rp2350-psram,25,D6,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | feather-rp2350-top | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
@@ -31073,16 +31073,16 @@ adafruit-feather-rp2350-psram,31,SCL,GPIO,TRACEDATA1,F9,TRACEDATA1,feather-rp235
 adafruit-feather-rp2350-psram,31,SCL,GPIO,USB OVCUR DET,F10,USB OVCUR DET,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 adafruit-feather-rp2350-psram,31,SCL,GPIO,UART0 RX,F11,UART0 RX,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
 adafruit-feather-rp2350-psram,32,GND,GND,,,,feather-rp2350-connectors,
-adafruit-feather-rp2350-psram,33,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,33,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,33,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,33,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,33,D10,GPIO,SIO,F5,SIO,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,33,D10,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,33,D10,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,33,D10,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,33,D10,GPIO,USB VBUS DET,F10,USB VBUS DET,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
-adafruit-feather-rp2350-psram,33,D10,GPIO,UART1 TX,F11,UART1 TX,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p18
+adafruit-feather-rp2350-psram,33,D10,GPIO,SPI1 SCK,F1,SPI1 SCK,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,33,D10,GPIO,UART1 CTS,F2,UART1 CTS,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,33,D10,GPIO,I2C1 SDA,F3,I2C1 SDA,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,33,D10,GPIO,PWM5 A,F4,PWM5 A,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,33,D10,GPIO,SIO,F5,SIO,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,33,D10,GPIO,PIO0,F6,PIO0,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,33,D10,GPIO,PIO1,F7,PIO1,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,33,D10,GPIO,PIO2,F8,PIO2,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,33,D10,GPIO,USB VBUS DET,F10,USB VBUS DET,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
+adafruit-feather-rp2350-psram,33,D10,GPIO,UART1 TX,F11,UART1 TX,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350-psram,34,D11,GPIO,SPI1 TX,F1,SPI1 TX,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350-psram,34,D11,GPIO,UART1 RTS,F2,UART1 RTS,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19
 adafruit-feather-rp2350-psram,34,D11,GPIO,I2C1 SCL,F3,I2C1 SCL,feather-rp2350-connectors | rp-pin-list-p1333 | rp2350-input-limits | rp2350-e9,rp-bank0-p19

@@ -72,10 +72,10 @@
     {
       "id": "rp2350",
       "title": "RP2350 Datasheet",
-      "revision": "Release 8 · 2026-10-01",
+      "revision": "Release 9 · 2026-11-19",
       "file": "rp2350.pdf",
       "url": "https://pip-assets.raspberrypi.com/categories/1214-rp2350/documents/RP-008373-DS-3-rp2350-datasheet.pdf",
-      "sha256": "a638d6780da919162660691bfa02c6dcf7c2a0b6e9f18e2d7519c80b664a2e39"
+      "sha256": "b048edd5bed92643912697e04c70f3e482c9b7db88375863d21faf1cae09c537"
     },
     {
       "id": "pico2w",
