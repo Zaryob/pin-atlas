@@ -2,23 +2,21 @@
 {% assign labels = site.data.atlas_copy.atlas %}
 {% assign board_index = '/boards/' %}{% if page.lang == 'tr' %}{% assign board_index = '/tr/boards/' %}{% endif %}
 <div class="shell">
-<header class="topbar">
-  <div class="topbar-left">
-    <button id="menu-button" class="button primary board-picker-btn" aria-haspopup="dialog" aria-label='{{ labels["chooseBoard"][locale] | escape }}' data-i18n-aria-label="chooseBoard" disabled>
+<header class="console-topbar">
+    <button id="menu-button" class="console-topbar__primary" aria-haspopup="dialog" aria-label='{{ labels["chooseBoard"][locale] | escape }}' data-i18n-aria-label="chooseBoard" disabled>
       <span data-icon="grid"></span>
       <span data-i18n="boardLibrary">{{ labels["boardLibrary"][locale] | escape }}</span>
-      <span class="count" id="library-count" hidden></span>
+      <span class="console-topbar__count" id="library-count" hidden></span>
     </button>
-    <div class="breadcrumbs">
-      <a href="#home" id="home-breadcrumb-link" class="home-crumb" aria-label='{{ labels["home"][locale] | escape }}' data-i18n-aria-label="home"><span data-icon="home"></span><span data-i18n="home">{{ labels["home"][locale] | escape }}</span></a>
-      <span class="crumb-sep" id="crumb-sep-1" hidden>/</span>
+    <div class="console-topbar__crumbs">
+      <a href="#home" id="home-breadcrumb-link" class="console-topbar__home" aria-label='{{ labels["home"][locale] | escape }}' data-i18n-aria-label="home"><span data-icon="home"></span><span data-i18n="home">{{ labels["home"][locale] | escape }}</span></a>
+      <span class="console-topbar__sep" id="crumb-sep-1" hidden>/</span>
       <span id="board-family" hidden>Raspberry Pi</span>
-      <span class="crumb-sep" id="crumb-sep-2" hidden>/</span>
+      <span class="console-topbar__sep" id="crumb-sep-2" hidden>/</span>
       <strong id="crumb" hidden>Raspberry Pi Pico 2 W</strong>
     </div>
-  </div>
-  <div class="topbar-right">
-    <button id="help-button" class="button secondary help-btn" aria-label='{{ labels["help"][locale] | escape }}' data-i18n-aria-label="help"><span data-icon="book"></span><span data-i18n="help">{{ labels["help"][locale] | escape }}</span></button>
+  <div class="console-topbar__links">
+    <button id="help-button" class="console-topbar__link" aria-label='{{ labels["help"][locale] | escape }}' data-i18n-aria-label="help"><span data-icon="book"></span><span data-i18n="help">{{ labels["help"][locale] | escape }}</span></button>
   </div>
 </header>
 <main id="main" aria-busy="true">
