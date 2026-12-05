@@ -98,17 +98,6 @@
       </div>
     </div>
 
-    <!-- FEATURED BOARDS -->
-    <section class="home-section" id="featured-section">
-      <div class="home-section-header">
-        <div>
-          <h2 class="home-section-title"><span data-i18n="featuredBoards">{{ labels["featuredBoards"][locale] | escape }}</span></h2>
-          <p class="home-section-desc" data-i18n="featuredBoardsDesc">{{ labels["featuredBoardsDesc"][locale] | escape }}</p>
-        </div>
-      </div>
-      <div class="featured-grid" id="featured-grid"></div>
-    </section>
-
     <!-- MODEL CATALOG -->
     <section class="home-section" id="catalog-section">
       <div class="home-section-header">
@@ -118,42 +107,9 @@
           <p class="home-section-desc"><a id="static-index-link" href="{{ board_index | relative_url }}"><span data-i18n="staticIndexLink">{{ labels["staticIndexLink"][locale] | escape }}</span> →</a></p>
         </div>
       </div>
-        <div id="home-catalog-types" class="catalog-types" role="group" aria-label='{{ labels["catalogTypeLabel"][locale] | escape }}' data-i18n-aria-label="catalogTypeLabel"></div>
-        <div class="home-filter-chips" id="home-filter-chips" role="group" aria-label='{{ labels["filterFamilies"][locale] | escape }}' data-i18n-aria-label="filterFamilies"></div>
+        <div class="catalog-filter-row"><div id="home-catalog-types" class="catalog-types" role="group" aria-label='{{ labels["catalogTypeLabel"][locale] | escape }}' data-i18n-aria-label="catalogTypeLabel"></div><label class="catalog-platform-field"><span data-i18n="catalogPlatformLabel">{{ labels["catalogPlatformLabel"][locale] | escape }}</span> <select id="home-platform"></select></label></div>
       <div class="catalog-status-row"><p id="home-search-status" class="home-search-status" role="status" aria-live="polite" aria-atomic="true"></p><button type="button" id="home-reset-catalog" class="catalog-reset" data-i18n="catalogReset" hidden>{{ labels["catalogReset"][locale] | escape }}</button></div>
       <div id="home-catalog-container"></div>
-    </section>
-
-    <!-- WHY PIN ATLAS / FEATURES -->
-    <section class="home-section home-features-section">
-      <div class="home-section-header">
-        <div>
-          <h2 class="home-section-title"><span data-i18n="whyPinAtlas">{{ labels["whyPinAtlas"][locale] | escape }}</span></h2>
-          <p class="home-section-desc" data-i18n="whyPinAtlasDesc">{{ labels["whyPinAtlasDesc"][locale] | escape }}</p>
-        </div>
-      </div>
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon"><span data-icon="shield"></span></div>
-          <h3 data-i18n="featureVerifiedTitle">{{ labels["featureVerifiedTitle"][locale] | escape }}</h3>
-          <p data-i18n="featureVerifiedDesc">{{ labels["featureVerifiedDesc"][locale] | escape }}</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon"><span data-icon="chip"></span></div>
-          <h3 data-i18n="featureBridgeTitle">{{ labels["featureBridgeTitle"][locale] | escape }}</h3>
-          <p data-i18n="featureBridgeDesc">{{ labels["featureBridgeDesc"][locale] | escape }}</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon"><span data-icon="bookmark"></span></div>
-          <h3 data-i18n="featurePlannerTitle">{{ labels["featurePlannerTitle"][locale] | escape }}</h3>
-          <p data-i18n="featurePlannerDesc">{{ labels["featurePlannerDesc"][locale] | escape }}</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon"><span data-icon="globe"></span></div>
-          <h3 data-i18n="featureClientTitle">{{ labels["featureClientTitle"][locale] | escape }}</h3>
-          <p data-i18n="featureClientDesc">{{ labels["featureClientDesc"][locale] | escape }}</p>
-        </div>
-      </div>
     </section>
 
   </section>
@@ -226,7 +182,7 @@
 <dialog id="details-dialog" tabindex="-1" aria-label='{{ labels["pinAndPlan"][locale] | escape }}' data-i18n-aria-label="pinAndPlan"></dialog>
 <section id="print-plan"></section>
 <dialog id="library-dialog" aria-labelledby="library-title"><div class="modal-header"><div><h2 id="library-title"><span data-i18n="boardLibrary">{{ labels["boardLibrary"][locale] | escape }}</span></h2></div><button class="icon-button" data-close aria-label='{{ labels["closeLibrary"][locale] | escape }}' data-i18n-aria-label="closeLibrary"><span data-icon="close"></span></button></div><label class="catalog-search"><span data-icon="search"></span><span class="scope-prefix" aria-hidden="true" data-i18n="scopeBoards">{{ labels["scopeBoards"][locale] | escape }}</span><input type="search" id="catalog-search" placeholder='{{ labels["catalogPlaceholder"][locale] | escape }}' data-i18n-placeholder="catalogPlaceholder" aria-label='{{ labels["catalogSearch"][locale] | escape }}' data-i18n-aria-label="catalogSearch" aria-describedby="catalog-search-scope"></label><p id="catalog-search-scope" class="sr-only" data-i18n="scopeBoardsCaption">{{ labels["scopeBoardsCaption"][locale] | escape }}</p><div id="library-types" class="catalog-types" role="group" aria-label='{{ labels["catalogTypeLabel"][locale] | escape }}' data-i18n-aria-label="catalogTypeLabel"></div><div class="library-filter-row"><label for="library-platform" data-i18n="catalogPlatformLabel">{{ labels["catalogPlatformLabel"][locale] | escape }}</label><select id="library-platform"></select><span id="library-result-count" role="status" aria-live="polite"></span></div><div id="catalog-grid"></div><p class="catalog-note" data-i18n="catalogScope">{{ labels["catalogScope"][locale] | escape }}</p></dialog>
-<dialog id="help-dialog" aria-labelledby="help-title"><div class="modal-header"><h2 id="help-title"><span data-i18n="helpTitle">{{ labels["helpTitle"][locale] | escape }}</span></h2><button class="icon-button" data-close aria-label='{{ labels["closeHelp"][locale] | escape }}' data-i18n-aria-label="closeHelp"><span data-icon="close"></span></button></div><ol class="help-steps"><li><strong><span data-i18n="helpChoose">{{ labels["helpChoose"][locale] | escape }}</span></strong> <span data-i18n="helpChooseDetail">{{ labels["helpChooseDetail"][locale] | escape }}</span></li><li><strong><span data-i18n="helpFind">{{ labels["helpFind"][locale] | escape }}</span></strong> <span data-i18n="helpFindDetail">{{ labels["helpFindDetail"][locale] | escape }}</span> <kbd>/</kbd> <span data-i18n="helpShortcut">{{ labels["helpShortcut"][locale] | escape }}</span></li><li><strong><span data-i18n="helpPlan">{{ labels["helpPlan"][locale] | escape }}</span></strong> <span data-i18n="helpPlanDetail">{{ labels["helpPlanDetail"][locale] | escape }}</span></li><li><strong><span data-i18n="helpShare">{{ labels["helpShare"][locale] | escape }}</span></strong> <span data-i18n="helpShareDetail">{{ labels["helpShareDetail"][locale] | escape }}</span></li></ol><p><span data-i18n="helpStorage">{{ labels["helpStorage"][locale] | escape }}</span></p><div class="help-sources"><span data-i18n="manufacturerDocs">{{ labels["manufacturerDocs"][locale] | escape }}</span> <a href="https://datasheets.raspberrypi.com/picow/pico-2-w-datasheet.pdf" target="_blank" rel="noopener"><span data-i18n="picoDatasheet">{{ labels["picoDatasheet"][locale] | escape }}</span></a> · <a href="https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf" target="_blank" rel="noopener"><span data-i18n="rpDatasheet">{{ labels["rpDatasheet"][locale] | escape }}</span></a> · <a href="https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf" target="_blank" rel="noopener"><span data-i18n="piSchematic">{{ labels["piSchematic"][locale] | escape }}</span></a> · <a href="https://github.com/Zaryob/pin-atlas/blob/main/docs/VERIFICATION.md" data-verification-link target="_blank" rel="noopener"><span data-i18n="verification">{{ labels["verification"][locale] | escape }}</span></a></div></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"><div class="modal-header"><h2 id="help-title"><span data-i18n="helpTitle">{{ labels["helpTitle"][locale] | escape }}</span></h2><button class="icon-button" data-close aria-label='{{ labels["closeHelp"][locale] | escape }}' data-i18n-aria-label="closeHelp"><span data-icon="close"></span></button></div><ol class="help-steps"><li><strong><span data-i18n="helpChoose">{{ labels["helpChoose"][locale] | escape }}</span></strong> <span data-i18n="helpChooseDetail">{{ labels["helpChooseDetail"][locale] | escape }}</span></li><li><strong><span data-i18n="helpFind">{{ labels["helpFind"][locale] | escape }}</span></strong> <span data-i18n="helpFindDetail">{{ labels["helpFindDetail"][locale] | escape }}</span> <kbd>/</kbd> <span data-i18n="helpShortcut">{{ labels["helpShortcut"][locale] | escape }}</span></li><li><strong><span data-i18n="helpPlan">{{ labels["helpPlan"][locale] | escape }}</span></strong> <span data-i18n="helpPlanDetail">{{ labels["helpPlanDetail"][locale] | escape }}</span></li><li><strong><span data-i18n="helpShare">{{ labels["helpShare"][locale] | escape }}</span></strong> <span data-i18n="helpShareDetail">{{ labels["helpShareDetail"][locale] | escape }}</span></li></ol><p><span data-i18n="helpStorage">{{ labels["helpStorage"][locale] | escape }}</span></p><div class="help-sources"><span data-i18n="manufacturerDocs">{{ labels["manufacturerDocs"][locale] | escape }}</span> <a href="https://datasheets.raspberrypi.com/picow/pico-2-w-datasheet.pdf" target="_blank" rel="noopener"><span data-i18n="picoDatasheet">{{ labels["picoDatasheet"][locale] | escape }}</span></a> · <a href="https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf" target="_blank" rel="noopener"><span data-i18n="rpDatasheet">{{ labels["rpDatasheet"][locale] | escape }}</span></a> · <a href="https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf" target="_blank" rel="noopener"><span data-i18n="piSchematic">{{ labels["piSchematic"][locale] | escape }}</span></a> · <a href="https://github.com/Zaryob/pin-atlas/blob/main/docs/VERIFICATION.md" data-verification-link target="_blank" rel="noopener"><span data-i18n="verification">{{ labels["verification"][locale] | escape }}</span></a></div><section class="help-why home-features-section"><h3><span data-i18n="whyPinAtlas">{{ labels["whyPinAtlas"][locale] | escape }}</span></h3><p class="help-why-desc" data-i18n="whyPinAtlasDesc">{{ labels["whyPinAtlasDesc"][locale] | escape }}</p><dl><div><dt data-i18n="featureVerifiedTitle">{{ labels["featureVerifiedTitle"][locale] | escape }}</dt><dd data-i18n="featureVerifiedDesc">{{ labels["featureVerifiedDesc"][locale] | escape }}</dd></div><div><dt data-i18n="featureBridgeTitle">{{ labels["featureBridgeTitle"][locale] | escape }}</dt><dd data-i18n="featureBridgeDesc">{{ labels["featureBridgeDesc"][locale] | escape }}</dd></div><div><dt data-i18n="featurePlannerTitle">{{ labels["featurePlannerTitle"][locale] | escape }}</dt><dd data-i18n="featurePlannerDesc">{{ labels["featurePlannerDesc"][locale] | escape }}</dd></div><div><dt data-i18n="featureClientTitle">{{ labels["featureClientTitle"][locale] | escape }}</dt><dd data-i18n="featureClientDesc">{{ labels["featureClientDesc"][locale] | escape }}</dd></div></dl></section></dialog>
 <dialog id="share-dialog" aria-labelledby="share-title"><div class="modal-header"><h2 id="share-title"><span data-i18n="shareTitle">{{ labels["shareTitle"][locale] | escape }}</span></h2><button class="icon-button" data-close aria-label='{{ labels["closeShare"][locale] | escape }}' data-i18n-aria-label="closeShare"><span data-icon="close"></span></button></div><p><span data-i18n="shareDescription">{{ labels["shareDescription"][locale] | escape }}</span></p><input id="share-url" readonly aria-label='{{ labels["shareLink"][locale] | escape }}' data-i18n-aria-label="shareLink"><button id="copy-share" class="button primary"><span data-i18n="copyLink">{{ labels["copyLink"][locale] | escape }}</span></button></dialog>
 <dialog id="incoming-plan-dialog" aria-labelledby="incoming-plan-title" aria-describedby="incoming-plan-message incoming-plan-revision">
   <div class="modal-header"><h2 id="incoming-plan-title" data-i18n="incomingPlan">{{ labels["incomingPlan"][locale] | escape }}</h2><button class="icon-button" data-close aria-label='{{ labels["closePreview"][locale] | escape }}' data-i18n-aria-label="closePreview"><span data-icon="close"></span></button></div>

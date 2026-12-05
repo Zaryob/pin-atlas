@@ -1,7 +1,7 @@
 import { buildLayouts, resolveProfile, resolveLinkTarget } from './layouts.mjs';
 import { compatibleModels, filterCompatibleModels } from './compatibility.mjs';
 import { connectorGroupsFor } from './connectors.mjs';
-import { boardFamilies, homeFilterChips, featuredCards, catalogTypes, buildCatalog, filterCatalog } from './catalog.mjs';
+import { boardFamilies, homeFilterChips, catalogTypes, buildCatalog, filterCatalog } from './catalog.mjs';
 import { options, physicalLabel, planReference, samePlan, validatePlan } from './plans.mjs';
 import { availablePeripherals, assemblePeripheral,peripheralSignal } from './peripherals.mjs';
 import {pinAssignment,assignmentMessage} from './pin-assignments.mjs';
@@ -1186,7 +1186,6 @@ function renderHome() {
   $('#static-index-link').href = new URL(`${document.documentElement.lang==='tr'?'tr/':''}boards/`, appBase).href;
   renderHomeStats();
   renderHomeFilterChips();
-  renderHomeFeatured();
   renderHomeCatalog();
   hydrateIcons($('#home-view'));
 }
@@ -1205,28 +1204,10 @@ function renderHomeStats() {
 }
 
 function renderHomeFilterChips() {
-  const container = $('#home-filter-chips');
-  if (!container) return;
-  if (!container.children.length) container.innerHTML = homeFilterChips.map(chip =>
-    `<button type="button" class="home-chip" data-home-filter="${esc(chip.id)}"></button>`).join('');
-  for (const button of container.children) {
-    const chip = homeFilterChips.find(item => item.id === button.dataset.homeFilter);
-    const active = homeActiveFilter === chip.id;
-    button.textContent = t(chip.labelKey);
-    button.classList.toggle('active', active);
-    button.setAttribute('aria-pressed', String(active));
-  }
-}
-
-function renderHomeFeatured() {
-  $('#featured-grid').innerHTML = featuredCards(layouts, t).map(item => `
-    <div class="featured-card" data-layout="${esc(item.layoutId)}" data-profile="${esc(item.profileId)}" role="button" tabindex="0" aria-label="${esc(item.name)}">
-      <div class="featured-card-top"><span class="featured-badge">${esc(item.family)}</span><span class="tiny-dot" aria-hidden="true"></span></div>
-      <h3 class="featured-title">${esc(item.name)}</h3>
-      <p class="featured-desc">${esc(item.description)}</p>
-      <div class="featured-footer"><span class="featured-specs">${esc(item.specs)}</span><span class="featured-action">${esc(t('featuredOpen'))}</span></div>
-    </div>
-  `).join('');
+  const select = $('#home-platform');
+  if (!select) return;
+  select.innerHTML = homeFilterChips.map(item => `<option value="${item.id}">${esc(t(item.labelKey))}</option>`).join('');
+  select.value = homeActiveFilter;
 }
 
 function renderHomeCatalog() {
@@ -1641,25 +1622,9 @@ $('#home-search')?.addEventListener('input', e => {
   homeSearchQuery = e.target.value.toLowerCase().trim();
   renderHomeCatalog();
 });
-$('#home-filter-chips')?.addEventListener('click', e => {
-  const btn = e.target.closest('[data-home-filter]');
-  if (!btn) return;
-  homeActiveFilter = btn.dataset.homeFilter;
-  renderHomeFilterChips();
+$('#home-platform')?.addEventListener('change', e => {
+  homeActiveFilter = e.target.value;
   renderHomeCatalog();
-});
-$('#featured-grid')?.addEventListener('click', e => {
-  const card = e.target.closest('[data-layout]');
-  if (card) openLayout(card.dataset.layout, card.dataset.profile);
-});
-$('#featured-grid')?.addEventListener('keydown', e => {
-  if (['Enter', ' '].includes(e.key)) {
-    const card = e.target.closest('[data-layout]');
-    if (card) {
-      e.preventDefault();
-      openLayout(card.dataset.layout, card.dataset.profile);
-    }
-  }
 });
 $('#home-catalog-container')?.addEventListener('click', e => {
   const card = e.target.closest('[data-layout]');

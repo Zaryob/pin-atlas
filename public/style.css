@@ -1674,3 +1674,25 @@
     margin-bottom: var(--keyboard-inset); height: min(88dvh, 820px, calc(100dvh - var(--keyboard-inset) - 8px)); max-height: calc(100dvh - var(--keyboard-inset) - 8px); }
   html.keyboard-open .mobile-workbar { display: none; }
 }
+
+/* Home: the type tabs and the platform choice share one row. */
+.catalog-filter-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin: 0 0 12px; }
+.catalog-filter-row .catalog-types, .catalog-filter-row #home-catalog-types { margin: 0; }
+.catalog-platform-field { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: var(--text-xs); }
+.catalog-platform-field select { min-height: 38px; max-width: 100%; }
+@media (max-width: 760px) {
+  .catalog-platform-field { width: 100%; }
+  .catalog-platform-field select { flex: 1; min-height: 44px; }
+}
+/* Help dialog: what the atlas is, below how to use it. */
+.help-why { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+.help-why h3 { margin: 0 0 6px; font-size: var(--text-base); }
+.help-why-desc { margin: 0 0 12px; color: var(--muted); font-size: var(--text-xs); }
+.help-why dl { display: grid; gap: 10px; margin: 0; }
+.help-why dt { color: var(--accent); font-size: var(--text-sm); font-weight: 600; }
+.help-why dd { margin: 2px 0 0; color: var(--muted); font-size: var(--text-xs); line-height: 1.55; }
+/* Static board pages: links to each section, above the pin table. */
+.static-on-page { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 18px 0 8px; font-size: var(--text-xs); }
+.static-on-page a { display: inline-flex; align-items: center; min-height: 36px; padding: 5px 10px; border: 1px solid var(--line); color: var(--muted); text-decoration: none; }
+.static-on-page a:hover { border-color: var(--accent); color: var(--accent); }
+@media (pointer: coarse) { .static-on-page a { min-height: 44px; } }
