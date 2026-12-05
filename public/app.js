@@ -1010,6 +1010,7 @@ function renderPlan() {
 function renderPeripheral() {
  const buses=availablePeripherals(board);
  $('#peripheral-builder').hidden=!buses.length;
+ $('#pi4-i2c-example').hidden=board.id!=='raspberry-pi-4';
  $('#peripheral-bus').innerHTML=buses.map(bus=>`<option value="${esc(bus.id)}">${esc(bus.id)}${bus.mode?' · '+esc(t('spiControllerSingle')):''} · ${bus.roles.join(' / ')}</option>`).join('');
  renderPeripheralPins();
 }

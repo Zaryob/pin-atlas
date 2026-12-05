@@ -1505,7 +1505,7 @@
 /* Phones already carry the pin and plan count in the bottom work bar and the board in the title, and the
    first pin must stay above that bar, so the separate line starts above phone width. */
 @media (max-width: 640px) { .work-context { display: none !important; } }
-/* Planner tools: Share first, then the plan, then labelled output and advanced groups that stay open. */
+/* The peripheral builder precedes the plan. Output and advanced groups follow it. */
 .plan-toolbar { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; margin: 12px 0 4px; }
 .plan-toolbar .plan-share { flex: 1 1 12rem; min-height: 44px; }
 .plan-toolbar #plan-layout-toggle { margin: 0; }

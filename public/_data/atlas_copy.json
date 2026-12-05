@@ -78,6 +78,7 @@
     "outputPrint": ["Print / Save PDF", "Yazdır / PDF kaydet"],
     "import": ["Import", "İçe aktar"],
     "peripheralAdd": ["Add a peripheral", "Çevrebirim ekle"],
+    "pi4I2cExample": ["Raspberry Pi 4 example: Select I2C1, pin 05 (GPIO3) for SCL and pin 03 (GPIO2) for SDA. Add the connection, then select Download JSON to save the pin plan.", "Raspberry Pi 4 örneği: I2C1’i, SCL için 05 numaralı pini (GPIO3) ve SDA için 03 numaralı pini (GPIO2) seçin. Bağlantıyı ekleyip JSON indir ile pin planını kaydedin."],
     "peripheralBus": ["Peripheral", "Çevrebirim"],
     "peripheralSave": ["Add connection to plan", "Bağlantıyı plana ekle"],
     "toolGroupAdvanced": ["advanced", "gelişmiş"],

@@ -359,6 +359,28 @@ test('guided peripheral connections save exact bus signals and survive refresh',
  await expect(page.locator('#plan-list')).toContainText('I2C0 SCL');
 });
 
+test('the Turkish Raspberry Pi 4 I2C example builds and exports both pins',async({page})=>{
+ await page.goto('./tr/?lang=tr#board=raspberry-pi-40&profile=raspberry-pi-4');
+ await expect(page.locator('#app-status')).toBeHidden();
+ await openPlan(page);
+ const builder=page.locator('#peripheral-builder');
+ const output=page.locator('[data-tool-group="output"]');
+ expect(await builder.evaluate((element,id)=>Boolean(element.compareDocumentPosition(document.getElementById(id)) & Node.DOCUMENT_POSITION_FOLLOWING),'export-button')).toBe(true);
+ await builder.locator('summary').click();
+ await expect(page.locator('#pi4-i2c-example')).toContainText('Raspberry Pi 4 örneği');
+ await page.locator('#peripheral-bus').selectOption('I2C1');
+ await page.locator('[data-peripheral-role="SCL"]').selectOption(JSON.stringify([5,'I2C1 SCL']));
+ await page.locator('[data-peripheral-role="SDA"]').selectOption(JSON.stringify([3,'I2C1 SDA']));
+ await page.locator('#peripheral-form button[type="submit"]').click();
+ await expect(page.locator('#plan-list')).toContainText('I2C1 SCL');
+ await expect(page.locator('#plan-list')).toContainText('I2C1 SDA');
+ const download=page.waitForEvent('download');
+ await output.locator('#export-button').click();
+ const plan=JSON.parse(readFileSync(await (await download).path(),'utf8'));
+ expect(plan.board).toBe('raspberry-pi-4');
+ expect(plan.pins.map(pin=>[pin.physical,pin.function])).toEqual([['03','I2C1 SDA'],['05','I2C1 SCL']]);
+});
+
 test('Feather analog header highlights the verified RP2040 package pad',async({page})=>{
  await ready(page,'#board=adafruit-feather-rp2040');
  await page.locator('#diagram [data-pin="5"]').click();

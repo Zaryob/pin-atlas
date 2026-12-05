@@ -245,6 +245,7 @@
     "remapConflict": ["Seçili pinlerin {field} yönlendirme koşulları çelişiyor ({pin} dahil). Aynı yönlendirme ayarında çalışan pinleri seçin.", "Selected pins require incompatible {field} settings (including {pin}). Choose pins that support the same routing setting."],
     "savedPlanConflict": ["Kayıtlı planınız korundu; çakışan seçimleri düzeltin: {error}", "Your saved plan is preserved; resolve these conflicting choices: {error}"],
     "peripheralAdd": ["Çevrebirim ekle", "Add a peripheral"],
+    "pi4I2cExample": ["Raspberry Pi 4 örneği: I2C1’i, SCL için 05 numaralı pini (GPIO3) ve SDA için 03 numaralı pini (GPIO2) seçin. Bağlantıyı ekleyip JSON indir ile pin planını kaydedin.", "Raspberry Pi 4 example: Select I2C1, pin 05 (GPIO3) for SCL and pin 03 (GPIO2) for SDA. Add the connection, then select Download JSON to save the pin plan."],
     "peripheralBus": ["Çevrebirim", "Peripheral"],
     "peripheralChoosePin": ["Pin seçin…", "Choose a pin…"],
     "peripheralChoosePins": ["Her sinyal için bu çevrebirime ait bir pin seçin.", "Choose a pin from this peripheral for every signal."],
