@@ -540,7 +540,7 @@ function renderWorkContext() {
  if (!node || !board?.pins) return;
  const pin = pinByNumber(selected), count = Object.keys(assignments).length;
  const part = (key, value) => `<span><span class="ctx-key">${esc(t(key))}:</span> <b>${esc(value)}</b></span>`;
- node.innerHTML = part('ctxBoard', board.name) + (pin ? part('ctxPin', `${physicalLabel(pin)} ${pin.name}`) : '') +
+ node.innerHTML = (pin ? part('ctxPin', `${physicalLabel(pin)} ${pin.name}`) : '') +
   part('ctxPlan', count ? t(count === 1 ? 'ctxPlanOne' : 'ctxPlanCount', { count }) : t('ctxPlanEmpty'));
  node.hidden = false;
 }

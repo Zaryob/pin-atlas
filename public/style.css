@@ -1734,3 +1734,27 @@
 #home-catalog-container .catalog-related .catalog-package-btn, #home-catalog-container .catalog-related summary { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 #home-catalog-container .catalog-related .catalog-package-btn:hover { color: var(--group); }
 @media (max-width: 640px) { #home-catalog-container .catalog-model-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Workspace heading: kind above the title, then one line of facts (reference, GPIO count, I/O
+   voltage) instead of three stacked rows; the bars between the title and the map are shorter. */
+.page-heading .board-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; margin: 8px 0 0; color: var(--muted); font-size: var(--text-sm); }
+.page-heading .board-meta .board-reference { margin: 0; }
+.page-heading .board-meta .specs { display: inline-flex; flex-wrap: wrap; align-items: center; margin: 0; font-size: inherit; }
+.page-heading .board-meta .board-reference:not(:empty) + .specs::before { content: "·"; margin: 0 10px; color: var(--muted); }
+.page-heading .board-meta .specs > span { padding-inline: 0 14px; border: 0; }
+.page-heading .board-meta #hardware-kind-slot:empty { display: none; }
+.work-context { margin: 14px 0 12px; padding: 5px 12px; }
+.compatibility-index { margin-bottom: 14px; }
+.compatibility-index > summary { min-height: 46px; padding-block: 6px; }
+.workspace .panel-heading { min-height: 0; padding-block: 10px; }
+.workspace .search-tools { padding-block: 8px; }
+@media (max-width: 640px) {
+  .page-heading .board-meta { display: flex; font-size: var(--text-xs); }
+  .page-heading .board-meta .board-reference { display: inline; }
+  .page-heading .board-meta .specs > span { white-space: nowrap; }
+}
+
+/* Static pages share the atlas bar; their content starts at the same distance under it. */
+.pin-atlas-site.static-page .console-topbar__crumbs > a:not(.console-topbar__home) { color: var(--muted); text-decoration: none; }
+.pin-atlas-site.static-page .console-topbar__crumbs > a:not(.console-topbar__home):hover { color: var(--accent); }
+.pin-atlas-site.static-page .static-main { padding-top: 28px; }

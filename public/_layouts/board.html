@@ -39,6 +39,13 @@
 <body class="pin-atlas-site static-page">
   {% include console-header.html %}
   <a class="skip" href="#main">{% if page.lang == 'tr' %}İçeriğe geç{% else %}Skip to content{% endif %}</a>
+  {% comment %}The atlas's own bar, so a plain page and the interactive one start the same way.{% endcomment %}
+  {% assign bar_home = '/' %}{% if page.lang == 'tr' %}{% assign bar_home = '/tr/' %}{% endif %}
+  {% assign bar_count = site.pages | where: 'layout', 'board' | where: 'lang', page.lang | size | minus: 1 %}
+  <header class="console-topbar">
+    <a class="console-topbar__primary" href="{{ bar_home | relative_url }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>{% if page.lang == 'tr' %}Kart kütüphanesi{% else %}Board library{% endif %}</span><span class="console-topbar__count">{{ bar_count }}</span></a>
+    <nav class="console-topbar__crumbs" aria-label="{% if page.lang == 'tr' %}Konum{% else %}Location{% endif %}"><a class="console-topbar__home" href="{{ bar_home | relative_url }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>{% if page.lang == 'tr' %}Ana sayfa{% else %}Home{% endif %}</span></a>{% if page.crumb_parent %}<span class="console-topbar__sep" aria-hidden="true">/</span><a href="{{ page.crumb_parent_path | prepend: '/' | relative_url }}">{{ page.crumb_parent | escape }}</a>{% endif %}<span class="console-topbar__sep" aria-hidden="true">/</span><strong aria-current="page">{{ page.crumb_last | escape }}</strong></nav>
+  </header>
 {{ content }}
 {% include site-footer.html %}
 </body>

@@ -47,11 +47,11 @@ function frontMatter(fields) {
 }
 const jsonLd = data => JSON.stringify(data).replace(/</g,'\\u003c');
 
-function page({site,language,path,title,description,body,structured,alternates,type}) {
+function page({site,language,path,title,description,body,structured,alternates,type,crumbs}) {
   const absolute = relative => site+relative;
   return frontMatter({layout:'board',lang:language,title,description,canonical:absolute(path),og_type:type,
     alternate_en:absolute(alternates.en),alternate_tr:absolute(alternates.tr),json_ld:jsonLd(structured),
-    render_with_liquid:false,generated_by:'scripts/static-pages.mjs'})+body+'\n';
+    render_with_liquid:false,generated_by:'scripts/static-pages.mjs',...crumbs})+body+'\n';
 }
 
 
@@ -184,9 +184,8 @@ ${researchKeys.length ? `<h3>${esc(t('researchSources',{count:researchKeys.lengt
   ].filter(Boolean).map(([id,label]) => `<a href="#${id}">${esc(label)}</a>`).join('')}</nav>`;
   const other = language === 'tr' ? 'en' : 'tr';
   const body = `<main id="main" class="static-main" lang="${language}">
-<nav class="static-crumbs" aria-label="${esc(t('staticBreadcrumb'))}"><a href="${prefix}">Pin Atlas</a><span aria-hidden="true">/</span><a href="../">${esc(t('staticBoards'))}</a><span aria-hidden="true">/</span><span>${esc(entry.familyName)}</span></nav>
 <header class="static-heading"><p class="hardware-kind">${esc(typeLabel)}</p><h1>${esc(t('staticHeading',{name}))}</h1><p class="static-lead">${esc(t('board.'+board.id,{},board.subtitle))}</p></header>
-<p class="static-actions"><a class="button primary" href="${prefix}${language === 'tr' ? 'tr/' : ''}${esc(atlasHash(profile))}">${esc(t('staticOpenAtlas'))} →</a><span>${esc(t('staticOpenAtlasNote'))}</span><a class="static-language" href="${prefix}${boardPath(board.id,other)}" hreflang="${other}" lang="${other}">${other === 'tr' ? 'Türkçe' : 'English'}</a></p>
+<p class="static-actions"><a class="button primary" href="${prefix}${language === 'tr' ? 'tr/' : ''}${esc(atlasHash(profile))}">${esc(t('staticOpenAtlas'))} →</a><span>${esc(t('staticOpenAtlasNote'))}</span></p>
 ${scope ? `<p class="board-scope">${esc(scope)}</p>` : ''}${wireLab ? '\n' + wireLab : ''}
 ${onPage}
 ${cautions}
@@ -208,7 +207,8 @@ ${relatedList}
       mainEntityOfPage:site+path,about:{'@type':'Thing',name},isPartOf:{'@type':'WebSite',name:'Pin Atlas',url:site},
       author:{'@type':'Person',name:'Süleyman Poyraz'}}]};
   return page({site,language,path,title,description,body,structured,type:'article',
-    alternates:{en:boardPath(board.id,'en'),tr:boardPath(board.id,'tr')}});
+    alternates:{en:boardPath(board.id,'en'),tr:boardPath(board.id,'tr')},
+    crumbs:{crumb_parent:t('staticBoards'),crumb_parent_path:indexPath(language),crumb_last:entry.familyName}});
 }
 
 function indexPage({site,language,t,catalog,totals}) {
@@ -220,9 +220,8 @@ function indexPage({site,language,t,catalog,totals}) {
     return `<section class="static-section" aria-labelledby="family-${family.id}"><h2 id="family-${family.id}">${esc(t(family.nameKey))} <small>${entries.length}</small></h2><ul class="static-index">${entries.map(entry => `<li><a href="${esc(entry.profile)}/">${esc(entry.name)}</a><small>${esc([...new Set([entry.detail,entry.specs].filter(Boolean).join(' · ').split(' · '))].join(' · '))}</small></li>`).join('')}</ul></section>`;
   }).join('\n');
   const body = `<main id="main" class="static-main" lang="${language}">
-<nav class="static-crumbs" aria-label="${esc(t('staticBreadcrumb'))}"><a href="${prefix}">Pin Atlas</a><span aria-hidden="true">/</span><span>${esc(t('staticBoards'))}</span></nav>
 <header class="static-heading"><h1>${esc(t('staticIndexHeading'))}</h1><p class="static-lead">${esc(description)}</p></header>
-<p class="static-actions"><a class="button primary" href="${prefix}${language === 'tr' ? 'tr/' : ''}">${esc(t('staticOpenHome'))} →</a><a class="static-language" href="${prefix}${indexPath(other)}" hreflang="${other}" lang="${other}">${other === 'tr' ? 'Türkçe' : 'English'}</a></p>
+<p class="static-actions"><a class="button primary" href="${prefix}${language === 'tr' ? 'tr/' : ''}">${esc(t('staticOpenHome'))} →</a></p>
 ${groups}
 </main>`;
   const structured = {'@context':'https://schema.org','@graph':[
@@ -232,7 +231,7 @@ ${groups}
     {'@type':'CollectionPage',name:t('staticIndexHeading'),description,inLanguage:language,url:site+path,
       isPartOf:{'@type':'WebSite',name:'Pin Atlas',url:site}}]};
   return page({site,language,path,title,description,body,structured,type:'website',
-    alternates:{en:indexPath('en'),tr:indexPath('tr')}});
+    alternates:{en:indexPath('en'),tr:indexPath('tr')},crumbs:{crumb_last:t('staticBoards')}});
 }
 
 function sitemap(site, bundles, profiles) {
