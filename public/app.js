@@ -1090,6 +1090,7 @@ function renderCatalogCard(entry) {
   const card=`<button type="button" class="catalog-card ${active?'active':''}" data-layout="${esc(id)}" data-profile="${esc(profile)}"${active?' aria-current="true"':''}>
     <span class="catalog-card-icon" aria-hidden="true">${icon(type==='chips'?'chip':type==='headers'?'grid':'board')}</span>
     <span class="catalog-card-body">
+      <span class="catalog-card-path">~/${esc(entry.family)}</span>
       ${series?`<span class="catalog-card-series">${esc(series)}</span>`:''}
       <span class="catalog-card-header"><b class="catalog-card-title">${esc(name)}</b><span class="catalog-card-arrow" aria-hidden="true">→</span></span>
       <span class="catalog-card-desc">${esc(type==='headers'?t('catalogHeaderNote'):detail)}</span>
@@ -1109,12 +1110,13 @@ function catalogMatches(query='',family='all',type='all') {
   return filterCatalog(buildCatalog(layouts,t),{query,family,type});
 }
 
-function renderCatalogResults(entries,compact=false) {
+function renderCatalogResults(entries,compact=false,flat=false) {
   if(!entries.length)return `<div class="catalog-empty"><p>${esc(t('catalogEmpty'))}</p><button type="button" class="button secondary" data-reset-catalog>${esc(t('catalogReset'))}</button></div>`;
   return catalogTypes.filter(type=>type.id!=='all').map(type=>{
     const models=entries.filter(entry=>entry.type===type.id);
     if(!models.length)return '';
-    const families=boardFamilies.map(family=>{
+    // The home page lists each type as one grid, in platform order; a card names its platform itself.
+    const families=flat?`<div class="catalog-model-grid">${boardFamilies.flatMap(family=>models.filter(entry=>entry.family===family.id)).map(renderCatalogCard).join('')}</div>`:boardFamilies.map(family=>{
       const items=models.filter(entry=>entry.family===family.id);
       if(!items.length)return '';
       const cards=`<div class="catalog-model-grid">${items.map(renderCatalogCard).join('')}</div>`;
@@ -1217,7 +1219,8 @@ function renderHomeCatalog() {
   $('#catalog-title').textContent=t(homeSearchQuery?'catalogSearchResults':'browseAllBoards');
   renderTypeControls($('#home-catalog-types'),homeCatalogType,homeActiveFilter,homeSearchQuery);
   const entries=catalogMatches(homeSearchQuery,homeActiveFilter,homeCatalogType);
-  $('#home-catalog-container').innerHTML=renderCatalogResults(entries,!searching);
+  // Every group is open: the home catalog is one scannable list, like the other suite homes.
+  $('#home-catalog-container').innerHTML=renderCatalogResults(entries,false,true);
   $('#home-search-status').textContent=searching?t(entries.length===1?'catalogSingleResult':'catalogResultCount',{count:entries.length}):'';
   $('#home-reset-catalog').hidden=!searching;
 }
