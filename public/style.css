@@ -1675,15 +1675,26 @@
   html.keyboard-open .mobile-workbar { display: none; }
 }
 
-/* Home: the type tabs and the platform choice share one row. */
-.catalog-filter-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin: 0 0 12px; }
-.catalog-filter-row .catalog-types, .catalog-filter-row #home-catalog-types { margin: 0; }
-.catalog-platform-field { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: var(--text-xs); }
-.catalog-platform-field select { min-height: 38px; max-width: 100%; }
+/* Home catalog filter, written as the command it stands for: "$ ls", the hardware types as
+   choices with the active one inverted like a terminal selection, then --platform=<choice>. */
+.catalog-filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 4px; margin: 0 0 14px; padding: 8px 14px; border: 1px solid var(--line); border-left: 3px solid var(--accent); background: var(--surface); font-size: var(--text-sm); }
+.catalog-filter-row::before { content: "$ ls"; content: "$ ls" / ""; margin-right: 8px; color: var(--accent); white-space: nowrap; }
+.catalog-filter-row #home-catalog-types { display: contents; }
+.catalog-filter-row .catalog-type-button { display: inline-flex; flex-wrap: nowrap; gap: 6px; min-height: 32px; padding: 3px 9px; border: 0; border-radius: 2px; background: transparent; box-shadow: none; color: var(--muted); font-size: var(--text-sm); white-space: nowrap; }
+.catalog-filter-row .catalog-type-button small { opacity: .7; }
+.catalog-filter-row .catalog-type-button:hover { background: var(--wash); color: var(--ink); }
+.catalog-filter-row .catalog-type-button.active { background: var(--accent); box-shadow: none; color: var(--paper); font-weight: 500; }
+.catalog-filter-row .catalog-type-button.active small { opacity: .85; }
+.catalog-platform-field { position: relative; display: inline-flex; align-items: center; margin-left: auto; color: var(--muted); white-space: nowrap; }
+.catalog-platform-field::before { content: "--platform="; content: "--platform=" / ""; }
+.catalog-platform-field::after { content: "▾"; content: "▾" / ""; position: absolute; right: 2px; color: var(--accent); pointer-events: none; }
+.catalog-platform-field select { min-height: 32px; max-width: 16rem; padding: 2px 18px 2px 2px; border: 0; border-bottom: 1px dashed var(--control-border); border-radius: 0; background: transparent; color: var(--accent); font: inherit; font-weight: 500; appearance: none; -webkit-appearance: none; cursor: pointer; }
+.catalog-platform-field select:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 @media (max-width: 760px) {
-  .catalog-platform-field { width: 100%; }
-  .catalog-platform-field select { flex: 1; min-height: 44px; }
+  .catalog-platform-field { margin-left: 0; flex-basis: 100%; padding-top: 6px; border-top: 1px dashed var(--line); }
+  .catalog-platform-field select { flex: 1; max-width: none; }
 }
+@media (pointer: coarse) { .catalog-filter-row .catalog-type-button, .catalog-platform-field select { min-height: 44px; } }
 /* Help dialog: what the atlas is, below how to use it. */
 .help-why { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
 .help-why h3 { margin: 0 0 6px; font-size: var(--text-base); }
@@ -1699,7 +1710,7 @@
 
 /* Home catalog: compact cards in open groups, the way wire lists its protocols. The library
    dialog keeps the larger cards. */
-.catalog-card-path { display: none; }
+.catalog-card-platform { display: none; }
 #home-catalog-container .catalog-type-section { --group: var(--accent); gap: 14px; margin-top: 28px; }
 #home-catalog-container .catalog-type-section[data-type-section="chips"] { --group: var(--info); }
 #home-catalog-container .catalog-type-section[data-type-section="headers"] { --group: var(--success); }
@@ -1714,7 +1725,7 @@
 #home-catalog-container :is(.catalog-card-icon, .catalog-card-arrow, .catalog-card-series, .catalog-card-desc) { display: none; }
 #home-catalog-container .catalog-card-body { justify-content: flex-start; gap: 3px; padding: 10px 14px 8px; }
 #home-catalog-container .catalog-entry .catalog-card { flex: 0 0 auto; align-items: flex-start; }
-#home-catalog-container .catalog-card-path { display: block; color: var(--group); font-size: var(--text-xs); line-height: 1.4; overflow-wrap: anywhere; }
+#home-catalog-container .catalog-card-platform { display: inline; color: var(--ink); }
 #home-catalog-container .catalog-card-title { font-size: var(--text-sm); line-height: 1.45; }
 #home-catalog-container .catalog-entry:hover .catalog-card-title { color: var(--group); }
 #home-catalog-container .catalog-card-desc, #home-catalog-container .catalog-card-specs { font-size: var(--text-xs); line-height: 1.5; color: var(--muted); }

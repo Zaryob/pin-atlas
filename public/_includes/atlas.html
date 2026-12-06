@@ -41,10 +41,6 @@
     <div class="home-hero console-hero console-hero--pins">
       <div class="console-hero__inner">
         <div class="console-hero__copy">
-      <div class="home-badge">
-        <span class="tiny-dot"></span>
-        <span data-i18n="homeBadge">{{ labels["homeBadge"][locale] | escape }}</span>
-      </div>
       <h1 class="home-title console-hero__title">Pin Atlas</h1>
       <p class="home-lead console-hero__lead" data-i18n="homeLead">{{ labels["homeLead"][locale] | escape }}</p>
 
@@ -105,7 +101,7 @@
           <p class="home-section-desc"><a id="static-index-link" href="{{ board_index | relative_url }}"><span data-i18n="staticIndexLink">{{ labels["staticIndexLink"][locale] | escape }}</span> →</a></p>
         </div>
       </div>
-        <div class="catalog-filter-row"><div id="home-catalog-types" class="catalog-types" role="group" aria-label='{{ labels["catalogTypeLabel"][locale] | escape }}' data-i18n-aria-label="catalogTypeLabel"></div><label class="catalog-platform-field"><span data-i18n="catalogPlatformLabel">{{ labels["catalogPlatformLabel"][locale] | escape }}</span> <select id="home-platform"></select></label></div>
+        <div class="catalog-filter-row"><div id="home-catalog-types" class="catalog-types" role="group" aria-label='{{ labels["catalogTypeLabel"][locale] | escape }}' data-i18n-aria-label="catalogTypeLabel"></div><label class="catalog-platform-field"><span class="sr-only" data-i18n="catalogPlatformLabel">{{ labels["catalogPlatformLabel"][locale] | escape }}</span> <select id="home-platform"></select></label></div>
       <div class="catalog-status-row"><p id="home-search-status" class="home-search-status" role="status" aria-live="polite" aria-atomic="true"></p><button type="button" id="home-reset-catalog" class="catalog-reset" data-i18n="catalogReset" hidden>{{ labels["catalogReset"][locale] | escape }}</button></div>
       <div id="home-catalog-container"></div>
     </section>

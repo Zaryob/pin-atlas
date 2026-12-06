@@ -1090,11 +1090,10 @@ function renderCatalogCard(entry) {
   const card=`<button type="button" class="catalog-card ${active?'active':''}" data-layout="${esc(id)}" data-profile="${esc(profile)}"${active?' aria-current="true"':''}>
     <span class="catalog-card-icon" aria-hidden="true">${icon(type==='chips'?'chip':type==='headers'?'grid':'board')}</span>
     <span class="catalog-card-body">
-      <span class="catalog-card-path">~/${esc(entry.family)}</span>
       ${series?`<span class="catalog-card-series">${esc(series)}</span>`:''}
       <span class="catalog-card-header"><b class="catalog-card-title">${esc(name)}</b><span class="catalog-card-arrow" aria-hidden="true">→</span></span>
       <span class="catalog-card-desc">${esc(type==='headers'?t('catalogHeaderNote'):detail)}</span>
-      <span class="catalog-card-specs">${esc(specs)}</span>
+      <span class="catalog-card-specs"><span class="catalog-card-platform">${esc(t(boardFamilies.find(family=>family.id===entry.family)?.nameKey))} · </span>${esc(specs)}</span>
       ${entry.matchedAlias?`<span class="catalog-alias-note">${esc(t('catalogPhysicalMatch',{name:entry.matchedAlias}))}</span>`:''}
     </span></button>`;
   const related=type==='chips'?boards.filter(item=>item.mcuProfile===profile):boards.filter(item=>item.id===mcuProfile);
