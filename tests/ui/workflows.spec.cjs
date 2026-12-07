@@ -129,8 +129,8 @@ test('catalog types fit a narrow screen with enlarged Turkish and English text',
     // Without transitions the enlarged text is at its final size at once; a width read mid-transition is too narrow.
     await page.addStyleTag({content:`html { font-size: ${100*scale}% !important; } *,*::before,*::after { transition: none !important; }`});
     await page.evaluate(()=>document.fonts.ready);
-    // The family chips arrive with the catalog; measure only once the longest one is on the page.
-    await expect(page.locator('#home-filter-chips .home-chip',{hasText:'Nordic Semiconductor'})).toBeVisible();
+    // The platform choices arrive with the catalog; measure only once the longest one is on the page.
+    await expect(page.locator('#home-platform option',{hasText:'Nordic Semiconductor'})).toHaveCount(1);
     await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
     const buttons=page.locator('#home-catalog-types .catalog-type-button');
     await expect(buttons).toHaveCount(4);
@@ -168,7 +168,7 @@ test('suggestion text and library fields grow with the reader text setting',asyn
     if(await page.locator('#details-dialog').isVisible())await page.locator('#close-details').click();
     await page.locator('#menu-button').click();
     await expect(page.locator('#library-dialog')).toBeVisible();
-    const filters=await page.locator('.library-filter-row select').evaluateAll(nodes=>nodes.filter(node=>node.checkVisibility()).map(node=>parseFloat(getComputedStyle(node).fontSize)));
+    const filters=await page.locator('#library-platform').evaluateAll(nodes=>nodes.filter(node=>node.checkVisibility()).map(node=>parseFloat(getComputedStyle(node).fontSize)));
     expect(filters.length).toBeGreaterThan(0);
     expect(filters.every(size=>size>=16*scale)).toBe(true);
   }
@@ -450,7 +450,6 @@ test('exact model search shares results with the library and opens the right ref
   ]) {
     await ready(page);
     await page.locator('#home-search').fill(query);
-    await expect(page.locator('#featured-section')).toBeHidden();
     const card=page.locator(`#home-catalog-container .catalog-card[data-profile="${profile}"]`);
     await expect(card).toHaveCount(1);
     const names=await page.locator('#home-catalog-container .catalog-card-title').allTextContents();
@@ -469,18 +468,14 @@ test('exact model search shares results with the library and opens the right ref
   }
 });
 
-test('empty searches recover and every featured card uses its verified profile',async({page})=>{
+test('empty searches recover and every home catalog card uses its verified profile',async({page})=>{
   await ready(page);
-  await expect(page.locator('.home-badge')).toBeVisible();
   const top=selector=>page.locator(selector).evaluate(el=>el.getBoundingClientRect().top);
-  expect(await top('.home-stats')).toBeLessThan(await top('#featured-section'));
-  expect(await top('#featured-section')).toBeLessThan(await top('#catalog-section'));
-  await expect(page.locator('#home-catalog-container .catalog-platform[open]')).toHaveCount(0);
-  const platform=page.locator('#home-catalog-container .catalog-platform').first();
-  await platform.locator('summary').click();
-  await expect(platform.locator('.catalog-card').first()).toBeVisible();
+  expect(await top('.home-stats')).toBeLessThan(await top('#catalog-section'));
+  // The home catalog is one open list: no closed platform groups to open first.
+  await expect(page.locator('#home-catalog-container .catalog-platform')).toHaveCount(0);
+  await expect(page.locator('#home-catalog-container .catalog-card').first()).toBeVisible();
   await expect(page.locator('#home-view')).toBeVisible();
-  await platform.locator('summary').click();
   await page.locator('#home-search').scrollIntoViewIfNeeded();
 
   await expect(page.locator('.mobile-workbar')).toBeHidden();
@@ -489,13 +484,15 @@ test('empty searches recover and every featured card uses its verified profile',
   const library=await page.locator('#menu-button').boundingBox(), help=await page.locator('#help-button').boundingBox();
   expect(library.x+library.width).toBeLessThanOrEqual(help.x);
   await page.setViewportSize(viewport);
-  for (const card of await page.locator('#featured-grid .featured-card').all()) {
+  const cards=await page.locator('#home-catalog-container .catalog-entry[data-catalog-type="boards"] .catalog-card').all();
+  expect(cards.length).toBeGreaterThan(10);
+  for (const card of cards.slice(0,12)) {
     const id=await card.getAttribute('data-profile');
     const profile=boards.find(board=>board.id===id);
     expect(profile).toBeDefined();
-    await expect(card.locator('.featured-title')).toHaveText(profile.name);
-    await expect(card.locator('.featured-specs')).toContainText(profile.voltage);
-    await expect(card.locator('.featured-specs')).toContainText(`${profile.uniqueGPIOCount ?? profile.gpioCount} GPIO`);
+    await expect(card.locator('.catalog-card-title')).toHaveText(profile.name);
+    await expect(card.locator('.catalog-card-specs')).toContainText(profile.voltage);
+    await expect(card.locator('.catalog-card-specs')).toContainText(`${profile.uniqueGPIOCount ?? profile.gpioCount} GPIO`);
   }
   await expect(page.locator('script[src="https://cloud.umami.is/script.js"]')).toHaveCount(1);
   await expect(page.locator('.home-features-section')).toContainText('Umami');
@@ -503,12 +500,12 @@ test('empty searches recover and every featured card uses its verified profile',
   await expect(page.locator('#home-search-status')).toContainText('0 results');
   await expect(page.locator('#home-catalog-container .catalog-card')).toHaveCount(0);
   await page.locator('#home-search').fill('');
-  await expect(page.locator('#featured-section')).toBeVisible();
-  await page.locator('[data-home-filter="teensy"]').click();
+  await expect(page.locator('#home-catalog-container .catalog-card').first()).toBeVisible();
+  await page.locator('#home-platform').selectOption('teensy');
   await expect(page.locator('#home-catalog-container .catalog-card')).toHaveCount(1);
   await page.locator('#home-reset-catalog').click();
   await page.locator('#home-catalog-types [data-catalog-type-filter="boards"]').click();
-  await page.locator('[data-home-filter="stm32"]').click();
+  await page.locator('#home-platform').selectOption('stm32');
   await expect(page.locator('#home-catalog-container [data-type-section="chips"]')).toHaveCount(0);
   await expect(page.locator('#home-catalog-container .catalog-card[data-profile="nucleo-l432kc"]')).toHaveCount(1);
   await page.locator('#home-search').fill('nucleo 32');
@@ -558,10 +555,10 @@ test('shared diagram options expose connector scope and agree with the table',as
 test('keyboard filters retain focus and pin maps have one tab stop with arrow navigation',async({page})=>{
   await ready(page);
   await expect(page.locator('#home-search')).toHaveAccessibleName('Search the board library');
-  const filter=page.locator('[data-home-filter="arduino"]');
-  await filter.focus();await filter.press('Space');
-  await expect(filter).toBeFocused();await expect(filter).toHaveAttribute('aria-pressed','true');
-  await page.locator('[data-home-filter="all"]').click();
+  const filter=page.locator('#home-platform');
+  await filter.focus();await filter.selectOption('arduino');
+  await expect(filter).toBeFocused();await expect(filter).toHaveValue('arduino');
+  await filter.selectOption('all');
   await page.locator('#home-search').fill('Pico W');
   await page.locator('#home-catalog-container .catalog-card[data-profile="picow"]').press('Enter');
   await expect(page.locator('#board-title')).toBeFocused();

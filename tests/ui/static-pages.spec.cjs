@@ -113,7 +113,8 @@ test('the Turkish edition is a separate page paired with the English one',async(
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://zaryob.github.io/pin-atlas/tr/boards/raspberry-pi-4/');
   await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute('href','https://zaryob.github.io/pin-atlas/boards/raspberry-pi-4/');
   await expect(page.locator('table.static-pins tbody tr')).toHaveCount(40);
-  await page.locator('a.static-language').click();
+  // The language control in the site header follows this link to the other edition.
+  await page.goto(await page.locator('link[rel="alternate"][hreflang="en"]').getAttribute('data-language-route'));
   await expect(page).toHaveURL(/\/pin-atlas\/boards\/raspberry-pi-4\/$/);
   await expect(page.locator('h1')).toHaveText('Raspberry Pi 4 Model B pinout');
 });

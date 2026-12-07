@@ -1733,7 +1733,9 @@
 :is(#home-catalog-container, #catalog-grid) .catalog-related :is(.catalog-package-btn, summary) { min-height: 24px; padding-block: 0; }
 :is(#home-catalog-container, #catalog-grid) .catalog-related .catalog-package-btn, :is(#home-catalog-container, #catalog-grid) .catalog-related summary { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 :is(#home-catalog-container, #catalog-grid) .catalog-related .catalog-package-btn:hover { color: var(--group); }
-@media (max-width: 640px) { :is(#home-catalog-container, #catalog-grid) .catalog-model-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Two columns on a phone at the default text size, one once large text makes a name wider than half the screen. */
+@media (max-width: 640px) { :is(#home-catalog-container, #catalog-grid) .catalog-model-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.5rem), 1fr)); } }
+:is(#home-catalog-container, #catalog-grid) :is(.catalog-card-title, .catalog-card-specs, .catalog-package-btn) { overflow-wrap: anywhere; }
 
 /* Workspace heading: kind above the title, then one line of facts (reference, GPIO count, I/O
    voltage) instead of three stacked rows; the bars between the title and the map are shorter. */
@@ -1750,7 +1752,9 @@
 .workspace .search-tools { padding-block: 8px; }
 @media (max-width: 640px) {
   .page-heading .board-meta { display: flex; font-size: var(--text-xs); }
-  .page-heading .board-meta .board-reference { display: inline; }
+  /* As before, a phone shows the GPIO count and voltage only; the reference would cost the map a row. */
+  .page-heading .board-meta .board-reference { display: none; }
+  .page-heading .board-meta .specs::before { display: none; }
   .page-heading .board-meta .specs > span { white-space: nowrap; }
 }
 
@@ -1788,3 +1792,20 @@
 #library-result-count { margin-left: 0; }
 #catalog-grid .catalog-card-platform { display: none; }
 #catalog-grid .catalog-family-title { text-transform: none; letter-spacing: 0; border: 0; padding: 0; }
+
+/* A select smaller than 16px makes iOS zoom the page on focus; these follow the reader's text size. */
+.catalog-platform-field select { font-size: 1rem; }
+
+/* Narrow screens and large text: the filter line wraps inside its box instead of widening the
+   page, and the bars above the map give their margins back so the first pin stays in view. */
+@media (max-width: 760px) {
+  .catalog-filter-row { min-width: 0; }
+  .catalog-filter-row .catalog-type-button { flex-wrap: wrap; max-width: 100%; white-space: normal; text-align: left; }
+  .catalog-platform-field { flex-wrap: wrap; min-width: 0; max-width: 100%; white-space: normal; }
+  .catalog-platform-field select { flex: 1 1 8rem; min-width: 0; width: 100%; }
+}
+@media (max-width: 640px) {
+  .work-context { margin: 8px 0; }
+  .compatibility-index { margin-bottom: 8px; }
+  .page-heading .board-meta { margin-top: 4px; }
+}
