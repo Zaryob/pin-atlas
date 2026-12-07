@@ -125,7 +125,7 @@ function boardPage({site,language,t,board,profile,entry,related,evidence}) {
   const signalList = (entries,named=true) => `<dl class="static-facts static-signals">${entries.map(([label,pins]) => `<div><dt>${esc(label)}</dt><dd>${pins.map(pin => pinLink(pin,named)).join(' · ')}</dd></div>`).join('')}</dl>`;
   const busGroups = busOrder.map(group => ({group,signals:byName(board.pins,pin => pin.functions.filter(fn => fn.group === group).map(fn => fn.name))})).filter(item => item.signals.length);
   const byInterface = busGroups.length ? `<section class="static-section" aria-labelledby="interfaces-title"><h2 id="interfaces-title">${esc(t('staticByInterface',{name}))}</h2><p>${esc(t('staticByInterfaceNote'))}</p>
-${busGroups.map(item => `<h3>${esc(groupLabel(t,item.group))}</h3>${signalList(item.signals)}`).join('\n')}</section>` : '';
+${busGroups.map(item => `<h3 class="static-bus" style="--color:var(--pin-${item.group.toLowerCase()})">${esc(groupLabel(t,item.group))} <small>${item.signals.length}</small></h3>${signalList(item.signals)}`).join('\n')}</section>` : '';
   const supplyPins = byName(board.pins.filter(pin => pin.type === 'POWER' || pin.type === 'GND'),pin => [pin.name]);
   const power = supplyPins.length ? `<section class="static-section" aria-labelledby="power-title"><h2 id="power-title">${esc(t('staticPowerPins',{name}))}</h2>${signalList(supplyPins,false)}</section>` : '';
 
@@ -145,7 +145,7 @@ ${busGroups.map(item => `<h3>${esc(groupLabel(t,item.group))}</h3>${signalList(i
       pin.fiveVoltTolerant === true ? t('badgeFiveVoltFT') : pin.fiveVoltTolerant === false ? t('badgeThreeVoltOnly') : '',
       pin.sharedWith?.length ? t('staticShared',{pins:pin.sharedWith.join(', ')}) : ''].filter(Boolean);
     const warnings = notes.specific.map(note => `<p>${esc(note.key ? t(note.key) : note.text)}${sourced(note.evidence)}</p>`).join('');
-    const functions = pin.functions.map(fn => `<span>${esc(fn.name)}${fn.selector ? ` <small>${esc(fn.selector)}</small>` : ''}${fn.configuration ? ` <small>${esc(fn.configuration.field)}: ${esc(fn.configuration.values.join(' / '))}</small>` : ''}</span>`).join('');
+    const functions = pin.functions.map(fn => `<span style="--color:var(--pin-${esc(String(fn.group||'system').toLowerCase().replace('_','-'))})">${esc(fn.name)}${fn.selector ? ` <small>${esc(fn.selector)}</small>` : ''}${fn.configuration ? ` <small>${esc(fn.configuration.field)}: ${esc(fn.configuration.values.join(' / '))}</small>` : ''}</span>`).join('');
     return `<tr id="pin-${pin.number}"><th scope="row">${esc(physicalLabel(pin))}</th><td><b>${esc(pin.name)}</b>${identity.length ? `<small>${esc(identity.join(' · '))}</small>` : ''}</td><td>${esc(t(typeKeys[pin.type] || pin.type,{},pin.type))}</td><td class="static-functions">${functions || '—'}</td><td class="static-notes">${flags.length ? `<p class="static-flags">${esc(flags.join(' · '))}</p>` : ''}${warnings}${flags.length || warnings ? '' : '—'}</td><td>${cite([...pin.evidence,pin.inputTolerance?.evidence].filter(Boolean)) || '—'}</td></tr>`;
   }).join('\n');
   // A closed list of links to each pin's row, one per package side on chips, so a long table is one tap from any pin.

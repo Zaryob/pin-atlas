@@ -1758,3 +1758,25 @@
 .pin-atlas-site.static-page .console-topbar__crumbs > a:not(.console-topbar__home) { color: var(--muted); text-decoration: none; }
 .pin-atlas-site.static-page .console-topbar__crumbs > a:not(.console-topbar__home):hover { color: var(--accent); }
 .pin-atlas-site.static-page .static-main { padding-top: 28px; }
+
+/* Pin detail: a function is one row (name, then its selector on the right), not a two-line card. */
+.function-option { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; min-height: 44px; padding: 8px 10px; }
+.function-option input { flex: 0 0 16px; }
+.function-option-name { flex: 1 1 auto; }
+.function-option small { flex: 0 1 auto; margin-left: auto; color: var(--muted); text-align: right; }
+
+/* Static board pages. Function names carry their bus colour as a small mark instead of each
+   sitting in a box; fact and signal grids draw their own cell borders, so a short last row
+   leaves no grey block; the links to the page's sections are quiet text. */
+.static-functions span { display: inline-flex; align-items: baseline; gap: 5px; margin: 0 14px 4px 0; padding: 0; border: 0; background: none; }
+.static-functions span::before { content: ""; flex: 0 0 7px; width: 7px; height: 7px; border-radius: 1px; background: var(--color, var(--muted)); transform: translateY(-1px); }
+.static-functions span small { color: var(--muted); }
+.static-facts { gap: 0; border: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); background: none; }
+.static-facts > div { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--paper); }
+.static-bus { display: flex; align-items: center; gap: 10px; }
+.static-bus::before { content: ""; width: 4px; height: 1em; border-radius: 2px; background: var(--color, var(--accent)); }
+.static-bus small { color: var(--muted); font-size: var(--text-xs); font-weight: 400; }
+.static-on-page { gap: 2px; margin: 18px 0 12px; }
+.static-on-page a { padding: 5px 10px 5px 0; margin-right: 12px; border: 0; }
+.static-on-page a:hover { border: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.static-pins tbody tr:hover { background: var(--surface); }
