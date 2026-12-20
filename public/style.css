@@ -1822,3 +1822,12 @@
   .static-on-page > a, .catalog-related > summary,
   :is(#home-catalog-container, #catalog-grid) .catalog-related > :is(summary, div > .catalog-package-btn) { align-items: center; min-height: 44px; }
 }
+
+/* Home: a one-line intro and the three steps stay visible above the app, also while searching. */
+.home-hero .home-intro { max-width: 70ch; margin: 14px 0 0; color: var(--ink); font-family: var(--font-prose); font-size: var(--text-base); line-height: var(--line-prose); }
+.home-hero .home-steps { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 14px 0 0; font-size: var(--text-sm); }
+.home-hero .home-steps__label { color: var(--muted); }
+.home-hero .home-steps__list { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.home-hero .home-steps__list li { counter-increment: step; color: var(--ink); }
+.home-hero .home-steps__list li::before { content: counter(step) " "; color: var(--accent); font-weight: 500; }
+.home-view.is-searching .home-hero :is(.home-intro, .home-steps) { margin-top: 8px; }

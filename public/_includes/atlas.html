@@ -42,7 +42,9 @@
       <div class="console-hero__inner">
         <div class="console-hero__copy">
       <h1 class="home-title console-hero__title">Pin Atlas</h1>
+      <p class="home-intro" data-i18n="homeIntro">{{ labels["homeIntro"][locale] | escape }}</p>
       <p class="home-lead console-hero__lead" data-i18n="homeLead">{{ labels["homeLead"][locale] | escape }}</p>
+      <div class="home-steps" role="group" aria-labelledby="home-steps-title"><span id="home-steps-title" class="home-steps__label" data-i18n="howItWorks">{{ labels["howItWorks"][locale] | escape }}</span><ol class="home-steps__list"><li data-i18n="howStep1">{{ labels["howStep1"][locale] | escape }}</li><li data-i18n="howStep2">{{ labels["howStep2"][locale] | escape }}</li><li data-i18n="howStep3">{{ labels["howStep3"][locale] | escape }}</li></ol></div>
 
       <div class="home-search-wrap">
         <label class="home-search-box">
