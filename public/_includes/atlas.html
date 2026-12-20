@@ -29,7 +29,7 @@
   <noscript>
     <style>#app-status { display: none; }</style>
     <section class="app-status">
-      <h1>Pin Atlas</h1>
+      <h2 class="atlas-title">Pin Atlas</h2>
       <p>{{ labels.homeLead[locale] | escape }}</p>
       {% if page.lang == 'tr' %}<p><a href="{{ board_index | relative_url }}">Türkçe kart ve pin dizini</a> · <a href="https://github.com/Zaryob/pin-atlas/blob/main/docs/VERIFICATION.tr.md">Doğrulama kaydı</a> · <a href="{{ '/' | relative_url }}" lang="en">English</a></p>
       {% else %}<p><a href="{{ board_index | relative_url }}">Board and pinout index</a> · <a href="https://github.com/Zaryob/pin-atlas/blob/main/docs/VERIFICATION.md">Verification record</a> · <a href="{{ '/tr/' | relative_url }}" lang="tr">Türkçe</a></p>{% endif %}
@@ -110,7 +110,7 @@
 
   <!-- WORKSPACE VIEW -->
   <section id="workspace-view" class="workspace-view" hidden>
-    <div class="page-heading"><div><span id="hardware-kind" class="hardware-kind"></span><h1 id="board-title" tabindex="-1">Raspberry Pi Pico 2 W</h1><p class="board-meta"><span id="hardware-kind-slot"></span><span id="board-reference" class="board-reference"></span><span class="specs" id="specs"></span></p></div><details id="board-documents" class="heading-documents" open><summary data-i18n="workspaceDocuments">{{ labels["workspaceDocuments"][locale] | escape }}</summary><div class="heading-actions"><a id="static-page" class="button secondary"><span data-icon="list"></span><span data-i18n="staticPageLink">{{ labels["staticPageLink"][locale] | escape }}</span></a><a id="datasheet" class="button secondary" target="_blank" rel="noopener"><span data-icon="file"></span><span data-i18n="datasheet">{{ labels["datasheet"][locale] | escape }}</span> <span>↗</span></a></div></details></div>
+    <div class="page-heading"><div><span id="hardware-kind" class="hardware-kind"></span><h2 id="board-title" class="atlas-title" tabindex="-1">Raspberry Pi Pico 2 W</h2><p class="board-meta"><span id="hardware-kind-slot"></span><span id="board-reference" class="board-reference"></span><span class="specs" id="specs"></span></p></div><details id="board-documents" class="heading-documents" open><summary data-i18n="workspaceDocuments">{{ labels["workspaceDocuments"][locale] | escape }}</summary><div class="heading-actions"><a id="static-page" class="button secondary"><span data-icon="list"></span><span data-i18n="staticPageLink">{{ labels["staticPageLink"][locale] | escape }}</span></a><a id="datasheet" class="button secondary" target="_blank" rel="noopener"><span data-icon="file"></span><span data-i18n="datasheet">{{ labels["datasheet"][locale] | escape }}</span> <span>↗</span></a></div></details></div>
     <p id="work-context" class="work-context" hidden></p>
     <details id="compatible-boards" class="compatibility-index" hidden>
       <summary>
