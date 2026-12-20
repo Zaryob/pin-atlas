@@ -47,7 +47,32 @@ function frontMatter(fields) {
 }
 const jsonLd = data => JSON.stringify(data).replace(/</g,'\\u003c');
 
+// Search results show about 160 characters of a meta description. Longer text is cut at the last
+// sentence end that fits, otherwise at the last clause boundary outside brackets (a semicolon, colon
+// or dash before a comma, then a coordinating conjunction), with an ellipsis.
+function fitDescription(text, max = 160) {
+  const clean = String(text ?? '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  let sentence = -1, clause = -1, comma = -1, conjunction = -1, depth = 0;
+  for (let i = 0; i < max; i++) {
+    const ch = clean[i], next = clean[i + 1];
+    if (ch === '(' || ch === '[') depth++;
+    else if ((ch === ')' || ch === ']') && depth > 0) depth--;
+    else if (depth === 0 && /[.!?]/.test(ch) && next === ' ') sentence = i + 1;
+    else if (depth === 0 && /[;:·—–]/.test(ch) && next === ' ') clause = i;
+    else if (depth === 0 && ch === ',' && next === ' ') comma = i;
+    else if (depth === 0 && ch === ' ' && /^ (and|or|ve|veya|ya da) /.test(clean.slice(i, i + 8))) conjunction = i;
+  }
+  const trim = end => clean.slice(0, end).replace(/[\s,;:·—–]+$/, '');
+  if (sentence >= 60) return trim(sentence);
+  if (clause >= 60) return `${trim(clause)}…`;
+  if (comma >= 60) return `${trim(comma)}…`;
+  if (conjunction >= 60) return `${trim(conjunction)}…`;
+  return `${trim(clean.lastIndexOf(' ', max - 2))}…`;
+}
+
 function page({site,language,path,title,description,body,structured,alternates,type,crumbs}) {
+  description = fitDescription(description);
   const absolute = relative => site+relative;
   return frontMatter({layout:'board',lang:language,title,description,canonical:absolute(path),og_type:type,
     alternate_en:absolute(alternates.en),alternate_tr:absolute(alternates.tr),json_ld:jsonLd(structured),
