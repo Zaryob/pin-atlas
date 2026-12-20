@@ -1831,3 +1831,5 @@
 .home-hero .home-steps__list li { counter-increment: step; color: var(--ink); }
 .home-hero .home-steps__list li::before { content: counter(step) " "; color: var(--accent); font-weight: 500; }
 .home-view.is-searching .home-hero :is(.home-intro, .home-steps) { margin-top: 8px; }
+/* Phones: a signal link with its connector label ("USB3-0-RX_N CN2.28") may wrap instead of widening the page. */
+@media (max-width: 640px) { .static-signals dd a { white-space: normal; overflow-wrap: anywhere; } }
