@@ -1,2 +1,2 @@
-pdfplumber==0.11.9
+pdfplumber==0.11.11
 jsonschema==4.26.0
